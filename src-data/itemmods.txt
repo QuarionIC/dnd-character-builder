@@ -1,0 +1,192 @@
+cloak of protection :: ac:+1 ; saves:1
+ring of protection :: ac:+1 ; saves:1
+bracers of defense :: ac:+2!unarmored
+bracers of archery :: weapon:longbow,shortbow ; dmgb:bow+2
+gauntlets of ogre power :: setab:str=19
+amulet of health :: setab:con=19
+headband of intellect :: setab:int=19
+belt of hill giant strength :: setab:str=21
+belt of frost giant strength :: setab:str=23
+belt of stone giant strength :: setab:str=23
+belt of fire giant strength :: setab:str=25
+belt of cloud giant strength :: setab:str=27
+belt of storm giant strength :: setab:str=29
+belt of giant strength (hill) :: setab:str=21
+belt of giant strength (frost or stone) :: setab:str=23
+belt of giant strength (fire) :: setab:str=25
+belt of giant strength (cloud) :: setab:str=27
+belt of giant strength (storm) :: setab:str=29
+belt of dwarvenkind :: asi:con+2/20 ; dv+:60 ; res:poison ; adv:Saves against poison ; lang:dwarvish
+stone of good luck :: saves:1 ; flag:allchecks=1
+robe of the archmagi :: acf:15+dex/s ; adv:Saves against spells and other magical effects ; spellatk:2 ; spelldc:2
+robe of stars :: saves:1
+staff of power :: ac:+2 ; saves:2 ; spellatk:2 ; mg:2 ; use:20/dawn
+staff of the magi :: spellatk:2 ; mg:2 ; adv:Saves against spells ; use:50/dawn
+staff of the woodlands :: spellatk:2 ; mg:2 ; use:10/dawn
+staff of thunder and lightning :: mg:2
+staff of striking :: mg:3 ; use:10/dawn
+staff of the python :: act:A
+staff of fire :: res:fire ; use:10/dawn
+staff of frost :: res:cold ; use:10/dawn
+staff of healing :: use:10/dawn
+staff of charming :: use:10/dawn
+staff of swarming insects :: use:10/dawn
+staff of withering :: use:3/dawn
+wand of the war mage +1 :: spellatk:1
+wand of the war mage +2 :: spellatk:2
+wand of the war mage +3 :: spellatk:3
+wand of the war mage (+1) :: spellatk:1
+wand of the war mage (+2) :: spellatk:2
+wand of the war mage (+3) :: spellatk:3
+wand of fireballs :: use:7/dawn
+wand of lightning bolts :: use:7/dawn
+wand of magic missiles :: use:7/dawn
+wand of web :: use:7/dawn
+wand of binding :: use:7/dawn
+wand of fear :: use:7/dawn
+wand of paralysis :: use:7/dawn
+wand of polymorph :: use:7/dawn
+wand of wonder :: use:7/dawn
+wand of secrets :: use:3/dawn
+wand of magic detection :: use:3/dawn
+wand of enemy detection :: use:7/dawn
+goggles of night :: dv+:60/60
+winged boots :: fly:=
+wings of flying :: fly:60
+broom of flying :: act:A
+boots of elvenkind :: sadv:stealth
+cloak of elvenkind :: sadv:stealth
+boots of striding and springing :: speed:=30
+boots of the winterlands :: res:cold
+boots of speed :: act:B
+cloak of the manta ray :: swim:60
+cloak of arachnida :: res:poison ; climb:=
+cloak of the bat :: sadv:stealth
+eyes of the eagle :: sadv:perception
+eyes of minute seeing :: sadv:investigation
+gloves of swimming and climbing :: climb:= ; swim:=
+gloves of missile snaring :: act:R
+slippers of spider climbing :: climb:=
+ring of swimming :: swim:40
+ring of warmth :: res:cold
+ring of evasion :: use:3/dawn ; act:R
+ring of the ram :: use:3/dawn ; act:A
+ring of shooting stars :: use:6/dawn
+ring of regeneration :: act:S
+ring of free action :: act:S
+ring of spell turning :: adv:Saves against spells that target only you
+mantle of spell resistance :: adv:Saves against spells
+brooch of shielding :: res:force
+periapt of proof against poison :: imm:poison ; cimm:poisoned
+scarab of protection :: adv:Saves against spells ; use:12/special
+robe of eyes :: dv:120 ; sadv:perception
+gem of seeing :: use:3/dawn ; act:A
+necklace of adaptation :: adv:Saves against harmful gases and vapors
+helm of telepathy :: act:A
+helm of teleportation :: use:3/dawn
+helm of brilliance :: act:A
+circlet of blasting :: use:1/dawn ; act:A
+medallion of thoughts :: use:3/dawn
+cape of the mountebank :: use:1/dawn ; act:A
+pipes of haunting :: use:3/dawn
+pipes of the sewers :: use:3/dawn
+horn of blasting :: act:A
+lantern of revealing :: act:A
+manual of bodily health :: asi:con+2/30
+manual of gainful exercise :: asi:str+2/30
+manual of quickness of action :: asi:dex+2/30
+tome of clear thought :: asi:int+2/30
+tome of leadership and influence :: asi:cha+2/30
+tome of understanding :: asi:wis+2/30
+ioun stone (strength) :: asi:str+2/20
+ioun stone (agility) :: asi:dex+2/20
+ioun stone (intellect) :: asi:int+2/20
+ioun stone (insight) :: asi:wis+2/20
+ioun stone (leadership) :: asi:cha+2/20
+ioun stone (protection) :: ac:+1
+ioun stone (mastery) :: flag:pbplus=1
+dwarven plate :: mg:2 ; act:R
+dwarven half plate :: mg:2 ; act:R
+elven chain :: mg:1 ; flag:armorprof
+elven chain mail :: mg:1 ; flag:armorprof
+elven chain shirt :: mg:1 ; flag:armorprof
+glamoured studded leather :: mg:1 ; act:B
+dragon scale mail :: mg:1 ; adv:Saves against dragons' Frightful Presence and breath weapons
+demon armor :: mg:1 ; dmgtype:none
+armor of invulnerability :: res:nonmagical
+spellguard shield :: adv:Saves against spells and other magical effects
+animated shield :: act:B
+arrow-catching shield :: act:R
+shield of missile attraction :: res:nonmagical ranged weapons
+holy avenger :: mg:3 ; xd:2d10 radiant (Fiends, Undead)
+sun blade :: mg:2 ; xd:1d8 radiant (Undead)
+defender :: mg:3
+vorpal sword :: mg:3
+luck blade :: mg:1 ; saves:1
+nine lives stealer :: mg:2
+dagger of venom :: mg:1 ; act:A ; use:1/dawn
+mace of smiting :: mg:1
+mace of disruption :: xd:2d6 radiant (Fiends, Undead)
+mace of terror :: use:3/dawn ; act:A
+dwarven thrower :: mg:3
+dragon slayer :: mg:1 ; xd:3d6 (Dragons)
+giant slayer :: mg:1 ; xd:2d6 (Giants)
+flame tongue :: xd:2d6 fire ; act:B
+frost brand :: xd:1d6 cold ; res:fire
+scimitar of speed :: mg:2 ; act:B
+weapon of warning :: initadv
+javelin of lightning :: use:1/dawn
+trident of fish command :: use:3/dawn ; act:A
+vicious weapon@24 :: xd:2d6
+hammer of thunderbolts :: mg:1
+immovable rod :: act:B
+rod of alertness :: initadv ; sadv:perception
+rod of rulership :: use:1/dawn ; act:A
+rod of lordly might :: mg:3
+decanter of endless water :: act:A
+bag of tricks :: use:3/dawn ; act:A
+necklace of fireballs :: act:A
+sentinel shield :: initadv ; sadv:perception
+ioun stone of agility :: asi:dex+2/20
+ioun stone of strength :: asi:str+2/20
+ioun stone of fortitude :: asi:con+2/20
+ioun stone of insight :: asi:wis+2/20
+ioun stone of intellect :: asi:int+2/20
+ioun stone of leadership :: asi:cha+2/20
+ioun stone of awareness :: initadv ; sadv:perception
+ioun stone of protection :: ac:+1
+ioun stone of mastery :: flag:pbplus=1
+rod of the pact keeper +1 :: spellatk:1 ; spelldc:1 ; use:1/lr ; act:A
+rod of the pact keeper +2 :: spellatk:2 ; spelldc:2 ; use:1/lr ; act:A
+rod of the pact keeper +3 :: spellatk:3 ; spelldc:3 ; use:1/lr ; act:A
+all-purpose tool +1 :: spellatk:1 ; spelldc:1
+all-purpose tool +2 :: spellatk:2 ; spelldc:2
+all-purpose tool +3 :: spellatk:3 ; spelldc:3
+amulet of the devout +1 :: spellatk:1 ; spelldc:1 ; use:1/dawn
+amulet of the devout +2 :: spellatk:2 ; spelldc:2 ; use:1/dawn
+amulet of the devout +3 :: spellatk:3 ; spelldc:3 ; use:1/dawn
+arcane grimoire +1 :: spellatk:1 ; spelldc:1
+arcane grimoire +2 :: spellatk:2 ; spelldc:2
+arcane grimoire +3 :: spellatk:3 ; spelldc:3
+bloodwell vial +1 :: spellatk:1 ; spelldc:1 ; use:1/dawn
+bloodwell vial +2 :: spellatk:2 ; spelldc:2 ; use:1/dawn
+bloodwell vial +3 :: spellatk:3 ; spelldc:3 ; use:1/dawn
+moon sickle +1 :: spellatk:1 ; spelldc:1
+moon sickle +2 :: spellatk:2 ; spelldc:2
+moon sickle +3 :: spellatk:3 ; spelldc:3
+rhythm maker's drum +1 :: spellatk:1 ; spelldc:1 ; use:1/lr ; act:A
+rhythm maker's drum +2 :: spellatk:2 ; spelldc:2 ; use:1/lr ; act:A
+rhythm maker's drum +3 :: spellatk:3 ; spelldc:3 ; use:1/lr ; act:A
+enhanced arcane focus +1 :: spellatk:1
+enhanced arcane focus +2 :: spellatk:2
+barrier tattoo (uncommon) :: acf:12+dex/s
+barrier tattoo (rare) :: acf:15+min(dex,2)/s
+barrier tattoo (very rare) :: acf:18/s
+helm of awareness :: initadv
+gloves of thievery :: skmod:sleight of hand:5
+eldritch claw tattoo :: act:B ; use:1/dawn ; flag:unarmedplus=1
+wraps of unarmed power +1 :: flag:unarmedplus=1
+wraps of unarmed power +2 :: flag:unarmedplus=2
+wraps of unarmed power +3 :: flag:unarmedplus=3
+shadowfell brand tattoo :: dv+:60/60 ; sadv:stealth ; act:R ; use:1/dawn
+nature's mantle :: act:B

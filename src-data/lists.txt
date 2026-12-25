@@ -1,0 +1,539 @@
+@list aspect of the wilds
+Owl :: Darkvision 60 ft, or +60 ft if you already have Darkvision. ;; dv+:60
+Panther :: Climb Speed equal to your Speed. ;; climb:=
+Salmon :: Swim Speed equal to your Speed. ;; swim:=
+
+@list divine order | srd=srd-2024_cleric_divine-order
+Protector ;; weapon:martial ; armor:heavy
+Thaumaturge ;; spell?1:cls=cleric,lv=0@at ; flag:skillbonus=arcana/religion:max(1,wis)
+@list blessed strikes | srd=srd-2024_cleric_blessed-strikes
+Divine Strike ;; roll:Divine Strike={7:1,14:2}d8
+Potent Spellcasting ;; flag:potentcantrip
+@list primal order | srd=srd-2024_druid_primal-order
+Magician ;; spell?1:cls=druid,lv=0@at ; flag:skillbonus=arcana/nature:max(1,wis)
+Warden ;; weapon:martial ; armor:medium
+@list elemental fury | srd=srd-2024_druid_elemental-fury
+Potent Spellcasting ;; flag:potentcantrip
+Primal Strike ;; roll:Primal Strike={7:1,15:2}d8
+@list paladin style | srd=srd-2024_paladin_fighting-style
+Blessed Warrior ;; spell?2:cls=cleric,lv=0@at
+Fighting Style feat :: Choose one Fighting Style feat. ;; feat?1:fighting
+@list ranger style | srd=srd-2024_ranger_fighting-style
+Druidic Warrior ;; spell?2:cls=druid,lv=0@at
+Fighting Style feat :: Choose one Fighting Style feat. ;; feat?1:fighting
+@list hunter's prey24 | srd=srd-2024_ranger_hunter_hunters-prey
+Colossus Slayer ;; roll:Colossus Slayer=1d8
+Horde Breaker
+@list defensive tactics24 | srd=srd-2024_ranger_hunter_defensive-tactics
+Escape the Horde
+Multiattack Defense
+@list hunter's prey14 | srd=srd_hunter_hunters-prey
+Colossus Slayer ;; roll:Colossus Slayer=1d8
+Giant Killer ;; act:R
+Horde Breaker
+@list defensive tactics14 | srd=srd_hunter_defensive-tactics
+Escape the Horde
+Multiattack Defense
+Steel Will ;; adv:Saves against being frightened
+@list multiattack14 | srd=srd_hunter_multiattack
+Volley ;; act:A
+Whirlwind Attack ;; act:A
+@list superior defense14 | srd=srd_hunter_superior-hunters-defense
+Evasion
+Stand Against the Tide ;; act:R
+Uncanny Dodge ;; act:R
+
+@list land24 | srd=srd-2024_druid_circle-of-the-land_spell-list
+Arid Land :: Change your land type whenever you finish a Long Rest. ;; res:fire#10 ; xspells:3=blur,burning hands,fire bolt|5=fireball|7=blight|9=wall of stone
+Polar Land :: Change your land type whenever you finish a Long Rest. ;; res:cold#10 ; xspells:3=fog cloud,hold person,ray of frost|5=sleet storm|7=ice storm|9=cone of cold
+Temperate Land :: Change your land type whenever you finish a Long Rest. ;; res:lightning#10 ; xspells:3=misty step,shocking grasp,sleep|5=lightning bolt|7=freedom of movement|9=tree stride
+Tropical Land :: Change your land type whenever you finish a Long Rest. ;; res:poison#10 ; xspells:3=acid splash,ray of sickness,web|5=stinking cloud|7=polymorph|9=insect plague
+@list land14
+Arctic :: Circle spells for the arctic. ;; xspells:3=hold person,spike growth|5=sleet storm,slow|7=freedom of movement,ice storm|9=commune with nature,cone of cold
+Coast :: Circle spells for the coast. ;; xspells:3=mirror image,misty step|5=water breathing,water walk|7=control water,freedom of movement|9=conjure elemental,scrying
+Desert :: Circle spells for the desert. ;; xspells:3=blur,silence|5=create food and water,protection from energy|7=blight,hallucinatory terrain|9=insect plague,wall of stone
+Forest :: Circle spells for the forest. ;; xspells:3=barkskin,spider climb|5=call lightning,plant growth|7=divination,freedom of movement|9=commune with nature,tree stride
+Grassland :: Circle spells for the grassland. ;; xspells:3=invisibility,pass without trace|5=daylight,haste|7=divination,freedom of movement|9=dream,insect plague
+Mountain :: Circle spells for the mountain. ;; xspells:3=spider climb,spike growth|5=lightning bolt,meld into stone|7=stone shape,stoneskin|9=passwall,wall of stone
+Swamp :: Circle spells for the swamp. ;; xspells:3=melf's acid arrow,darkness|5=water walk,stinking cloud|7=freedom of movement,locate creature|9=insect plague,scrying
+Underdark :: Circle spells for the Underdark (*Player's Handbook*, 2014). ;; xspells:3=spider climb,web|5=gaseous form,stinking cloud|7=greater invisibility,stone shape|9=cloudkill,insect plague
+
+@list metamagic24 | srd=srd-2024_sorcerer_metamagic-options
+Careful Spell ;; cost:1
+Distant Spell ;; cost:1
+Empowered Spell ;; cost:1
+Extended Spell ;; cost:1
+Heightened Spell ;; cost:2
+Quickened Spell ;; cost:2
+Seeking Spell ;; cost:1
+Subtle Spell :: Cost: 1 Sorcery Point. When you cast a spell, cast it without Verbal, Somatic, or Material components, except Material components that are consumed or have a listed cost. ;; cost:1
+Transmuted Spell ;; cost:1
+Twinned Spell ;; cost:1
+@list metamagic14 | srd=srd_sorcerer_metamagic
+Careful Spell ;; cost:1
+Distant Spell ;; cost:1
+Empowered Spell ;; cost:1
+Extended Spell ;; cost:1
+Heightened Spell ;; cost:3
+Quickened Spell ;; cost:2
+Seeking Spell [TCE] :: Cost: 2 sorcery points. If you make an attack roll for a spell and miss, reroll the d20 and use the new roll. You can use this even if you already used another Metamagic option on the spell. ;; cost:2
+Subtle Spell ;; cost:1
+Transmuted Spell [TCE] :: Cost: 1 sorcery point. When you cast a spell that deals acid, cold, fire, lightning, poison, or thunder damage, change that type to another from the list. ;; cost:1
+Twinned Spell
+
+@list invocations24 | srd=srd-2024_warlock_eldritch-invocation-options | repeat=Agonizing Blast,Eldritch Spear,Lessons of the First Ones,Repelling Blast
+Agonizing Blast ;; pre:cl2 ; text?1:Cantrip ; flag:agonizing
+Armor of Shadows ;; spell:mage armor@will
+Ascendant Step ;; pre:cl5 ; spell:levitate@will
+Devil's Sight ;; pre:cl2 ; sense:Devil's Sight 120 ft.
+Devouring Blade ;; pre:cl12,Thirsting Blade
+Eldritch Mind ;; pre:cl2 ; adv:Constitution saves to maintain Concentration
+Eldritch Smite ;; pre:cl5,Pact of the Blade ; act:S
+Eldritch Spear ;; pre:cl2 ; text?1:Cantrip
+Fiendish Vigor ;; pre:cl2 ; spell:false life@will
+Gaze of Two Minds ;; pre:cl5 ; act:B
+Gift of the Depths ;; pre:cl5 ; swim:= ; spell:water breathing@1/lr
+Gift of the Protectors ;; pre:cl9,Pact of the Tome ; act:S
+Investment of the Chain Master ;; pre:cl5,Pact of the Chain
+Lessons of the First Ones ;; pre:cl2 ; feat?1:origin
+Lifedrinker ;; pre:cl9,Pact of the Blade ; act:S
+Mask of Many Faces ;; pre:cl2 ; spell:disguise self@will
+Master of Myriad Forms ;; pre:cl5 ; spell:alter self@will
+Misty Visions ;; pre:cl2 ; spell:silent image@will
+One with Shadows ;; pre:cl5 ; spell:invisibility@special
+Otherworldly Leap ;; pre:cl2 ; spell:jump@will
+Pact of the Blade ;; act:B ; flag:pactblade
+Pact of the Chain ;; spell:find familiar@will ; act:A
+Pact of the Tome ;; spell?3:lv=0@at ; spell?2:lv=1,rit@ritual
+Repelling Blast ;; pre:cl2 ; text?1:Cantrip
+Thirsting Blade ;; pre:cl5,Pact of the Blade ; extra:{5:2,12:3}
+Visions of Distant Realms ;; pre:cl9 ; spell:arcane eye@will
+Whispers of the Grave ;; pre:cl7 ; spell:speak with dead@will
+Witch Sight ;; pre:cl15 ; ts:30
+
+@list pactboon14 | srd=srd_warlock_pact-boon
+Pact of the Chain ;; spell:find familiar@ritual ; act:B
+Pact of the Blade ;; act:A ; flag:pactblade14
+Pact of the Tome ;; spell?3:lv=0@at
+Pact of the Talisman [TCE] :: Your patron gives you a talisman. When its wearer fails an ability check, the wearer can add 1d4 to the roll, possibly turning it into a success. Uses: PB/long rest. If you lose it, a 1-hour ceremony during a short or long rest gives you a replacement and destroys the old one. It turns to ash when you die. ;; act:S ; use:pb/lr ; roll:Talisman=1d4
+
+@list invocations14 | srd=srd_warlock_eldritch-invocation-list
+Agonizing Blast ;; pre:Eldritch Blast cantrip ; flag:agonizing14
+Armor of Shadows :: You can cast mage armor on yourself at will, without expending a spell slot or material components. ;; spell:mage armor@will
+Ascendant Step ;; pre:cl9 ; spell:levitate@will
+Beast Speech ;; spell:speak with animals@will
+Beguiling Influence ;; skill:deception,persuasion
+Bewitching Whispers ;; pre:cl7 ; spell:compulsion@slot1/lr
+Book of Ancient Secrets ;; pre:Pact of the Tome ; spell?2:lv=1,rit@ritual
+Chains of Carceri ;; pre:cl15,Pact of the Chain ; spell:hold monster@will
+Devil's Sight ;; sense:Devil's Sight 120 ft.
+Dreadful Word ;; pre:cl7 ; spell:confusion@slot1/lr
+Eldritch Sight ;; spell:detect magic@will
+Eldritch Spear ;; pre:Eldritch Blast cantrip
+Eyes of the Rune Keeper
+Fiendish Vigor ;; spell:false life@will
+Gaze of Two Minds ;; act:A
+Lifedrinker ;; pre:cl12,Pact of the Blade ; flag:lifedrinker14
+Mask of Many Faces ;; spell:disguise self@will
+Master of Myriad Forms ;; pre:cl15 ; spell:alter self@will
+Minions of Chaos ;; pre:cl9 ; spell:conjure elemental@slot1/lr
+Mire the Mind ;; pre:cl5 ; spell:slow@slot1/lr
+Misty Visions ;; spell:silent image@will
+One with Shadows ;; pre:cl5 ; act:A
+Otherworldly Leap ;; pre:cl9 ; spell:jump@will
+Repelling Blast ;; pre:Eldritch Blast cantrip
+Sculptor of Flesh ;; pre:cl7 ; spell:polymorph@slot1/lr
+Sign of Ill Omen ;; pre:cl5 ; spell:bestow curse@slot1/lr
+Thief of Five Fates ;; spell:bane@slot1/lr
+Thirsting Blade ;; pre:cl5,Pact of the Blade ; extra:2
+Visions of Distant Realms ;; pre:cl15 ; spell:arcane eye@will
+Voice of the Chain Master ;; pre:Pact of the Chain
+Whispers of the Grave ;; pre:cl9 ; spell:speak with dead@will
+Witch Sight ;; pre:cl15
+Aspect of the Moon [XGE] :: You don't need to sleep and can't be forced to sleep by any means. To gain the benefits of a long rest you can spend all 8 hours doing light activity, such as reading your Book of Shadows and keeping watch. ;; pre:Pact of the Tome
+Cloak of Flies [XGE] :: Bonus action: a 5-ft aura of buzzing flies surrounds you (total cover blocks it) until you are incapacitated or dismiss it as a bonus action. You have advantage on Charisma (Intimidation) checks and disadvantage on all other Charisma checks. Any other creature that starts its turn in the aura takes poison damage equal to your Cha mod (min 0). 1/short or long rest. ;; pre:cl5 ; act:B ; use:1/sr ; roll:Cloak of Flies=max(0,cha) poison
+Eldritch Smite [XGE] :: Once per turn when you hit a creature with your pact weapon, spend a warlock spell slot to deal an extra 1d8 force damage plus 1d8 per level of the slot, and you can knock the target prone if it is Huge or smaller. ;; pre:cl5,Pact of the Blade ; act:S
+Ghostly Gaze [XGE] :: Action: see through solid objects to 30 ft, with darkvision in that range if you don't already have it, for 1 minute or until your concentration ends (as if on a spell). You perceive objects as ghostly, transparent images. 1/short or long rest. ;; pre:cl7 ; act:A ; use:1/sr
+Gift of the Depths [XGE] :: You can breathe underwater and have a swimming speed equal to your walking speed. Cast *water breathing* without a slot, 1/long rest. ;; pre:cl5 ; swim:= ; spell:water breathing@1/lr
+Gift of the Ever-Living Ones [XGE] :: Whenever you regain HP while your familiar is within 100 ft, treat any dice rolled to determine the amount as having rolled their maximum. ;; pre:Pact of the Chain
+Grasp of Hadar [XGE] :: Once on each of your turns when you hit a creature with *eldritch blast*, you can move it in a straight line 10 ft closer to you. ;; pre:Eldritch Blast cantrip
+Improved Pact Weapon [XGE] :: Your pact weapon can be your spellcasting focus for warlock spells. It gains +1 to attack and damage rolls unless it is a magic weapon that already has a bonus to them. The weapon you conjure can be a shortbow, longbow, light crossbow, or heavy crossbow. ;; pre:Pact of the Blade ; flag:improvedpact
+Lance of Lethargy [XGE] :: Once on each of your turns when you hit a creature with *eldritch blast*, you can reduce its speed by 10 ft until the end of your next turn. ;; pre:Eldritch Blast cantrip
+Maddening Hex [XGE] :: Bonus action: the target of your *hex* or of a warlock feature of yours that curses, such as Hexblade's Curse or Sign of Ill Omen, and each creature you choose that you can see within 5 ft of it take psychic damage equal to your Cha mod (min 1). You must be able to see the cursed target and it must be within 30 ft. ;; pre:cl5 ; act:B ; roll:Maddening Hex=max(1,cha) psychic
+Relentless Hex [XGE] :: Bonus action: teleport up to 30 ft to an open space you can see within 5 ft of the target of your *hex* or of a warlock feature of yours that curses. You must be able to see the cursed target. ;; pre:cl7 ; act:B
+Shroud of Shadow [XGE] :: Cast *invisibility* at will without a slot. ;; pre:cl15 ; spell:invisibility@will
+Tomb of Levistus [XGE] :: Reaction, when you take damage: entomb yourself in ice that melts at the end of your next turn. Gain 10 temporary HP per warlock level, which absorb as much of the triggering damage as possible. Right after taking the damage you have vulnerability to fire, speed 0, and are incapacitated. These effects, including any remaining temporary HP, end when the ice melts. 1/short or long rest. ;; pre:cl5 ; act:R ; use:1/sr ; roll:Tomb of Levistus=10*cl
+Trickster's Escape [XGE] :: Cast *freedom of movement* on yourself without a slot. 1/long rest. ;; pre:cl7 ; spell:freedom of movement@1/lr
+Bond of the Talisman [TCE] :: While someone else wears your talisman, use your action to teleport to the open space closest to them, if you are on the same plane. The wearer can do the same, using their action to teleport to you. Uses: PB/long rest. ;; pre:cl12,Pact of the Talisman ; act:A ; use:pb/lr
+Eldritch Mind [TCE] :: Advantage on Constitution saves to maintain concentration on a spell. ;; adv:Constitution saves to maintain concentration
+Far Scribe [TCE] :: A new page appears in your Book of Shadows. With your permission, a creature can use its action to write its name there, up to PB names. Cast *sending* targeting a creature whose name is on the page, without a slot or material components: you write the message on the page. The target hears it in its mind, and any reply appears on the page, vanishing after 1 minute. As an action you can magically erase a name by touching it. ;; pre:cl5,Pact of the Tome ; spell:sending@will
+Gift of the Protectors [TCE] :: A new page appears in your Book of Shadows. With your permission, a creature can use its action to write its name there, up to PB names. When a creature whose name is on it drops to 0 HP but isn't killed outright, it magically drops to 1 HP instead. 1/long rest. As an action you can magically erase a name by touching it. ;; pre:cl9,Pact of the Tome ; act:S ; use:1/lr
+Investment of the Chain Master [TCE] :: When you cast *find familiar*, the familiar gains these:\n- A flying or swimming speed of 40 ft (your pick).\n- Bonus action: command it to take the Attack action.\n- Its weapon attacks count as magical for overcoming immunity and resistance to nonmagical attacks.\n- If it forces a save, it uses your spell save DC.\n- Reaction, when it takes damage: give it resistance to that damage. ;; pre:Pact of the Chain ; act:B ; act:R
+Protection of the Talisman [TCE] :: When the wearer of your talisman fails a save, they can add 1d4 to the roll, possibly turning it into a success. Uses: PB/long rest. ;; pre:cl7,Pact of the Talisman ; use:pb/lr ; roll:Talisman=1d4
+Rebuke of the Talisman [TCE] :: Reaction, when the wearer of your talisman is hit by an attacker you can see within 30 ft of you: deal psychic damage to the attacker equal to your PB and push it up to 10 ft away from the wearer. ;; pre:Pact of the Talisman ; act:R ; roll:Rebuke=pb psychic
+Undying Servitude [TCE] :: Cast *animate dead* without a slot. 1/long rest. ;; pre:cl5 ; spell:animate dead@1/lr
+
+@list style14 fighter | srd=srd_fighter_fighting-style
+Archery ;; atkb:ranged+2
+Defense ;; ac:+1!armored
+Dueling ;; dmgb:duel+2
+Great Weapon Fighting
+Protection ;; act:R
+Two-Weapon Fighting ;; flag:twf
+Blind Fighting [TCE] :: Blindsight 10 ft: in that range you effectively see anything that isn't behind total cover, even if you are blinded or in darkness, and you can see an invisible creature there unless it successfully hides from you. ;; bs:10
+Interception [TCE] :: Reaction, when a creature you can see hits a target other than you within 5 ft of you with an attack: reduce the damage by 1d10 + PB. You must be wielding a shield or a simple or martial weapon. ;; act:R ; roll:Interception=1d10+pb
+Superior Technique [TCE] :: You learn one Battle Master maneuver (save DC 8 + PB + Str or Dex mod, your choice) and gain one superiority die, a d6, which adds to any others you have. It returns on a short or long rest. ;; list?1:maneuvers14 ; use:1/sr:Superiority Die (d6) ; roll:Superiority Die=1d6
+Thrown Weapon Fighting [TCE] :: You can draw a weapon with the thrown property as part of the attack you make with it. When you hit with a ranged attack using a thrown weapon, +2 to the damage roll. ;; dmgb:thrown+2
+Unarmed Fighting [TCE] :: Your unarmed strikes deal 1d6 + Str mod bludgeoning damage, or 1d8 if you aren't wielding any weapons or a shield when you attack. At the start of each of your turns you can deal 1d4 bludgeoning damage to one creature you are grappling. ;; flag:unarmed=1d8 ; roll:Grapple damage=1d4 bludgeoning
+@list style14 paladin | srd=srd_paladin_fighting-style
+Defense ;; ac:+1!armored
+Dueling ;; dmgb:duel+2
+Great Weapon Fighting
+Protection ;; act:R
+Blessed Warrior [TCE] :: You learn two cleric cantrips. They count as paladin spells for you and use Charisma. Whenever you gain a level in this class you can replace one with another cleric cantrip. ;; spell?2:cls=cleric,lv=0@at
+Blind Fighting [TCE] :: Blindsight 10 ft: in that range you effectively see anything that isn't behind total cover, even if you are blinded or in darkness, and you can see an invisible creature there unless it successfully hides from you. ;; bs:10
+Interception [TCE] :: Reaction, when a creature you can see hits a target other than you within 5 ft of you with an attack: reduce the damage by 1d10 + PB. You must be wielding a shield or a simple or martial weapon. ;; act:R ; roll:Interception=1d10+pb
+@list style14 ranger | srd=srd_ranger_fighting-style
+Archery ;; atkb:ranged+2
+Defense ;; ac:+1!armored
+Dueling ;; dmgb:duel+2
+Two-Weapon Fighting ;; flag:twf
+Blind Fighting [TCE] :: Blindsight 10 ft: in that range you effectively see anything that isn't behind total cover, even if you are blinded or in darkness, and you can see an invisible creature there unless it successfully hides from you. ;; bs:10
+Druidic Warrior [TCE] :: You learn two druid cantrips. They count as ranger spells for you and use Wisdom. Whenever you gain a level in this class you can replace one with another druid cantrip. ;; spell?2:cls=druid,lv=0@at
+Thrown Weapon Fighting [TCE] :: You can draw a weapon with the thrown property as part of the attack you make with it. When you hit with a ranged attack using a thrown weapon, +2 to the damage roll. ;; dmgb:thrown+2
+@list style14 swords | srd=srd_fighter_fighting-style
+Dueling ;; dmgb:duel+2
+Two-Weapon Fighting ;; flag:twf
+
+@list maneuvers14
+Ambush [TCE] :: When you make a Dexterity (Stealth) check or roll initiative, spend a superiority die and add it to the roll, if you aren't incapacitated.
+Bait and Switch [TCE] :: When you are within 5 ft of a creature on your turn, spend a superiority die and switch places with it, if you spend at least 5 ft of movement and it is willing and not incapacitated. This movement provokes no opportunity attacks. Roll the die: until the start of your next turn, you or it (your pick) has a bonus to AC equal to the number.
+Brace [TCE] :: Reaction, when a creature you can see moves into the reach of the melee weapon you are wielding: spend a superiority die and make one attack against it with that weapon. If it hits, add the die to the damage.
+Commander's Strike :: When you take the Attack action on your turn, forgo one attack and use a bonus action to direct an ally who can see or hear you: spend a superiority die. That creature can immediately use its reaction to make one weapon attack, adding the die to the damage.
+Commanding Presence [TCE] :: When you make a Charisma (Intimidation), Charisma (Performance), or Charisma (Persuasion) check, spend a superiority die and add it to the check.
+Disarming Attack :: When you hit a creature with a weapon attack, spend a superiority die and add it to the damage. The target makes a Strength save or drops one object it is holding that you choose, which lands at its feet.
+Distracting Strike :: When you hit a creature with a weapon attack, spend a superiority die and add it to the damage. The next attack roll against the target by someone other than you has advantage if made before the start of your next turn.
+Evasive Footwork :: When you move, spend a superiority die and add the number rolled to your AC until you stop moving.
+Feinting Attack :: Bonus action, spend a superiority die: choose a creature within 5 ft. You have advantage on your next attack roll against it this turn. If that attack hits, add the die to the damage.
+Goading Attack :: When you hit a creature with a weapon attack, spend a superiority die and add it to the damage. The target makes a Wisdom save or has disadvantage on all attack rolls against targets other than you until the end of your next turn.
+Grappling Strike [TCE] :: Right after you hit a creature with a melee attack on your turn, spend a superiority die and try to grapple the target as a bonus action. Add the die to your Strength (Athletics) check.
+Lunging Attack :: When you make a melee weapon attack on your turn, spend a superiority die to increase your reach for that attack by 5 ft. If you hit, add the die to the damage.
+Maneuvering Attack :: When you hit a creature with a weapon attack, spend a superiority die and add it to the damage. Choose a friendly creature who can see or hear you; it can use its reaction to move up to half its speed without provoking opportunity attacks from the target of your attack.
+Menacing Attack :: When you hit a creature with a weapon attack, spend a superiority die and add it to the damage. The target makes a Wisdom save or is frightened of you until the end of your next turn.
+Parry :: Reaction, when another creature damages you with a melee attack: spend a superiority die and reduce the damage by the number rolled + your Dex mod.
+Precision Attack :: When you make a weapon attack roll against a creature, spend a superiority die and add it to the roll. You can do so before or after making the attack roll, but before any effects of the attack are applied.
+Pushing Attack :: When you hit a creature with a weapon attack, spend a superiority die and add it to the damage. If the target is Large or smaller it makes a Strength save or is pushed up to 15 ft away from you.
+Quick Toss [TCE] :: Bonus action, spend a superiority die: make a ranged attack with a weapon that has the thrown property (you can draw it as part of this). If you hit, add the die to the damage.
+Rally :: Bonus action, spend a superiority die: choose a friendly creature who can see or hear you. It gains temporary HP equal to the number rolled + your Cha mod.
+Riposte :: Reaction, when a creature misses you with a melee attack: spend a superiority die and make a melee weapon attack against it. If you hit, add the die to the damage.
+Sweeping Attack :: When you hit a creature with a melee weapon attack, spend a superiority die. Choose another creature within 5 ft of the original target and within your reach. If the original attack roll would hit it, it takes damage equal to the number rolled, of the original attack's type.
+Tactical Assessment [TCE] :: When you make an Intelligence (Investigation), Intelligence (History), or Wisdom (Insight) check, spend a superiority die and add it to the check.
+Trip Attack :: When you hit a creature with a weapon attack, spend a superiority die and add it to the damage. If the target is Large or smaller it makes a Strength save or is knocked prone.
+
+@list maneuvers24
+Ambush :: When you make a Dexterity (Stealth) check or an Initiative roll, spend a Superiority Die and add it to the roll, unless you are Incapacitated.
+Bait and Switch :: When you are within 5 ft of a creature on your turn, spend a Superiority Die and switch places with it, if you spend at least 5 ft of movement and it is willing and not Incapacitated. This movement provokes no Opportunity Attacks. Roll the die: until the start of your next turn, you or it (your pick) has a bonus to AC equal to the number.
+Commander's Strike :: When you take the Attack action on your turn, swap one attack to direct an ally: choose a willing creature who can see or hear you and spend a Superiority Die. It can immediately use its Reaction to make one attack with a weapon or an Unarmed Strike, adding the die to the damage on a hit.
+Commanding Presence :: When you make a Charisma (Intimidation, Performance, or Persuasion) check, spend a Superiority Die and add it to the roll.
+Disarming Attack :: When you hit a creature with an attack roll, spend a Superiority Die and add it to the damage. The target makes a Strength save or drops one object you choose that it is holding; the object lands in its space.
+Distracting Strike :: When you hit a creature with an attack roll, spend a Superiority Die and add it to the damage. The next attack roll against the target by someone other than you has Advantage if made before the start of your next turn.
+Evasive Footwork :: Bonus Action, spend a Superiority Die: take the Disengage action, and add the die to your AC until the start of your next turn.
+Feinting Attack :: Bonus Action, spend a Superiority Die: choose a creature within 5 ft. You have Advantage on your next attack roll against it this turn. If that attack hits, add the die to the damage.
+Goading Attack :: When you hit a creature with an attack roll, spend a Superiority Die and add it to the damage. The target makes a Wisdom save or has Disadvantage on attack rolls against targets other than you until the end of your next turn.
+Lunging Attack :: Bonus Action, spend a Superiority Die: take the Dash action. If you move at least 5 ft in a straight line right before hitting with a melee attack as part of the Attack action this turn, add the die to that attack's damage.
+Maneuvering Attack :: When you hit a creature with an attack roll, spend a Superiority Die and add it to the damage. Choose a willing creature who can see or hear you; it can use its Reaction to move up to half its Speed without provoking an Opportunity Attack from the target of your attack.
+Menacing Attack :: When you hit a creature with an attack roll, spend a Superiority Die and add it to the damage. The target makes a Wisdom save or is Frightened until the end of your next turn.
+Parry :: Reaction, when another creature damages you with a melee attack roll: spend a Superiority Die and reduce the damage by the roll + your Str or Dex mod (your choice).
+Precision Attack :: When you miss with an attack roll, spend a Superiority Die and add it to the attack roll, possibly making it hit.
+Pushing Attack :: When you hit a creature with an attack roll using a weapon or an Unarmed Strike, spend a Superiority Die and add it to the damage. If the target is Large or smaller it makes a Strength save or is pushed up to 15 ft directly away from you.
+Rally :: Bonus Action, spend a Superiority Die: choose an ally within 30 ft who can see or hear you. It gains Temporary HP equal to the roll + half your Fighter level (round down).
+Riposte :: Reaction, when a creature misses you with a melee attack roll: spend a Superiority Die and make a melee attack roll with a weapon or an Unarmed Strike against it. On a hit, add the die to the damage.
+Sweeping Attack :: When you hit a creature with a melee attack roll using a weapon or an Unarmed Strike, spend a Superiority Die. Choose another creature within 5 ft of the original target and within your reach. If the original attack roll would hit it, it takes damage equal to the number rolled, of the original attack's type.
+Tactical Assessment :: When you make an Intelligence (History or Investigation) check or a Wisdom (Insight) check, spend a Superiority Die and add it to the check.
+Trip Attack :: When you hit a creature with an attack roll using a weapon or an Unarmed Strike, spend a Superiority Die and add it to the damage. If the target is Large or smaller it makes a Strength save or has the Prone condition.
+Battle Shout [WOW] :: From the World of Warcraft expansion; its rules aren't confirmed here. ;; partial
+Demoralizing Shout [WOW] :: From the World of Warcraft expansion; its rules aren't confirmed here. ;; partial
+Heroic Leap [WOW] :: From the World of Warcraft expansion; its rules aren't confirmed here. ;; partial
+Mortal Strike [WOW] :: From the World of Warcraft expansion; its rules aren't confirmed here. ;; partial
+Warding Maneuver [WOW] :: From the World of Warcraft expansion; its rules aren't confirmed here. ;; partial
+
+@list arcane shots
+Banishing Arrow :: The creature hit makes a Charisma save or is banished to a harmless spot in the Feywild; its speed is 0 and it is incapacitated. At the end of its next turn it reappears in its space or the nearest open one. From 18th level the target also takes 2d6 force damage when the arrow hits.
+Beguiling Arrow :: The creature hit takes an extra 2d6 psychic damage (4d6 at 18th level). Choose one of your allies within 30 ft of the target; the target makes a Wisdom save or is charmed by that ally until the start of your next turn. It ends early if the ally attacks the charmed target, damages it, or forces it to make a save.
+Bursting Arrow :: Right after the arrow hits, the target and all other creatures within 10 ft of it take 2d6 force damage each (4d6 at 18th level).
+Enfeebling Arrow :: The creature hit takes an extra 2d6 necrotic damage (4d6 at 18th level). It makes a Constitution save or its weapon attacks deal half damage until the start of your next turn.
+Grasping Arrow :: The creature hit takes an extra 2d6 poison damage (4d6 at 18th level), its speed is reduced by 10 ft, and it takes 2d6 slashing damage (4d6 at 18th level) the first time on each turn it moves 1 ft or more without teleporting. The target or any creature that can reach it can use its action to remove the brambles with a Strength (Athletics) check against your Arcane Shot save DC. Otherwise they last 1 minute or until you use this option again.
+Piercing Arrow :: Make no attack roll. The arrow shoots a line 1 ft wide and 30 ft long, then vanishes, passing through objects and ignoring cover. Each creature in the line makes a Dexterity save, taking damage as if hit by the arrow plus an extra 1d6 piercing damage (2d6 at 18th level) on a failure, or half on a success.
+Seeking Arrow :: Make no attack roll. Choose one creature you have seen in the past minute. The arrow flies toward it, around corners if needed and ignoring three-quarters and half cover. If the target is within the weapon's long range and there is a path large enough for the arrow, it makes a Dexterity save, taking damage as if hit by the arrow plus an extra 1d6 force damage (2d6 at 18th level) and revealing its current location to you on a failure, or half damage and no location on a success.
+Shadow Arrow :: The creature hit takes an extra 2d6 psychic damage (4d6 at 18th level) and makes a Wisdom save or can't see anything farther than 5 ft away until the start of your next turn.
+
+@list runes
+Cloud Rune :: While you wear or carry the object, advantage on Dexterity (Sleight of Hand) and Charisma (Deception) checks.\n\nReaction, when you or a creature you can see within 30 ft is hit by an attack roll: invoke the rune and choose a different creature within 30 ft of you, other than the attacker. That creature becomes the attack's target, using the same roll, regardless of the attack's range. 1/short or long rest. ;; act:R ; use:{3:1,15:2}/sr
+Fire Rune :: While you wear or carry the object, your proficiency bonus is doubled for any check using a tool proficiency.\n\nWhen you hit a creature with a weapon attack, invoke the rune: it takes an extra 2d6 fire damage and makes a Strength save or is restrained for 1 minute. While restrained it takes 2d6 fire damage at the start of each of its turns; it can repeat the save at the end of each of its turns. 1/short or long rest. ;; act:S ; use:{3:1,15:2}/sr ; dc:con ; roll:Fire Rune=2d6 fire ; flag:toolexpertise
+Frost Rune :: While you wear or carry the object, advantage on Wisdom (Animal Handling) and Charisma (Intimidation) checks.\n\nBonus action: invoke the rune; for 10 minutes, +2 to all ability checks and saves that use Strength or Constitution. 1/short or long rest. ;; act:B ; use:{3:1,15:2}/sr
+Stone Rune :: While you wear or carry the object, advantage on Wisdom (Insight) checks, and darkvision 120 ft.\n\nReaction, when a creature you can see ends its turn within 30 ft: invoke the rune and force it to make a Wisdom save or be charmed by you for 1 minute. While charmed its speed is 0 and it is incapacitated; it repeats the save at the end of each of its turns. 1/short or long rest. ;; act:R ; use:{3:1,15:2}/sr ; dv:120 ; dc:con
+Hill Rune :: While you wear or carry the object, advantage on saves against being poisoned, and resistance to poison damage.\n\nBonus action: invoke the rune; for 1 minute, resistance to bludgeoning, piercing, and slashing damage. 1/short or long rest. ;; pre:cl7 ; act:B ; use:{3:1,15:2}/sr ; res:poison
+Storm Rune :: While you wear or carry the object, advantage on Intelligence (Arcana) checks, and you can't be surprised while you aren't incapacitated.\n\nBonus action: invoke the rune to enter a prophetic state for 1 minute or until you are incapacitated. Until it ends, when you or another creature you can see within 60 ft makes an attack roll, save, or ability check, use your reaction to give the roll advantage or disadvantage. 1/short or long rest. ;; pre:cl7 ; act:B ; use:{3:1,15:2}/sr
+
+@list disciplines
+Breath of Winter :: Spend 6 ki points to cast *cone of cold*. ;; pre:cl17 ; spell:cone of cold@ki6~wis
+Clench of the North Wind :: Spend 3 ki points to cast *hold person*. ;; pre:cl6 ; spell:hold person@ki3~wis
+Eternal Mountain Defense :: Spend 5 ki points to cast *stoneskin*, targeting yourself. ;; pre:cl17 ; spell:stoneskin@ki5~wis
+Fangs of the Fire Snake :: When you use the Attack action on your turn, spend 1 ki point: your unarmed strikes' reach grows by 10 ft for that action and the rest of the turn, and hits with them deal fire damage instead of bludgeoning. If you spend 1 more ki point when such an attack hits, it deals an extra 1d10 fire damage. ;; act:S ; useof:Ki Points
+Fist of Four Thunders :: Spend 2 ki points to cast *thunderwave*. ;; spell:thunderwave@ki2~wis
+Fist of Unbroken Air :: Action, spend 2 ki points: a creature within 30 ft makes a Strength save. On a failure it takes 3d10 bludgeoning damage plus 1d10 per additional ki point, and you can push it up to 20 ft away and knock it prone. On a success it takes half damage and isn't pushed or knocked prone. ;; act:A ; useof:Ki Points*2 ; dc:wis ; roll:Fist of Unbroken Air=3d10 bludgeoning
+Flames of the Phoenix :: Spend 4 ki points to cast *fireball*. ;; pre:cl11 ; spell:fireball@ki4~wis
+Gong of the Summit :: Spend 3 ki points to cast *shatter*. ;; pre:cl6 ; spell:shatter@ki3~wis
+Mist Stance :: Spend 4 ki points to cast *gaseous form*, targeting yourself. ;; pre:cl11 ; spell:gaseous form@ki4~wis
+Ride the Wind :: Spend 4 ki points to cast *fly*, targeting yourself. ;; pre:cl11 ; spell:fly@ki4~wis
+River of Hungry Flame :: Spend 5 ki points to cast *wall of fire*. ;; pre:cl17 ; spell:wall of fire@ki5~wis
+Rush of the Gale Spirits :: Spend 2 ki points to cast *gust of wind*. ;; spell:gust of wind@ki2~wis
+Shape the Flowing River :: Action, spend 1 ki point: choose an area of ice or water no larger than 30 ft on a side within 120 ft. Change water to ice or the reverse, and reshape ice in the area as you choose: raise or lower its elevation, create or fill a trench, erect or flatten a wall, or form a pillar. Changes can't exceed half the area's largest dimension. You can't shape ice to trap or injure a creature in the area. ;; act:A ; useof:Ki Points
+Sweeping Cinder Strike :: Spend 2 ki points to cast *burning hands*. ;; spell:burning hands@ki2~wis
+Water Whip :: Action, spend 2 ki points: a creature you can see within 30 ft makes a Dexterity save. On a failure it takes 3d10 bludgeoning damage plus 1d10 per additional ki point, and you can either knock it prone or pull it up to 25 ft closer. On a success it takes half damage and isn't pulled or knocked prone. ;; act:A ; useof:Ki Points*2 ; dc:wis ; roll:Water Whip=3d10 bludgeoning
+Wave of Rolling Earth :: Spend 6 ki points to cast *wall of stone*. ;; pre:cl17 ; spell:wall of stone@ki6~wis
+
+@list infusions
+Arcane Propulsion Armor :: Item: a suit of armor (requires attunement). The wearer has +5 ft walking speed. The armor includes gauntlets, each a magic melee weapon usable only when the hand holds nothing: proficient, 1d8 force damage, thrown 20/60 ft, returning right after the attack. It can't be removed against the wearer's will, and it replaces missing limbs. ;; pre:cl14
+Armor of Magical Strength :: Item: a suit of armor (requires attunement). 6 charges; regains 1d6 at dawn. The wearer can spend charges to: add their Int mod to a Strength check or Strength save (1 charge); or, as a reaction when they would be knocked prone, avoid it (1 charge).
+Boots of the Winding Path :: Item: a pair of boots (requires attunement). Bonus action: teleport up to 15 ft to an open space you can see that you occupied at some point during the current turn. ;; pre:cl6
+Enhanced Arcane Focus :: Item: a rod, staff, or wand (requires attunement). While holding it, +1 to spell attack rolls (+2 at 10th level), and ignore half cover when making a spell attack.
+Enhanced Defense :: Item: a suit of armor or a shield. +1 to AC while wearing or wielding it (+2 at 10th level).
+Enhanced Weapon :: Item: a simple or martial weapon. +1 to attack and damage rolls made with it (+2 at 10th level).
+Helm of Awareness :: Item: a helmet (requires attunement). Advantage on initiative rolls, and the wearer can't be surprised while not incapacitated. ;; pre:cl10
+Homunculus Servant :: Item: a gem or crystal worth at least 100 gp. You create a homunculus servant around it (see its stat block). It is friendly, obeys you, and acts right after your turn; it can move and use its reaction on its own but only Dodges unless you spend a bonus action to command another action. *Mending* restores 2d6 HP to it. ;; act:B
+Mind Sharpener :: Item: a suit of armor or robes. 4 charges; regains 1d4 at dawn. When the wearer fails a Constitution save to maintain concentration, they can use a reaction to spend 1 charge and succeed instead.
+Radiant Weapon :: Item: a simple or martial weapon (requires attunement). +1 to attack and damage rolls. The wielder can use a bonus action to make it shed bright light in a 30-ft radius and dim light 30 ft beyond, or put it out. 4 charges; regains 1d4 at dawn. Reaction right after being hit by an attack: spend 1 charge to force the attacker to make a Constitution save against your spell save DC or be blinded until the end of its next turn. ;; pre:cl6
+Repeating Shot :: Item: a simple or martial weapon with the ammunition property (requires attunement). +1 to attack and damage rolls for ranged attacks, and it ignores the loading property. If you load no ammunition, it produces its own, creating one piece of magic ammunition when you make a ranged attack with it.
+Replicate Magic Item :: Learn to replicate one magic item from this infusion's tables, or a common magic item other than a potion or scroll. You can learn this infusion more than once, choosing a different item each time. ;; text?1:Item ; repeat
+Repulsion Shield :: Item: a shield (requires attunement). +1 AC while wielding it. 4 charges; regains 1d4 at dawn. Reaction right after being hit by a melee attack: spend 1 charge to push the attacker up to 15 ft away. ;; pre:cl6
+Resistant Armor :: Item: a suit of armor (requires attunement). While worn, resistance to one of acid, cold, fire, force, lightning, necrotic, poison, psychic, radiant, or thunder damage, chosen when you infuse it. ;; pre:cl6
+Returning Weapon :: Item: a simple or martial weapon with the thrown property. +1 to attack and damage rolls, and it returns to the wielder's hand right after it is used to make a ranged attack.
+Spell-Refueling Ring :: Item: a ring (requires attunement). As an action, recover one spent spell slot of up to 3rd level. 1/dawn. ;; pre:cl6
+
+@list plans24
+Alchemy Jug
+Bag of Holding
+Cap of Water Breathing
+Common magic item (not a Potion, Scroll, or cursed) ;; text?1:Item ; repeat
+Goggles of Night
+Manifold Tool
+Repeating Shot
+Returning Weapon
+Rope of Climbing
+Sending Stones
+Shield, +1
+Wand of Magic Detection
+Wand of Secrets
+Wand of the War Mage, +1
+Weapon, +1
+Wraps of Unarmed Power, +1
+Armor, +1 ;; pre:cl6
+Boots of Elvenkind ;; pre:cl6
+Boots of the Winding Path ;; pre:cl6
+Cloak of Elvenkind ;; pre:cl6
+Cloak of the Manta Ray ;; pre:cl6
+Dazzling Weapon ;; pre:cl6
+Eyes of Charming ;; pre:cl6
+Eyes of Minute Seeing ;; pre:cl6
+Gloves of Thievery ;; pre:cl6
+Helm of Awareness ;; pre:cl6
+Lantern of Revealing ;; pre:cl6
+Mind Sharpener ;; pre:cl6
+Necklace of Adaptation ;; pre:cl6
+Pipes of Haunting ;; pre:cl6
+Repulsion Shield ;; pre:cl6
+Ring of Swimming ;; pre:cl6
+Ring of Water Walking ;; pre:cl6
+Sentinel Shield ;; pre:cl6
+Spell-Refueling Ring ;; pre:cl6
+Wand of Magic Missiles ;; pre:cl6
+Wand of Web ;; pre:cl6
+Weapon of Warning ;; pre:cl6
+Armor of Resistance ;; pre:cl10
+Dagger of Venom ;; pre:cl10
+Elven Chain ;; pre:cl10
+Ring of Feather Falling ;; pre:cl10
+Ring of Jumping ;; pre:cl10
+Ring of Mind Shielding ;; pre:cl10
+Shield, +2 ;; pre:cl10
+Uncommon Wondrous Item (not cursed) ;; pre:cl10 ; text?1:Item ; repeat
+Wand of the War Mage, +2 ;; pre:cl10
+Weapon, +2 ;; pre:cl10
+Wraps of Unarmed Power, +2 ;; pre:cl10
+Armor, +2 ;; pre:cl14
+Arrow-Catching Shield ;; pre:cl14
+Flame Tongue ;; pre:cl14
+Rare Wondrous Item (not cursed) ;; pre:cl14 ; text?1:Item ; repeat
+Ring of Free Action ;; pre:cl14
+Ring of Protection ;; pre:cl14
+Ring of the Ram ;; pre:cl14
+
+@list dread allegiance
+Bane :: Resistance to Psychic damage; *Minor Illusion*. ;; res:psychic ; spell:minor illusion@at~int
+Bhaal :: Resistance to Poison damage; *Blade Ward*. ;; res:poison ; spell:blade ward@at~int
+Myrkul :: Resistance to Necrotic damage; *Chill Touch*. ;; res:necrotic ; spell:chill touch@at~int
+
+@list armor model24
+Dreadnaught :: Force Demolisher and Giant Stature. ;; atk:Force Demolisher|int|1d10|force|10|armorer ; act:B:Giant Stature ; use:max(1,int)/lr:Giant Stature
+Guardian :: Thunder Pulse and Defensive Field. ;; atk:Thunder Pulse|int|1d8|thunder|5|armorer ; act:B:Defensive Field ; roll:Defensive Field Temporary HP=cl
+Infiltrator :: Lightning Launcher, Powered Steps, and Dampening Field. ;; atk:Lightning Launcher|int|1d6|lightning|90/300|armorer ; speed:+5 ; sadv:stealth
+@list armor model14
+Guardian :: Thunder Gauntlets and Defensive Field. ;; atk:Thunder Gauntlets|int|1d8|thunder|5 ; act:B:Defensive Field ; use:pb/lr:Defensive Field ; roll:Defensive Field temporary HP=cl
+Infiltrator :: Lightning Launcher, Powered Steps, and Dampening Field. ;; atk:Lightning Launcher|int|1d6|lightning|90/300 ; speed:+5 ; sadv:stealth
+
+@list totem spirit
+Bear :: While raging, resistance to all damage except psychic damage.
+Eagle :: While raging and not wearing heavy armor, other creatures have disadvantage on opportunity attacks against you, and you can Dash as a bonus action. ;; act:B
+Wolf :: While raging, your friends have advantage on melee attack rolls against any creature within 5 ft of you that is hostile to you.
+Elk [SCAG] :: While raging and not wearing heavy armor, +15 ft walking speed.
+Tiger [SCAG] :: While raging, add 10 ft to your long jump distance and 3 ft to your high jump distance.
+@list totem aspect
+Bear :: Your carrying capacity (including maximum load and maximum lift) is doubled, and you have advantage on Strength checks made to push, pull, lift, or break objects. ;; flag:carry2
+Eagle :: You see up to 1 mile away with no difficulty, discerning fine details as though looking at something no more than 100 ft away. Dim light doesn't impose disadvantage on your Wisdom (Perception) checks.
+Wolf :: You can track other creatures while traveling at a fast pace, and move stealthily while traveling at a normal pace.
+Elk [SCAG] :: Your travel pace is doubled, mounted or on foot, as is that of up to ten companions while they are within 60 ft of you and you aren't incapacitated.
+Tiger [SCAG] :: Proficiency in two skills: Athletics, Acrobatics, Stealth, or Survival. ;; skill?2:athletics,acrobatics,stealth,survival
+@list totem attunement
+Bear :: While raging, any creature within 5 ft of you that is hostile to you has disadvantage on attack rolls against targets other than you or another character with this feature. An enemy is immune if it can't see or hear you or can't be frightened.
+Eagle :: While raging, a flying speed equal to your current walking speed. You fall if you end your turn in the air with nothing else holding you aloft.
+Wolf :: While raging, use a bonus action on your turn to knock a Large or smaller creature prone when you hit it with a melee weapon attack. ;; act:B
+Elk [SCAG] :: While raging, use a bonus action during your move to pass through the space of a Large or smaller creature. It makes a Strength save (DC 8 + Str mod + PB) or is knocked prone and takes 1d12 + Str mod bludgeoning damage. ;; act:B ; dc:str ; roll:Elk charge=1d12+str
+Tiger [SCAG] :: While raging, if you move at least 20 ft in a straight line toward a Large or smaller target right before making a melee weapon attack against it, use a bonus action to make one more melee weapon attack against it. ;; act:B
+@list storm environment
+Desert :: Fire damage to all other creatures in the aura. From 6th level: resistance to fire damage. ;; res:fire#6
+Sea :: Lightning damage to one creature in the aura (Dexterity save for half). From 6th level: resistance to lightning damage, you can breathe underwater, and swimming speed 30 ft. ;; res:lightning#6 ; swim:30#6
+Tundra :: Temporary HP for creatures you choose in the aura. From 6th level: resistance to cold damage. ;; res:cold#6
+@list dragon ancestor
+Black (Acid) :: Damage type: acid.
+Blue (Lightning) :: Damage type: lightning.
+Brass (Fire) :: Damage type: fire.
+Bronze (Lightning) :: Damage type: lightning.
+Copper (Acid) :: Damage type: acid.
+Gold (Fire) :: Damage type: fire.
+Green (Poison) :: Damage type: poison.
+Red (Fire) :: Damage type: fire.
+Silver (Cold) :: Damage type: cold.
+White (Cold) :: Damage type: cold.
+@list divine affinity
+Good (cure wounds) :: You learn *cure wounds*. ;; spell:cure wounds@known
+Evil (inflict wounds) :: You learn *inflict wounds*. ;; spell:inflict wounds@known
+Law (bless) :: You learn *bless*. ;; spell:bless@known
+Chaos (bane) :: You learn *bane*. ;; spell:bane@known
+Neutrality (protection from evil and good) :: You learn *protection from evil and good*. ;; spell:protection from evil and good@known
+@list lunar phase
+Full Moon :: Current phase: Full Moon.
+New Moon :: Current phase: New Moon.
+Crescent Moon :: Current phase: Crescent Moon. ;; res:necrotic#14,radiant#14
+@list genie kind
+Dao (earth) :: Bludgeoning. ;; res:bludgeoning#6 ; expand:1=sanctuary|3=spike growth|5=meld into stone|7=stone shape|9=wall of stone
+Djinni (air) :: Thunder. ;; res:thunder#6 ; expand:1=thunderwave|3=gust of wind|5=wind wall|7=greater invisibility|9=seeming
+Efreeti (fire) :: Fire. ;; res:fire#6 ; expand:1=burning hands|3=scorching ray|5=fireball|7=fire shield|9=flame strike
+Marid (water) :: Cold. ;; res:cold#6 ; expand:1=fog cloud|3=blur|5=sleet storm|7=control water|9=cone of cold
+@list transmuter's stone
+Darkvision :: The holder has darkvision 60 ft. ;; dv:60
+Speed :: The holder has +10 ft speed while unencumbered. ;; speed:+10
+Constitution saves :: The holder is proficient in Constitution saves. ;; save:con
+Resistance :: The holder has resistance to one damage type. ;; res?1:acid,cold,fire,lightning,thunder
+
+@list draconic ancestry24
+Black (Acid) :: Damage type: Acid. ;; res:acid ; dmgtype:acid
+Blue (Lightning) :: Damage type: Lightning. ;; res:lightning ; dmgtype:lightning
+Brass (Fire) :: Damage type: Fire. ;; res:fire ; dmgtype:fire
+Bronze (Lightning) :: Damage type: Lightning. ;; res:lightning ; dmgtype:lightning
+Copper (Acid) :: Damage type: Acid. ;; res:acid ; dmgtype:acid
+Gold (Fire) :: Damage type: Fire. ;; res:fire ; dmgtype:fire
+Green (Poison) :: Damage type: Poison. ;; res:poison ; dmgtype:poison
+Red (Fire) :: Damage type: Fire. ;; res:fire ; dmgtype:fire
+Silver (Cold) :: Damage type: Cold. ;; res:cold ; dmgtype:cold
+White (Cold) :: Damage type: Cold. ;; res:cold ; dmgtype:cold
+@list draconic ancestry14
+Black (Acid) :: Acid; 5 by 30 ft line (Dexterity save). ;; res:acid
+Blue (Lightning) :: Lightning; 5 by 30 ft line (Dexterity save). ;; res:lightning
+Brass (Fire) :: Fire; 5 by 30 ft line (Dexterity save). ;; res:fire
+Bronze (Lightning) :: Lightning; 5 by 30 ft line (Dexterity save). ;; res:lightning
+Copper (Acid) :: Acid; 5 by 30 ft line (Dexterity save). ;; res:acid
+Gold (Fire) :: Fire; 15 ft cone (Dexterity save). ;; res:fire
+Green (Poison) :: Poison; 15 ft cone (Constitution save). ;; res:poison
+Red (Fire) :: Fire; 15 ft cone (Dexterity save). ;; res:fire
+Silver (Cold) :: Cold; 15 ft cone (Constitution save). ;; res:cold
+White (Cold) :: Cold; 15 ft cone (Constitution save). ;; res:cold
+@list chromatic ancestry
+Black (Acid) :: Acid. ;; res:acid
+Blue (Lightning) :: Lightning. ;; res:lightning
+Green (Poison) :: Poison. ;; res:poison
+Red (Fire) :: Fire. ;; res:fire
+White (Cold) :: Cold. ;; res:cold
+@list gem ancestry
+Amethyst (Force) :: Force. ;; res:force
+Crystal (Radiant) :: Radiant. ;; res:radiant
+Emerald (Psychic) :: Psychic. ;; res:psychic
+Sapphire (Thunder) :: Thunder. ;; res:thunder
+Topaz (Necrotic) :: Necrotic. ;; res:necrotic
+@list metallic ancestry
+Brass (Fire) :: Fire. ;; res:fire
+Bronze (Lightning) :: Lightning. ;; res:lightning
+Copper (Acid) :: Acid. ;; res:acid
+Gold (Fire) :: Fire. ;; res:fire
+Silver (Cold) :: Cold. ;; res:cold
+@list elven lineage
+Drow :: Darkvision range becomes 120 ft. You know *Dancing Lights*; *Faerie Fire* at level 3; *Darkness* at level 5. ;; dv:120 ; spell:dancing lights@at ; spell:faerie fire@1/lr+#3 ; spell:darkness@1/lr+#5
+High Elf :: You know *Prestidigitation*, and after a Long Rest can replace it with a different Wizard cantrip; *Detect Magic* at level 3; *Misty Step* at level 5. ;; spell:prestidigitation@at ; spell:detect magic@1/lr+#3 ; spell:misty step@1/lr+#5
+Wood Elf :: Your Speed becomes 35 ft. You know *Druidcraft*; *Longstrider* at level 3; *Pass without Trace* at level 5. ;; speed:=35 ; spell:druidcraft@at ; spell:longstrider@1/lr+#3 ; spell:pass without trace@1/lr+#5
+@list gnomish lineage
+Forest Gnome :: You know *Minor Illusion* and always have *Speak with Animals* prepared; cast it without a slot PB times per Long Rest. ;; spell:minor illusion@at ; spell:speak with animals@pb/lr+
+Rock Gnome :: You know *Mending* and *Prestidigitation*, and can spend 10 minutes casting *Prestidigitation* to create a Tiny clockwork device (see the trait text). ;; spell:mending,prestidigitation@at
+@list giant ancestry
+Cloud's Jaunt :: As a Bonus Action, you magically teleport up to 30 feet to an unoccupied space you can see. ;; act:B ; use:pb/lr
+Fire's Burn :: When you hit a target with an attack roll and deal damage to it, you can also deal 1d10 Fire damage to that target. ;; act:S ; use:pb/lr ; roll:Fire's Burn=1d10 fire
+Frost's Chill :: When you hit a target with an attack roll and deal damage to it, you can also deal 1d6 Cold damage to that target and reduce its Speed by 10 feet until the start of your next turn. ;; act:S ; use:pb/lr ; roll:Frost's Chill=1d6 cold
+Hill's Tumble :: When you hit a Large or smaller creature with an attack roll and deal damage to it, you can give that target the Prone condition. ;; act:S ; use:pb/lr
+Stone's Endurance :: When you take damage, you can take a Reaction to roll 1d12. Add your Constitution modifier to the number rolled and reduce the damage by that total. ;; act:R ; use:pb/lr ; roll:Stone's Endurance=1d12+con
+Storm's Thunder :: When you take damage from a creature within 60 feet of you, you can take a Reaction to deal 1d8 Thunder damage to that creature. ;; act:R ; use:pb/lr ; roll:Storm's Thunder=1d8 thunder
+@list fiendish legacy
+Abyssal :: Resistance to Poison damage. You know *Poison Spray*; *Ray of Sickness* at level 3; *Hold Person* at level 5. ;; res:poison ; spell:poison spray@at ; spell:ray of sickness@1/lr+#3 ; spell:hold person@1/lr+#5
+Chthonic :: Resistance to Necrotic damage. You know *Chill Touch*; *False Life* at level 3; *Ray of Enfeeblement* at level 5. ;; res:necrotic ; spell:chill touch@at ; spell:false life@1/lr+#3 ; spell:ray of enfeeblement@1/lr+#5
+Infernal :: Resistance to Fire damage. You know *Fire Bolt*; *Hellish Rebuke* at level 3; *Darkness* at level 5. ;; res:fire ; spell:fire bolt@at ; spell:hellish rebuke@1/lr+#3 ; spell:darkness@1/lr+#5
+@list shifting24
+Beasthide :: When you shift, gain an extra 1d6 Temporary HP. While shifted, +1 AC. ;; roll:Temporary HP=1d6+2*pb
+Longtooth :: When you shift, and as a Bonus Action while shifted, make an Unarmed Strike with your fangs: 1d6 + Str mod Piercing damage. ;; roll:Temporary HP=2*pb ; atk:Longtooth Fangs|str|1d6|piercing|5
+Swiftstride :: While shifted, +10 ft Speed. Reaction, when a creature ends its turn within 5 ft of you: move up to 10 ft without provoking Opportunity Attacks. ;; roll:Temporary HP=2*pb ; act:R
+Wildhunt :: While shifted, Advantage on Wisdom checks, and no creature within 30 ft of you can have Advantage on an attack roll against you unless you are Incapacitated. ;; roll:Temporary HP=2*pb
+@list shifting14
+Beasthide :: When you shift, gain an extra 1d6 temporary HP. While shifted, +1 AC. ;; roll:Temporary HP=1d6+2*pb
+Longtooth :: When you shift, and as a bonus action on your other turns while shifted, make an unarmed strike with your fangs: 1d6 + Str mod piercing damage. ;; roll:Temporary HP=2*pb ; atk:Longtooth Fangs|str|1d6|piercing|5
+Swiftstride :: While shifted, +10 ft walking speed. Reaction, when a creature ends its turn within 5 ft of you: move up to 10 ft without provoking opportunity attacks. ;; roll:Temporary HP=2*pb ; act:R
+Wildhunt :: While shifted, advantage on Wisdom checks, and no creature within 30 ft of you can make an attack roll with advantage against you unless you're incapacitated. ;; roll:Temporary HP=2*pb
+@list half-elf high
+Elf Weapon Training :: Proficiency with the longsword, shortsword, shortbow, and longbow. ;; weapon:longsword,shortsword,shortbow,longbow
+Cantrip :: You know one wizard cantrip (Intelligence). ;; spell?1:cls=wizard,lv=0@at~int
+@list half-elf wood
+Elf Weapon Training :: Proficiency with the longsword, shortsword, shortbow, and longbow. ;; weapon:longsword,shortsword,shortbow,longbow
+Fleet of Foot :: Your base walking speed is 35 ft. ;; speed:=35
+Mask of the Wild :: You can try to hide even when only lightly obscured by foliage, heavy rain, falling snow, mist, and other natural phenomena.
+@list tiefling variant
+Infernal Legacy :: *Thaumaturgy*; *hellish rebuke* (3rd); *darkness* (5th). ;; spell:thaumaturgy@at~cha ; spell:hellish rebuke@1/lr~cha#3 ; spell:darkness@1/lr~cha#5
+Devil's Tongue :: You know *vicious mockery*. At 3rd level cast *charm person* as a 2nd-level spell; at 5th level cast *enthrall*. Each once per long rest. Charisma. ;; spell:vicious mockery@at~cha ; spell:charm person@1/lr~cha#3 ; spell:enthrall@1/lr~cha#5
+Hellfire :: As Infernal Legacy, but from 3rd level you cast *burning hands* as a 2nd-level spell instead of *hellish rebuke*. ;; spell:thaumaturgy@at~cha ; spell:burning hands@1/lr~cha#3 ; spell:darkness@1/lr~cha#5
+Winged :: Flying speed 30 ft while you aren't wearing heavy armor. ;; fly:30
+@list kobold legacy
+Craftiness :: Proficiency in Arcana, Investigation, Medicine, Sleight of Hand, or Survival. ;; skill?1:arcana,investigation,medicine,sleight of hand,survival
+Defiance :: Advantage on saves to avoid or end being frightened. ;; adv:Saves against being frightened
+Draconic Sorcery :: You know one sorcerer cantrip. Intelligence, Wisdom, or Charisma. ;; spell?1:cls=sorcerer,lv=0@at ; abil?int,wis,cha
+@list custom lineage trait
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Skill :: Proficiency in one skill of your choice. ;; skill?1:any
+@list animal enhancement
+Manta Glide :: When you fall and aren't incapacitated, subtract up to 100 ft from the fall when calculating damage, and move horizontally 2 ft for every 1 ft you descend.
+Nimble Climber :: Climbing speed equal to your walking speed. ;; climb:=
+Underwater Adaptation :: You can breathe air and water, and have a swimming speed equal to your walking speed. ;; swim:=
+Grappling Appendages :: Two special appendages grow alongside your arms. Each is a natural weapon for unarmed strikes: 1d6 + Str mod bludgeoning. Right after hitting, you can try to grapple the target as a bonus action. They can't precisely manipulate anything or wield weapons, magic items, or other specialized equipment. ;; pre:lvl5 ; atk:Grappling Appendage|str|1d6|bludgeoning|5 ; act:B
+Carapace :: +1 AC while you're not wearing heavy armor. ;; pre:lvl5 ; ac:+1!h
+Acid Spit :: Action: spray acid at a creature or object you can see within 30 ft. It makes a Dexterity save (DC 8 + Con mod + PB) or takes 2d10 acid damage (3d10 at 11th level, 4d10 at 17th). Uses: Con mod (min 1)/long rest. ;; pre:lvl5 ; act:A ; use:max(1,con)/lr ; dc:con ; roll:Acid Spit={L5:2,11:3,17:4}d10 acid
+@list planar scion
+Astral Plane :: Resistance to psychic damage; *message*. ;; res:psychic ; spell:message@at
+Chaotic Outer Plane :: Resistance to poison damage; *minor illusion*. ;; res:poison ; spell:minor illusion@at
+Evil Outer Plane :: Resistance to necrotic damage; *chill touch*. ;; res:necrotic ; spell:chill touch@at
+Good Outer Plane :: Resistance to radiant damage; *sacred flame*. ;; res:radiant ; spell:sacred flame@at
+Lawful Outer Plane :: Resistance to force damage; *guidance*. ;; res:force ; spell:guidance@at
+The Outlands :: Resistance to psychic damage; *mage hand*. ;; res:psychic ; spell:mage hand@at

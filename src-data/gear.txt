@@ -1,0 +1,24 @@
+Arcane Focus, Crystal | focus | 10 | 1
+Arcane Focus, Orb | focus | 20 | 3
+Arcane Focus, Rod | focus | 10 | 2
+Arcane Focus, Staff | focus | 5 | 4
+Arcane Focus, Wand | focus | 10 | 1
+Alms Box | gear | 0 | 0
+Block of Incense | gear | 0.01 | 0
+Censer | gear | 0 | 0
+Vestments | gear | 1 | 4
+Bag of Sand | gear | 0 | 0
+Small Knife | gear | 0 | 0.5
+Quill | gear | 0.02 | 0
+Winter Blanket | gear | 0.5 | 3
+Belaying Pin (Club) | gear | 0.1 | 2
+Lucky Charm | gear | 0 | 0
+Component Pouch | focus | 25 | 2
+Riding Horse | mount | 75 | 0
+Draft Horse | mount | 50 | 0
+Warhorse | mount | 400 | 0
+Pony | mount | 30 | 0
+Mule | mount | 8 | 0
+Camel | mount | 50 | 0
+Mastiff | mount | 25 | 0
+Elephant | mount | 200 | 0

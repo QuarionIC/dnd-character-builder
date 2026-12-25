@@ -1,0 +1,803 @@
+@race Dragonborn | PHB24 | 24 | M | 30 | srd=srd-2024_dragonborn
+Draconic Ancestry ;; list?1:draconic ancestry24
+Breath Weapon ;; act:S ; use:pb/lr ; dc:con ; roll:Breath Weapon={L1:1,5:2,11:3,17:4}d10
+Damage Resistance
+Darkvision ;; dv:60
+Draconic Flight #5 ;; act:B ; use:1/lr
+@race Dwarf | PHB24 | 24 | M | 30 | srd=srd-2024_dwarf
+Darkvision ;; dv:120
+Dwarven Resilience ;; res:poison ; adv:Saves against Poisoned
+Dwarven Toughness ;; hp:lvl
+Stonecunning ;; act:B ; use:pb/lr
+@race Elf | PHB24 | 24 | M | 30 | srd=srd-2024_elf
+Darkvision ;; dv:60
+Elven Lineage ;; list?1:elven lineage ; abil?int,wis,cha
+Fey Ancestry ;; adv:Saves against Charmed
+Keen Senses ;; skill?1:insight,perception,survival
+Trance
+@race Gnome | PHB24 | 24 | S | 30 | srd=srd-2024_gnome
+Darkvision ;; dv:60
+Gnomish Cunning ;; adv:Intelligence, Wisdom, and Charisma saves
+Gnomish Lineage ;; list?1:gnomish lineage ; abil?int,wis,cha
+@race Goliath | PHB24 | 24 | M | 35 | srd=srd-2024_goliath
+Giant Ancestry ;; list?1:giant ancestry
+Large Form #5 ;; act:B ; use:1/lr
+Powerful Build ;; flag:carry2
+@race Halfling | PHB24 | 24 | S | 30 | srd=srd-2024_halfling
+Brave ;; adv:Saves against Frightened
+Halfling Nimbleness
+Luck
+Naturally Stealthy
+@race Human | PHB24 | 24 | S/M | 30 | srd=srd-2024_human
+Resourceful
+Skillful ;; skill?1:any
+Versatile ;; feat?1:origin
+@race Orc | PHB24 | 24 | M | 30 | srd=srd-2024_orc
+Adrenaline Rush ;; act:B ; use:pb/sr ; roll:Temporary HP=pb
+Darkvision ;; dv:120
+Relentless Endurance ;; act:S ; use:1/lr
+@race Tiefling | PHB24 | 24 | S/M | 30 | srd=srd-2024_tiefling
+Darkvision ;; dv:60
+Fiendish Legacy ;; list?1:fiendish legacy ; abil?int,wis,cha
+Otherworldly Presence ;; spell:thaumaturgy@at
+@race Aasimar | PHB24 | 24 | S/M | 30
+Celestial Resistance :: Resistance to Necrotic and Radiant damage. ;; res:necrotic,radiant
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Healing Hands :: Magic action: touch a creature and roll a number of d4s equal to your PB; it regains that many HP. 1/Long Rest. ;; act:A ; use:1/lr ; roll:Healing Hands=pbd4
+Light Bearer :: You know *Light* (Charisma). ;; spell:light@at~cha
+Celestial Revelation #3 :: Bonus Action: transform for 1 minute or until you end it (no action), choosing an option each time. Once on each of your turns before it ends, add extra damage equal to your PB to one target when you deal damage to it with an attack or spell. The type is Necrotic for Necrotic Shroud, Radiant for the others. 1/Long Rest.\n- **Heavenly Wings:** Fly Speed equal to your Speed.\n- **Inner Radiance:** Shed Bright Light in a 10-ft radius and Dim Light 10 ft beyond; at the end of each of your turns, each creature within 10 ft of you takes Radiant damage equal to your PB.\n- **Necrotic Shroud:** Creatures other than your allies within 10 ft make a Charisma save (DC 8 + Cha mod + PB) or are Frightened until the end of your next turn. ;; act:B ; use:1/lr ; dc:cha ; roll:Extra damage=pb
+
+@race Changeling | EFA | 24 | S/M | 30 | type=Fey
+Changeling Instincts :: Proficiency in two of: Deception, Insight, Intimidation, Performance, Persuasion. ;; skill?2:deception,insight,intimidation,performance,persuasion
+Shape-Shifter :: As an action, change your appearance and voice: coloration, hair length, sex, height, weight, and size (Small or Medium). You can look like a member of another species, but not a specific creature you've never seen, and must keep the same basic arrangement of limbs. Your statistics and equipment don't change. While shape-shifted you have Advantage on Charisma checks. You stay in the form until you take an action to revert or change again, or you die. ;; act:A
+@race Kalashtar | EFA | 24 | M | 30 | type=Aberration
+Dual Mind :: Advantage on Wisdom and Charisma saves. ;; adv:Wisdom and Charisma saves
+Mental Discipline :: Resistance to Psychic damage. ;; res:psychic
+Mind Link :: Telepathy with a range of 10 ft times your level. As a Magic action while speaking telepathically to a creature, let it answer you telepathically for 1 hour or until you end this with another Magic action. ;; act:A ; roll:Telepathy range (ft)=10*lvl
+Severed from Dreams :: You can't be targeted by *Dream*. After a Long Rest you gain proficiency in one skill of your choice until your next Long Rest. ;; skill?1:any
+@race Khoravar | EFA | 24 | S/M | 30
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Fey Ancestry :: Advantage on saves to avoid or end Charmed. ;; adv:Saves against Charmed
+Fey Gift :: You know *Friends*. After a Long Rest you can replace it with a different cantrip from the Cleric, Druid, or Wizard list. Intelligence, Wisdom, or Charisma is your spellcasting ability for it (choose when you select this species). ;; spell:friends@at ; abil?int,wis,cha
+Lethargy Resilience :: When you fail a save to avoid or end Unconscious, you can succeed instead. You can't use this again until you finish 1d4 Long Rests. ;; act:S ; use:1/lr
+Skill Versatility :: Proficiency in one skill or with one tool. After a Long Rest you can replace it with another skill or tool. ;; skillortool?1:any
+@race Shifter | EFA | 24 | S/M | 30
+Bestial Instincts :: Proficiency in Acrobatics, Athletics, Intimidation, or Survival. ;; skill?1:acrobatics,athletics,intimidation,survival
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Shifting :: Bonus Action: take a more bestial form for 1 minute or until you revert as a Bonus Action. You gain Temporary HP equal to twice your PB and a benefit set by the option you chose with this species. Uses: PB/Long Rest. ;; act:B ; use:pb/lr ; list?1:shifting24
+@race Warforged | EFA | 24 | S/M | 30 | type=Construct
+Construct Resilience :: Resistance to Poison damage, and Advantage on saves to avoid or end Poisoned. ;; res:poison ; adv:Saves against Poisoned
+Integrated Protection :: +1 AC. Armor you have donned can't be removed against your will while you're alive. ;; ac:+1
+Sentry's Rest :: You don't need sleep and magic can't put you to sleep. You finish a Long Rest in 6 hours if you spend them inactive and motionless; you appear inert but remain conscious.
+Specialized Design :: Proficiency in one skill and with one tool. ;; skill?1:any ; tool?1:any
+Tireless :: You don't gain Exhaustion levels from dehydration, malnutrition, or suffocation.
+
+@race Dhampir | RHW | 24 | S/M | 35
+Darkvision :: Darkvision 60 ft. ;; partial ; dv:60
+Spider Climb :: You have a Climb Speed equal to your Speed. See the book for climbing hands-free on ceilings. ;; partial ; climb:=
+Trace of Undeath :: See the book for this trait's effect. ;; partial
+Vampiric Bite :: You have a bite attack that can restore you when you feed. See the book for its damage, uses, and healing. ;; partial ; act:S
+@race Hexblood | RHW | 24 | S/M | 30 | type=Fey
+Darkvision :: Darkvision 60 ft. ;; partial ; dv:60
+Eerie Token :: Make a token that carries messages (Distant Message) or lets you sense through it (Remote Viewing). See the book for ranges and uses. ;; partial ; act:B
+@race Lupin | RHW | 24 | S/M | 30
+Darkvision :: Darkvision 60 ft. ;; partial ; dv:60
+Feral Pounce :: See the book for this trait's effect. ;; partial
+Howl :: See the book for this trait's effect. ;; partial ; act:B
+Werewolf Instincts :: See the book for this trait's effect. ;; partial
+@race Reborn | RHW | 24 | S/M | 30
+Escaped Death :: See the book for this trait's effect. ;; partial
+Everlasting :: See the book for this trait's effect. ;; partial
+Knowledge from a Past Life :: See the book for this trait's effect. ;; partial ; act:S
+Strange Endurance :: See the book for this trait's effect. ;; partial
+
+@race Boggart | LFL | 24 | S | 30
+Darkvision :: Darkvision 60 ft. ;; partial ; dv:60
+Fey Ancestry :: Advantage on saves to avoid or end Charmed. ;; partial ; adv:Saves against Charmed
+Fury of the Small :: Deal extra damage to a creature larger than you. See the source for amount and uses. ;; partial ; act:S
+Nimble Escape :: Disengage or Hide as a Bonus Action on each of your turns. ;; partial ; act:B
+@race Faerie | LFL | 24 | S | 30 | type=Fey
+Faerie Magic :: You know fey spells you can cast. See the source for the list. ;; partial
+Flight :: You have a Fly Speed. See the source for its limits. ;; partial ; fly:=
+@race Flamekin | LFL | 24 | M | 30
+Darkvision :: Darkvision 60 ft. ;; partial ; dv:60
+Fire Resistance :: Resistance to Fire damage. ;; partial ; res:fire
+Reach to the Blaze :: You know fire magic you can cast. See the source for the spells. ;; partial
+@race Kithkin | LFL | 24 | S | 30
+Brave :: Advantage on saves to avoid or end Frightened. ;; partial ; adv:Saves against Frightened
+Kithkin Nimbleness :: You can move through the space of a larger creature. See the source for limits. ;; partial
+Luck :: When you roll a 1 on the d20 of a D20 Test you can reroll it and must use the new roll. ;; partial
+Naturally Stealthy :: You can Hide when obscured only by a larger creature. ;; partial
+@race Lorwyn Changeling | LFL | 24 | S/M | 30 | type=Fey
+Shape Self :: Change your shape. See the source for limits. ;; partial ; act:A
+Darkvision :: Darkvision 60 ft. ;; partial ; dv:60
+Delightful Imitator :: See the source for this trait's effect. ;; partial
+Unpredictable Movement :: See the source for this trait's effect. ;; partial
+@race Lorwyn-Shadowmoor Elf | LFL | 24 | M | 30
+Darkvision :: Darkvision 60 ft. ;; partial ; dv:60
+Elven Lineage :: A lineage (Lorwyn or Shadowmoor) that grants cantrips and spells. See the source for the list. ;; partial ; text?1:Lineage
+Fey Ancestry :: Advantage on saves to avoid or end Charmed. ;; partial ; adv:Saves against Charmed
+Keen Senses :: Proficiency in Insight, Perception, or Survival. ;; partial ; skill?1:insight,perception,survival
+Trance :: You don't need sleep and can finish a Long Rest in 4 hours of trance. ;; partial
+@race Rimekin | LFL | 24 | M | 30
+Cold Fire Magic :: You know cold fire magic you can cast. See the source for the spells. ;; partial
+Cold Resistance :: Resistance to Cold damage. ;; partial ; res:cold
+Darkvision :: Darkvision 60 ft. ;; partial ; dv:60
+@race Bariaur | DROP | 24 | M | 30 | type=Celestial
+Darkvision :: Darkvision 60 ft. ;; partial ; dv:60
+Ram :: A charge or headbutt attack. See the source. ;; partial
+Stable Stance :: See the source for this trait's effect. ;; partial
+Wanderer's Instincts :: See the source for this trait's effect. ;; partial
+@race Duskling | DROP | 24 | M | 30 | type=Fey
+Darkvision :: Darkvision 60 ft. ;; partial ; dv:60
+Enhanced Jump :: Improves your jumps. See the source for distances. ;; partial
+Inner Magic :: See the source for this trait's effect. ;; partial
+
+@race Dracthyr | WOW | 24 | M | 30
+Traits :: Published in the World of Warcraft expansion (November 2026). Its traits aren't confirmed here; add them from the book. ;; partial
+@race Draenei | WOW | 24 | M | 30
+Traits :: Published in the World of Warcraft expansion (November 2026). Its traits aren't confirmed here; add them from the book. ;; partial
+@race Dwarf (Azeroth) | WOW | 24 | M | 30
+Traits :: Published in the World of Warcraft expansion (November 2026). Its traits aren't confirmed here; add them from the book. ;; partial
+@race Earthen | WOW | 24 | M | 30
+Traits :: Published in the World of Warcraft expansion (November 2026). Its traits aren't confirmed here; add them from the book. ;; partial
+@race Elf (Azeroth) | WOW | 24 | M | 30
+Traits :: Covers night, blood, high, nightborne, and void elves. Its traits aren't confirmed here; add them from the book. ;; partial ; text?1:Lineage
+@race Forsaken | WOW | 24 | M | 30
+Traits :: Published in the World of Warcraft expansion (November 2026). Its traits aren't confirmed here; add them from the book. ;; partial
+@race Gnome (Azeroth) | WOW | 24 | S | 30
+Traits :: Published in the World of Warcraft expansion (November 2026). Its traits aren't confirmed here; add them from the book. ;; partial
+@race Goblin (Azeroth) | WOW | 24 | S | 30
+Traits :: Published in the World of Warcraft expansion (November 2026). Its traits aren't confirmed here; add them from the book. ;; partial
+@race Haranir | WOW | 24 | M | 30
+Traits :: Published in the World of Warcraft expansion (November 2026). Its traits aren't confirmed here; add them from the book. ;; partial
+@race Human (Azeroth) | WOW | 24 | M | 30
+Traits :: Published in the World of Warcraft expansion (November 2026). Its traits aren't confirmed here; add them from the book. ;; partial
+@race Mechagnome | WOW | 24 | S | 30
+Traits :: Published in the World of Warcraft expansion (November 2026). Its traits aren't confirmed here; add them from the book. ;; partial
+@race Orc (Azeroth) | WOW | 24 | M | 30
+Traits :: Published in the World of Warcraft expansion (November 2026). Its traits aren't confirmed here; add them from the book. ;; partial
+@race Pandaren | WOW | 24 | M | 30
+Traits :: Published in the World of Warcraft expansion (November 2026). Its traits aren't confirmed here; add them from the book. ;; partial
+@race Tauren | WOW | 24 | M | 30
+Traits :: Published in the World of Warcraft expansion (November 2026). Its traits aren't confirmed here; add them from the book. ;; partial
+@race Troll | WOW | 24 | M | 30
+Traits :: Published in the World of Warcraft expansion (November 2026). Its traits aren't confirmed here; add them from the book. ;; partial
+@race Vulpera | WOW | 24 | S | 30
+Traits :: Published in the World of Warcraft expansion (November 2026). Its traits aren't confirmed here; add them from the book. ;; partial
+@race Worgen | WOW | 24 | M | 30
+Traits :: Published in the World of Warcraft expansion (November 2026). Its traits aren't confirmed here; add them from the book. ;; partial
+
+@race Dragonborn | PHB14 | 14 | M | 30 | srd=srd_dragonborn | asi=str+2,cha+1 | lang=common,draconic
+Draconic Ancestry ;; list?1:draconic ancestry14
+Breath Weapon ;; act:A ; use:1/sr ; dc:con ; roll:Breath Weapon={L1:2,6:3,11:4,16:5}d6
+Damage Resistance
+@race Dwarf | PHB14 | 14 | M | 25 | srd=srd_dwarf | asi=con+2 | lang=common,dwarvish | noheavy
+Darkvision ;; dv:60
+Dwarven Resilience ;; res:poison ; adv:Saves against poison
+Dwarven Combat Training ;; weapon:battleaxe,handaxe,light hammer,warhammer
+Tool Proficiency ;; tool?1:smith's tools/brewer's supplies/mason's tools
+Stonecunning
+@subrace Hill Dwarf | PHB14 | srd=srd_hill-dwarf | asi=wis+1
+Dwarven Toughness ;; hp:lvl
+@subrace Mountain Dwarf | PHB14 | asi=str+2
+Dwarven Armor Training :: Proficiency with light and medium armor. ;; armor:light,medium
+@subrace Duergar (Gray Dwarf) | SCAG | asi=str+1 | lang=undercommon
+Superior Darkvision :: Darkvision 120 ft. ;; dv:120
+Duergar Resilience :: Advantage on saves against illusions and against being charmed or paralyzed. ;; adv:Saves against illusions, charmed, or paralyzed
+Duergar Magic :: At 3rd level cast *enlarge/reduce* on yourself once (enlarge option only); at 5th level cast *invisibility* on yourself once. No material components, not in direct sunlight (sunlight has no effect on them once cast). Each returns on a long rest. Intelligence. ;; spell:enlarge/reduce@1/lr~int#3 ; spell:invisibility@1/lr~int#5
+Sunlight Sensitivity :: Disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight when you, your target, or whatever you are trying to perceive is in direct sunlight.
+@subrace Mark of Warding Dwarf | ERLW | asi=dex+1,int+1
+Warder's Intuition :: When you make an Intelligence (Investigation) check or an ability check with thieves' tools, roll 1d4 and add it. ;; roll:Warder's Intuition=1d4
+Wards and Seals :: Cast *alarm* and *mage armor* with this trait; from 3rd level also *arcane lock*. Each once per long rest, without material components. Intelligence. ;; spell:alarm,mage armor@1/lr~int ; spell:arcane lock@1/lr~int#3
+Spells of the Mark :: If you have Spellcasting or Pact Magic, these join your class list: *alarm*, *armor of Agathys*, *arcane lock*, *knock*, *glyph of warding*, *magic circle*, *Leomund's secret chest*, *Mordenkainen's faithful hound*, *antilife shell*.
+@race Elf | PHB14 | 14 | M | 30 | srd=srd_elf | asi=dex+2 | lang=common,elvish
+Darkvision ;; dv:60
+Keen Senses ;; skill:perception
+Fey Ancestry ;; adv:Saves against being charmed
+Trance
+@subrace High Elf | PHB14 | srd=srd_high-elf | asi=int+1
+Elf Weapon Training ;; weapon:longsword,shortsword,shortbow,longbow
+Cantrip ;; spell?1:cls=wizard,lv=0@at~int
+Extra Language ;; lang?1
+@subrace Wood Elf | PHB14 | asi=wis+1
+Elf Weapon Training :: Proficiency with the longsword, shortsword, shortbow, and longbow. ;; weapon:longsword,shortsword,shortbow,longbow
+Fleet of Foot :: Your base walking speed is 35 ft. ;; speed:=35
+Mask of the Wild :: You can try to hide even when only lightly obscured by foliage, heavy rain, falling snow, mist, and other natural phenomena.
+@subrace Drow (Dark Elf) | PHB14 | asi=cha+1
+Superior Darkvision :: Darkvision 120 ft. ;; dv:120
+Sunlight Sensitivity :: Disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight when you, your target, or whatever you are trying to perceive is in direct sunlight.
+Drow Magic :: You know *dancing lights*. At 3rd level cast *faerie fire* once per long rest; at 5th level cast *darkness* once per long rest. Charisma. ;; spell:dancing lights@at~cha ; spell:faerie fire@1/lr~cha#3 ; spell:darkness@1/lr~cha#5
+Drow Weapon Training :: Proficiency with rapiers, shortswords, and hand crossbows. ;; weapon:rapier,shortsword,hand crossbow
+@subrace Eladrin (DMG) | DMG14 | asi=int+1
+Elf Weapon Training :: Proficiency with the longsword, shortsword, shortbow, and longbow. ;; weapon:longsword,shortsword,shortbow,longbow
+Fey Step :: Cast *misty step* once with this trait. 1/short or long rest. ;; spell:misty step@1/sr
+@subrace Eladrin | MTF | asi=cha+1
+Fey Step :: Bonus action: teleport up to 30 ft to an open space you can see. 1/short or long rest. From 3rd level it gains an effect based on your season (DC 8 + PB + Cha mod); you can change season after a long rest.\n- **Autumn:** Right after you teleport, up to two creatures you can see within 10 ft make a Wisdom save or are charmed by you for 1 minute, or until you or your companions deal damage to them.\n- **Winter:** Before you teleport, one creature you can see within 5 ft makes a Wisdom save or is frightened of you until the end of your next turn.\n- **Spring:** Touch one willing creature within 5 ft: it teleports instead of you.\n- **Summer:** Right after you teleport, each creature you choose that you can see within 5 ft takes fire damage equal to your Cha mod (min 1). ;; act:B ; use:1/sr ; dc:cha ; text?1:Season
+@subrace Sea Elf | MTF | asi=con+1 | lang=aquan
+Sea Elf Training :: Proficiency with the spear, trident, light crossbow, and net. ;; weapon:spear,trident,light crossbow,net
+Child of the Sea :: Swimming speed 30 ft, and you can breathe air and water. ;; swim:30
+Friend of the Sea :: Using gestures and sounds, you can communicate simple ideas with any beast that has an innate swimming speed.
+@subrace Shadar-kai | MTF | asi=con+1
+Necrotic Resistance :: Resistance to necrotic damage. ;; res:necrotic
+Blessing of the Raven Queen :: Bonus action: teleport up to 30 ft to an open space you can see. 1/long rest. From 3rd level you also gain resistance to all damage until the start of your next turn. ;; act:B ; use:1/lr
+@subrace Pallid Elf | EGW | asi=wis+1
+Incisive Sense :: Advantage on Intelligence (Investigation) and Wisdom (Insight) checks. ;; sadv:investigation,insight
+Blessing of the Moon Weaver :: You know *light*. At 3rd level cast *sleep* once per long rest; at 5th level cast *invisibility* (targeting only yourself) once per long rest. No material components. Wisdom. ;; spell:light@at~wis ; spell:sleep@1/lr~wis#3 ; spell:invisibility@1/lr~wis#5
+@subrace Mark of Shadow Elf | ERLW | asi=cha+1
+Cunning Intuition :: When you make a Charisma (Performance) or Dexterity (Stealth) check, roll 1d4 and add it. ;; roll:Cunning Intuition=1d4
+Shape Shadows :: You know *minor illusion*. From 3rd level cast *invisibility* once per long rest. Charisma. ;; spell:minor illusion@at~cha ; spell:invisibility@1/lr~cha#3
+Spells of the Mark :: If you have Spellcasting or Pact Magic, these join your class list: *disguise self*, *silent image*, *darkness*, *pass without trace*, *clairvoyance*, *major image*, *greater invisibility*, *hallucinatory terrain*, *mislead*.
+@race Halfling | PHB14 | 14 | S | 25 | srd=srd_halfling | asi=dex+2 | lang=common,halfling
+Lucky
+Brave ;; adv:Saves against being frightened
+Halfling Nimbleness
+@subrace Lightfoot | PHB14 | srd=srd_lightfoot | asi=cha+1
+Naturally Stealthy
+@subrace Stout | PHB14 | asi=con+1
+Stout Resilience :: Advantage on saves against poison, and resistance to poison damage. ;; res:poison ; adv:Saves against poison
+@subrace Ghostwise | SCAG | asi=wis+1
+Silent Speech :: Speak telepathically to any creature within 30 ft. It understands you only if you share a language, and you can speak to one creature at a time. ;; sense:Telepathy 30 ft. (one creature)
+@subrace Lotusden | EGW | asi=wis+1
+Child of the Wood :: You know *druidcraft*. At 3rd level cast *entangle* once per long rest; at 5th level cast *spike growth* once per long rest. No material components. Wisdom. ;; spell:druidcraft@at~wis ; spell:entangle@1/lr~wis#3 ; spell:spike growth@1/lr~wis#5
+Timberwalk :: Ability checks to track you have disadvantage, and you can move across difficult terrain made of nonmagical plants and overgrowth without spending extra movement.
+@subrace Mark of Healing Halfling | ERLW | asi=wis+1
+Medical Intuition :: When you make a Wisdom (Medicine) check or an ability check with an herbalism kit, roll 1d4 and add it. ;; roll:Medical Intuition=1d4
+Healing Touch :: Cast *cure wounds* with this trait; from 3rd level also *lesser restoration*. Each once per long rest. Wisdom. ;; spell:cure wounds@1/lr~wis ; spell:lesser restoration@1/lr~wis#3
+Spells of the Mark :: If you have Spellcasting or Pact Magic, these join your class list: *cure wounds*, *healing word*, *lesser restoration*, *prayer of healing*, *aura of vitality*, *mass healing word*, *aura of purity*, *aura of life*, *greater restoration*.
+@subrace Mark of Hospitality Halfling | ERLW | asi=cha+1
+Ever Hospitable :: When you make a Charisma (Persuasion) check or an ability check with brewer's supplies or cook's utensils, roll 1d4 and add it. ;; roll:Ever Hospitable=1d4
+Innkeeper's Magic :: You know *prestidigitation*. Cast *purify food and drink* and *unseen servant* once each per long rest. Charisma. ;; spell:prestidigitation@at~cha ; spell:purify food and drink,unseen servant@1/lr~cha
+Spells of the Mark :: If you have Spellcasting or Pact Magic, these join your class list: *goodberry*, *sleep*, *aid*, *calm emotions*, *create food and water*, *Leomund's tiny hut*, *aura of purity*, *Mordenkainen's private sanctum*, *hallow*.
+@race Human | PHB14 | 14 | M | 30 | srd=srd_human | asi=str+1,dex+1,con+1,int+1,wis+1,cha+1 | lang=common,?1
+@subrace Standard | PHB14
+@subrace Variant Human | PHB14 | asi==?2x1
+Skills :: Proficiency in one skill of your choice. ;; skill?1:any
+Feat :: You gain one feat of your choice. ;; feat?1:any
+@subrace Mark of Finding Human | ERLW | asi==wis+2,con+1 | lang=goblin
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Hunter's Intuition :: When you make a Wisdom (Perception) or Wisdom (Survival) check, roll 1d4 and add it. ;; roll:Hunter's Intuition=1d4
+Finder's Magic :: Cast *hunter's mark* with this trait; from 3rd level also *locate object*. Each once per long rest. Wisdom. ;; spell:hunter's mark@1/lr~wis ; spell:locate object@1/lr~wis#3
+Spells of the Mark :: If you have Spellcasting or Pact Magic, these join your class list: *faerie fire*, *longstrider*, *locate animals or plants*, *locate object*, *clairvoyance*, *speak with plants*, *divination*, *locate creature*, *commune with nature*.
+@subrace Mark of Handling Human | ERLW | asi==wis+2,?1x1
+Wild Intuition :: When you make an Intelligence (Nature) or Wisdom (Animal Handling) check, roll 1d4 and add it. ;; roll:Wild Intuition=1d4
+Primal Connection :: Cast *animal friendship* and *speak with animals* once each per long rest. Wisdom. ;; spell:animal friendship,speak with animals@1/lr~wis
+The Bigger They Are :: From 3rd level you can target a monstrosity when you cast *animal friendship* or *speak with animals*, if its Intelligence is 3 or lower.
+Spells of the Mark :: If you have Spellcasting or Pact Magic, these join your class list: *animal friendship*, *speak with animals*, *beast sense*, *calm emotions*, *beacon of hope*, *conjure animals*, *aura of life*, *dominate beast*, *awaken*.
+@subrace Mark of Making Human | ERLW | asi==int+2,?1x1
+Artisan's Intuition :: When you make an Arcana check or an ability check with artisan's tools, roll 1d4 and add it. ;; roll:Artisan's Intuition=1d4
+Maker's Gift :: Proficiency with one kind of artisan's tools. ;; tool?1:artisan
+Spellsmith :: You know *mending*. Cast *magic weapon* once per long rest; with this trait it lasts 1 hour and needs no concentration. Intelligence. ;; spell:mending@at~int ; spell:magic weapon@1/lr~int
+Spells of the Mark :: If you have Spellcasting or Pact Magic, these join your class list: *identify*, *Tenser's floating disk*, *continual flame*, *magic weapon*, *conjure barrage*, *elemental weapon*, *fabricate*, *stone shape*, *creation*.
+@subrace Mark of Passage Human | ERLW | asi==dex+2,?1x1
+Courier's Speed :: Your base walking speed is 35 ft. ;; speed:=35
+Intuitive Motion :: When you make a Dexterity (Acrobatics) check or an ability check to operate or maintain a land vehicle, roll 1d4 and add it. ;; roll:Intuitive Motion=1d4
+Magical Passage :: Cast *misty step* once per long rest. Dexterity is not used; it needs no spellcasting ability. ;; spell:misty step@1/lr
+Spells of the Mark :: If you have Spellcasting or Pact Magic, these join your class list: *expeditious retreat*, *jump*, *misty step*, *pass without trace*, *blink*, *phantom steed*, *dimension door*, *freedom of movement*, *teleportation circle*.
+@subrace Mark of Sentinel Human | ERLW | asi==con+2,wis+1
+Sentinel's Intuition :: When you make a Wisdom (Insight) or Wisdom (Perception) check, roll 1d4 and add it. ;; roll:Sentinel's Intuition=1d4
+Guardian's Shield :: Cast *shield* once per long rest. Wisdom. ;; spell:shield@1/lr~wis
+Vigilant Guardian :: Reaction, when a creature you can see within 5 ft is hit by an attack roll: swap places with it, and you are hit by the attack instead. 1/long rest. ;; act:R ; use:1/lr
+Spells of the Mark :: If you have Spellcasting or Pact Magic, these join your class list: *compelled duel*, *shield of faith*, *warding bond*, *zone of truth*, *counterspell*, *protection from energy*, *death ward*, *guardian of faith*, *Bigby's hand*.
+@race Gnome | PHB14 | 14 | S | 25 | srd=srd_gnome | asi=int+2 | lang=common,gnomish
+Darkvision ;; dv:60
+Gnome Cunning ;; adv:Intelligence, Wisdom, and Charisma saves against magic
+@subrace Rock Gnome | PHB14 | srd=srd_rock-gnome | asi=con+1
+Artificer's Lore
+Tinker ;; tool:tinker's tools
+@subrace Forest Gnome | PHB14 | asi=dex+1
+Natural Illusionist :: You know *minor illusion* (Intelligence). ;; spell:minor illusion@at~int
+Speak with Small Beasts :: Through sounds and gestures you can communicate simple ideas with Small or smaller beasts.
+@subrace Deep Gnome (Svirfneblin) | MTF | asi=dex+1 | lang=undercommon
+Superior Darkvision :: Darkvision 120 ft. ;; dv:120
+Stone Camouflage :: Advantage on Dexterity (Stealth) checks to hide in rocky terrain.
+@subrace Mark of Scribing Gnome | ERLW | asi=cha+1
+Gifted Scribe :: When you make an Intelligence (History) check or an ability check with calligrapher's supplies, roll 1d4 and add it. ;; roll:Gifted Scribe=1d4
+Scribe's Insight :: You know *message*. Cast *comprehend languages* once per short or long rest; from 3rd level cast *magic mouth* once per long rest. Intelligence. ;; spell:message@at~int ; spell:comprehend languages@1/sr~int ; spell:magic mouth@1/lr~int#3
+Spells of the Mark :: If you have Spellcasting or Pact Magic, these join your class list: *comprehend languages*, *illusory script*, *animal messenger*, *silence*, *sending*, *tongues*, *arcane eye*, *confusion*, *dream*.
+@race Half-Elf | PHB14 | 14 | M | 30 | srd=srd_half-elf | asi=cha+2,?2x1 | lang=common,elvish,?1
+Darkvision ;; dv:60
+Fey Ancestry ;; adv:Saves against being charmed
+Skill Versatility ;; skill?2:any ; replacedby:variant
+@subrace Standard | PHB14
+@subrace Aquatic Descent | SCAG | drop=Skill Versatility
+Swimming Speed :: Replaces Skill Versatility. Swimming speed 30 ft. ;; swim:30
+@subrace Drow Descent | SCAG | drop=Skill Versatility
+Drow Magic :: Replaces Skill Versatility. You know *dancing lights*; at 3rd level cast *faerie fire* once per long rest; at 5th level cast *darkness* once per long rest. Charisma. ;; spell:dancing lights@at~cha ; spell:faerie fire@1/lr~cha#3 ; spell:darkness@1/lr~cha#5
+@subrace High Elf Descent | SCAG | drop=Skill Versatility
+High Elf Trait :: Replaces Skill Versatility. Pick Elf Weapon Training (longsword, shortsword, shortbow, longbow) or one wizard cantrip (Intelligence). ;; list?1:half-elf high
+@subrace Wood Elf Descent | SCAG | drop=Skill Versatility
+Wood Elf Trait :: Replaces Skill Versatility. Pick Elf Weapon Training, Fleet of Foot (35 ft walking speed), or Mask of the Wild. ;; list?1:half-elf wood
+@subrace Mark of Detection Half-Elf | ERLW | asi==wis+2,?1x1 | drop=Skill Versatility
+Deductive Intuition :: When you make an Intelligence (Investigation) or Wisdom (Insight) check, roll 1d4 and add it. ;; roll:Deductive Intuition=1d4
+Magical Detection :: Cast *detect magic* and *detect poison and disease*; from 3rd level also *see invisibility*. Each once per long rest. Intelligence. ;; spell:detect magic,detect poison and disease@1/lr~int ; spell:see invisibility@1/lr~int#3
+Spells of the Mark :: If you have Spellcasting or Pact Magic, these join your class list: *detect evil and good*, *detect poison and disease*, *detect thoughts*, *find traps*, *clairvoyance*, *nondetection*, *arcane eye*, *divination*, *legend lore*.
+@subrace Mark of Storm Half-Elf | ERLW | asi==cha+2,dex+1 | drop=Skill Versatility
+Windwright's Intuition :: When you make a Dexterity (Acrobatics) check or an ability check with navigator's tools, roll 1d4 and add it. ;; roll:Windwright's Intuition=1d4
+Storm's Boon :: Resistance to lightning damage. ;; res:lightning
+Headwinds :: You know *gust*. From 3rd level cast *gust of wind* once per long rest. Charisma. ;; spell:gust@at~cha ; spell:gust of wind@1/lr~cha#3
+Spells of the Mark :: If you have Spellcasting or Pact Magic, these join your class list: *feather fall*, *fog cloud*, *gust of wind*, *levitate*, *sleet storm*, *wind wall*, *conjure minor elementals*, *control water*, *conjure elemental*.
+@race Half-Orc | PHB14 | 14 | M | 30 | srd=srd_half-orc | asi=str+2,con+1 | lang=common,orc
+Darkvision ;; dv:60
+Menacing ;; skill:intimidation
+Relentless Endurance ;; act:S ; use:1/lr
+Savage Attacks
+@subrace Standard | PHB14
+@subrace Mark of Finding Half-Orc | ERLW | asi==wis+2,con+1 | lang=goblin | drop=Menacing,Relentless Endurance,Savage Attacks
+Hunter's Intuition :: When you make a Wisdom (Perception) or Wisdom (Survival) check, roll 1d4 and add it. ;; roll:Hunter's Intuition=1d4
+Finder's Magic :: Cast *hunter's mark* with this trait; from 3rd level also *locate object*. Each once per long rest. Wisdom. ;; spell:hunter's mark@1/lr~wis ; spell:locate object@1/lr~wis#3
+Spells of the Mark :: If you have Spellcasting or Pact Magic, these join your class list: *faerie fire*, *longstrider*, *locate animals or plants*, *locate object*, *clairvoyance*, *speak with plants*, *divination*, *locate creature*, *commune with nature*.
+@race Tiefling | PHB14 | 14 | M | 30 | srd=srd_tiefling | asi=cha+2 | lang=common,infernal
+Darkvision ;; dv:60
+Hellish Resistance ;; res:fire
+@subrace Standard (Asmodeus) | PHB14 | srd=srd_tiefling | asi=int+1
+Infernal Legacy ;; spell:thaumaturgy@at~cha ; spell:hellish rebuke@1/lr~cha#3 ; spell:darkness@1/lr~cha#5
+@subrace Feral | SCAG | asi==dex+2,int+1
+Infernal Legacy :: You know *thaumaturgy*. At 3rd level cast *hellish rebuke* as a 2nd-level spell once per long rest; at 5th level cast *darkness* once per long rest. Charisma. A variant below can replace this trait. ;; list?1:tiefling variant
+@subrace Baalzebul | MTF | asi=int+1
+Legacy of Maladomini :: You know *thaumaturgy*. At 3rd level cast *ray of sickness* as a 2nd-level spell; at 5th level cast *crown of madness*. Each once per long rest. Charisma. ;; spell:thaumaturgy@at~cha ; spell:ray of sickness@1/lr~cha#3 ; spell:crown of madness@1/lr~cha#5
+@subrace Dispater | MTF | asi=dex+1
+Legacy of Dis :: You know *thaumaturgy*. At 3rd level cast *disguise self*; at 5th level cast *detect thoughts*. Each once per long rest. Charisma. ;; spell:thaumaturgy@at~cha ; spell:disguise self@1/lr~cha#3 ; spell:detect thoughts@1/lr~cha#5
+@subrace Fierna | MTF | asi=wis+1
+Legacy of Phlegethos :: You know *friends*. At 3rd level cast *charm person* as a 2nd-level spell; at 5th level cast *suggestion*. Each once per long rest. Charisma. ;; spell:friends@at~cha ; spell:charm person@1/lr~cha#3 ; spell:suggestion@1/lr~cha#5
+@subrace Glasya | MTF | asi=dex+1
+Legacy of Malbolge :: You know *minor illusion*. At 3rd level cast *disguise self*; at 5th level cast *invisibility*. Each once per long rest. Charisma. ;; spell:minor illusion@at~cha ; spell:disguise self@1/lr~cha#3 ; spell:invisibility@1/lr~cha#5
+@subrace Levistus | MTF | asi=con+1
+Legacy of Stygia :: You know *ray of frost*. At 3rd level cast *armor of Agathys* as a 2nd-level spell; at 5th level cast *darkness*. Each once per long rest. Charisma. ;; spell:ray of frost@at~cha ; spell:armor of agathys@1/lr~cha#3 ; spell:darkness@1/lr~cha#5
+@subrace Mammon | MTF | asi=int+1
+Legacy of Minauros :: You know *mage hand*. At 3rd level cast *Tenser's floating disk* (returns on a short or long rest); at 5th level cast *arcane lock* once per long rest, with no material component. Charisma. ;; spell:mage hand@at~cha ; spell:tenser's floating disk@1/sr~cha#3 ; spell:arcane lock@1/lr~cha#5
+@subrace Mephistopheles | MTF | asi=int+1
+Legacy of Cania :: You know *mage hand*. At 3rd level cast *burning hands* as a 2nd-level spell; at 5th level cast *flame blade*. Each once per long rest. Charisma. ;; spell:mage hand@at~cha ; spell:burning hands@1/lr~cha#3 ; spell:flame blade@1/lr~cha#5
+@subrace Zariel | MTF | asi=str+1
+Legacy of Avernus :: You know *thaumaturgy*. At 3rd level cast *searing smite* as a 2nd-level spell; at 5th level cast *branding smite*. Each once per long rest. Charisma. ;; spell:thaumaturgy@at~cha ; spell:searing smite@1/lr~cha#3 ; spell:branding smite@1/lr~cha#5
+
+@race Aarakocra | MOTM | 14 | M | 30 | asi=flex
+Flight :: Flying speed equal to your walking speed. Not while wearing medium or heavy armor. ;; fly:=
+Talons :: Unarmed strikes with your talons deal 1d6 + Str mod slashing damage. ;; flag:unarmed=1d6 slashing
+Wind Caller :: From 3rd level cast *gust of wind* once per long rest without a material component, or with your slots. Intelligence, Wisdom, or Charisma (choose when you select this race). ;; spell:gust of wind@1/lr+#3 ; abil?int,wis,cha
+@race Aasimar | MOTM | 14 | S/M | 30 | asi=flex
+Celestial Resistance :: Resistance to necrotic and radiant damage. ;; res:necrotic,radiant
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Healing Hands :: Action: touch a creature and roll a number of d4s equal to your PB; it regains that many HP. 1/long rest. ;; act:A ; use:1/lr ; roll:Healing Hands=pbd4
+Light Bearer :: You know *light* (Charisma). ;; spell:light@at~cha
+Celestial Revelation #3 :: Choose one option at 3rd level. Bonus action: transform for 1 minute or until you end it as a bonus action. 1/long rest.\n- **Necrotic Shroud:** Creatures other than your allies within 10 ft that can see you make a Charisma save (DC 8 + PB + Cha mod) or are frightened of you until the end of your next turn. Once on each of your turns, deal extra necrotic damage equal to your PB to one target when you deal damage to it with an attack or spell.\n- **Radiant Consumption:** Shed bright light in a 10-ft radius and dim light 10 ft beyond; at the end of each of your turns each creature within 10 ft takes radiant damage equal to your PB. Once on each of your turns, deal extra radiant damage equal to your PB to one target when you deal damage to it with an attack or spell.\n- **Radiant Soul:** Flying speed equal to your walking speed. Once on each of your turns, deal extra radiant damage equal to your PB to one target when you deal damage to it with an attack or spell. ;; act:B ; use:1/lr ; dc:cha ; text?1:Revelation ; roll:Extra damage=pb
+@race Bugbear | MOTM | 14 | M | 30 | asi=flex
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Fey Ancestry :: Advantage on saves to avoid or end being charmed. ;; adv:Saves against being charmed
+Long-Limbed :: When you make a melee attack on your turn, your reach for it is 5 ft greater than normal.
+Powerful Build :: You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift. ;; flag:carry2
+Sneaky :: Proficiency in Stealth. You can move through and stop in a space large enough for a Small creature without squeezing. ;; skill:stealth
+Surprise Attack :: If you hit a creature with an attack roll, it takes an extra 2d6 damage if it hasn't taken a turn yet in the current combat. ;; roll:Surprise Attack=2d6
+@race Centaur | MOTM | 14 | M | 40 | asi=flex | type=Fey
+Charge :: If you move at least 30 ft straight toward a target and then hit it with a melee weapon attack on the same turn, you can make one hooves attack against it as a bonus action. ;; act:B
+Equine Build :: You count as one size larger when determining carrying capacity and the weight you can push or drag. A climb that requires hands and feet is hard for you: each foot costs 4 extra feet. A Medium or smaller creature can ride you if you allow it, but you act on your own. ;; flag:carry2
+Hooves :: Unarmed strikes with your hooves deal 1d6 + Str mod bludgeoning damage. ;; flag:unarmed=1d6 bludgeoning
+Natural Affinity :: Proficiency in Animal Handling, Medicine, Nature, or Survival. ;; skill?1:animal handling,medicine,nature,survival
+@race Changeling | MOTM | 14 | S/M | 30 | asi=flex | type=Fey
+Changeling Instincts :: Proficiency in two of: Deception, Insight, Intimidation, Performance, Persuasion. ;; skill?2:deception,insight,intimidation,performance,persuasion
+Shapechanger :: Action: change your appearance and voice: coloration, hair length, sex, height, weight, and size (Small or Medium). You can look like a member of another race, though your statistics don't change. You can't duplicate an individual you've never seen and must keep the same basic arrangement of limbs. Your clothing and equipment don't change. You stay in the form until you use an action to revert or you die. ;; act:A
+@race Deep Gnome | MOTM | 14 | S | 30 | asi=flex
+Darkvision :: Darkvision 120 ft. ;; dv:120
+Gift of the Svirfneblin :: From 3rd level cast *disguise self*, and from 5th level *nondetection*, once each per long rest without a material component, or with your slots. Intelligence, Wisdom, or Charisma. ;; spell:disguise self@1/lr+#3 ; spell:nondetection@1/lr+#5 ; abil?int,wis,cha
+Gnomish Magic Resistance :: Advantage on Intelligence, Wisdom, and Charisma saves against spells. ;; adv:Intelligence, Wisdom, and Charisma saves against spells
+Svirfneblin Camouflage :: When you make a Dexterity (Stealth) check, you can make it with advantage. Uses: PB/long rest. ;; act:S ; use:pb/lr
+@race Duergar | MOTM | 14 | M | 30 | asi=flex
+Darkvision :: Darkvision 120 ft. ;; dv:120
+Duergar Magic :: From 3rd level cast *enlarge/reduce*, and from 5th level *invisibility*, on yourself once each per long rest without a material component, or with your slots. Intelligence, Wisdom, or Charisma. ;; spell:enlarge/reduce@1/lr+#3 ; spell:invisibility@1/lr+#5 ; abil?int,wis,cha
+Dwarven Resilience :: Advantage on saves to avoid or end being poisoned, and resistance to poison damage. ;; res:poison ; adv:Saves against being poisoned
+Psionic Fortitude :: Advantage on saves to avoid or end being charmed or stunned. ;; adv:Saves against being charmed or stunned
+@race Eladrin | MOTM | 14 | M | 30 | asi=flex
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Fey Ancestry :: Advantage on saves to avoid or end being charmed. ;; adv:Saves against being charmed
+Fey Step :: Bonus action: teleport up to 30 ft to an open space you can see. Uses: PB/long rest. From 3rd level it gains an effect based on your season; you can change season after a long rest. Save DC: 8 + PB + Int, Wis, or Cha mod (choose when you select this race).\n- **Autumn:** Right after you teleport, up to two creatures you can see within 10 ft make a Wisdom save or are charmed by you for 1 minute, or until you or your companions deal damage to them.\n- **Winter:** Before you teleport, one creature you can see within 5 ft makes a Wisdom save or is frightened of you until the end of your next turn.\n- **Spring:** Touch one willing creature within 5 ft: it teleports instead of you, to an open space you can see within 30 ft of you.\n- **Summer:** Right after you teleport, each creature you choose that you can see within 5 ft takes fire damage equal to your PB. ;; act:B ; use:pb/lr ; abil?int,wis,cha ; text?1:Season
+Keen Senses :: Proficiency in Perception. ;; skill:perception
+Trance :: You don't need sleep and magic can't put you to sleep. You can finish a long rest in 4 hours of trance, staying conscious. After this trance you gain two proficiencies you lack until your next long rest, each with a weapon or a tool from the *Player's Handbook*. ;; text?2:Trance proficiency
+@race Fairy | MOTM | 14 | S | 30 | asi=flex | type=Fey
+Fairy Magic :: You know *druidcraft*. From 3rd level cast *faerie fire*, and from 5th level *enlarge/reduce*, once each per long rest without a material component, or with your slots. Intelligence, Wisdom, or Charisma. ;; spell:druidcraft@at ; spell:faerie fire@1/lr+#3 ; spell:enlarge/reduce@1/lr+#5 ; abil?int,wis,cha
+Flight :: Flying speed equal to your walking speed. Not while wearing medium or heavy armor. ;; fly:=
+@race Firbolg | MOTM | 14 | M | 30 | asi=flex
+Firbolg Magic :: Cast *detect magic* and *disguise self* once each per long rest, or with your slots. When you use this *disguise self* you can appear up to 3 ft shorter or taller. Intelligence, Wisdom, or Charisma. ;; spell:detect magic,disguise self@1/lr+ ; abil?int,wis,cha
+Hidden Step :: Bonus action: turn invisible until the start of your next turn, or until you attack, make a damage roll, or force someone to make a save. Uses: PB/long rest. ;; act:B ; use:pb/lr
+Powerful Build :: You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift. ;; flag:carry2
+Speech of Beast and Leaf :: Beasts, plants, and vegetation can understand the meaning of your words, though you can't necessarily understand them in return. Advantage on all Charisma checks to influence them.
+@race Air Genasi | MOTM | 14 | S/M | 35 | asi=flex
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Unending Breath :: You can hold your breath indefinitely while you aren't incapacitated.
+Lightning Resistance :: Resistance to lightning damage. ;; res:lightning
+Mingle with the Wind :: You know *shocking grasp*. From 3rd level cast *feather fall*, and from 5th level *levitate*, once each per long rest without a material component, or with your slots. Intelligence, Wisdom, or Charisma. ;; spell:shocking grasp@at ; spell:feather fall@1/lr+#3 ; spell:levitate@1/lr+#5 ; abil?int,wis,cha
+@race Earth Genasi | MOTM | 14 | S/M | 30 | asi=flex
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Earth Walk :: You can move across difficult terrain without spending extra movement if you are using your walking speed on the ground or a floor.
+Merge with Stone :: You know *blade ward* and can cast it as normal, or as a bonus action PB times per long rest. From 5th level cast *pass without trace* once per long rest without a material component, or with your slots. Intelligence, Wisdom, or Charisma. ;; spell:blade ward@at ; spell:pass without trace@1/lr+#5 ; act:B ; use:pb/lr ; abil?int,wis,cha
+@race Fire Genasi | MOTM | 14 | S/M | 30 | asi=flex
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Fire Resistance :: Resistance to fire damage. ;; res:fire
+Reach to the Blaze :: You know *produce flame*. From 3rd level cast *burning hands*, and from 5th level *flame blade*, once each per long rest without a material component, or with your slots. Intelligence, Wisdom, or Charisma. ;; spell:produce flame@at ; spell:burning hands@1/lr+#3 ; spell:flame blade@1/lr+#5 ; abil?int,wis,cha
+@race Water Genasi | MOTM | 14 | S/M | 30 | asi=flex
+Acid Resistance :: Resistance to acid damage. ;; res:acid
+Amphibious :: You can breathe air and water, and have a swimming speed equal to your walking speed. ;; swim:=
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Call to the Wave :: You know *acid splash*. From 3rd level cast *create or destroy water*, and from 5th level *water walk*, once each per long rest without a material component, or with your slots. Intelligence, Wisdom, or Charisma. ;; spell:acid splash@at ; spell:create or destroy water@1/lr+#3 ; spell:water walk@1/lr+#5 ; abil?int,wis,cha
+@race Githyanki | MOTM | 14 | M | 30 | asi=flex
+Astral Knowledge :: After a long rest, gain proficiency in one skill and with one weapon or tool of your choice from the *Player's Handbook* until the end of your next long rest. ;; skill?1:any ; text?1:Weapon or tool
+Githyanki Psionics :: You know *mage hand*, and the hand is invisible when you cast it with this trait. From 3rd level cast *jump*, and from 5th level *misty step*, once each per long rest, or with your slots. None need components. Intelligence, Wisdom, or Charisma. ;; spell:mage hand@at ; spell:jump@1/lr+#3 ; spell:misty step@1/lr+#5 ; abil?int,wis,cha
+Psychic Resilience :: Resistance to psychic damage. ;; res:psychic
+@race Githzerai | MOTM | 14 | M | 30 | asi=flex
+Githzerai Psionics :: You know *mage hand*, and the hand is invisible when you cast it with this trait. From 3rd level cast *shield*, and from 5th level *detect thoughts*, once each per long rest, or with your slots. None need components. Intelligence, Wisdom, or Charisma. ;; spell:mage hand@at ; spell:shield@1/lr+#3 ; spell:detect thoughts@1/lr+#5 ; abil?int,wis,cha
+Mental Discipline :: Advantage on saves to avoid or end being charmed or frightened. ;; adv:Saves against being charmed or frightened
+Psychic Resilience :: Resistance to psychic damage. ;; res:psychic
+@race Goblin | MOTM | 14 | S | 30 | asi=flex
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Fey Ancestry :: Advantage on saves to avoid or end being charmed. ;; adv:Saves against being charmed
+Fury of the Small :: When you damage a creature with an attack or spell and it is larger than you, deal extra damage equal to your PB. Uses: PB/long rest, no more than once per turn. ;; act:S ; use:pb/lr ; roll:Fury of the Small=pb
+Nimble Escape :: You can Disengage or Hide as a bonus action on each of your turns. ;; act:B
+@race Goliath | MOTM | 14 | M | 30 | asi=flex
+Little Giant :: Proficiency in Athletics, and you count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift. ;; skill:athletics ; flag:carry2
+Mountain Born :: Resistance to cold damage. You naturally acclimate to high altitudes, even above 20,000 ft. ;; res:cold
+Stone's Endurance :: Reaction, when you take damage: roll 1d12, add your Con mod, and reduce the damage by that total. Uses: PB/long rest. ;; act:R ; use:pb/lr ; roll:Stone's Endurance=1d12+con
+@race Harengon | MOTM | 14 | S/M | 30 | asi=flex
+Hare-Trigger :: Add your PB to initiative rolls. ;; init:pb
+Leporine Senses :: Proficiency in Perception. ;; skill:perception
+Lucky Footwork :: Reaction, when you fail a Dexterity save: roll 1d4 and add it, possibly turning the failure into a success. Not if you are prone or your speed is 0. ;; act:R ; roll:Lucky Footwork=1d4
+Rabbit Hop :: Bonus action: jump a number of feet equal to five times your PB without provoking opportunity attacks. Only if your speed is greater than 0. Uses: PB/long rest. ;; act:B ; use:pb/lr ; roll:Rabbit Hop (ft)=5*pb
+@race Hobgoblin | MOTM | 14 | M | 30 | asi=flex
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Fey Ancestry :: Advantage on saves to avoid or end being charmed. ;; adv:Saves against being charmed
+Fey Gift :: You can Help as a bonus action. Uses: PB/long rest. From 3rd level choose one of these each time you do:\n- **Hospitality:** You and the creature you help each gain temporary HP equal to 1d6 + your PB.\n- **Passage:** You and the creature you help each have +10 ft walking speed until the start of your next turn.\n- **Spite:** Until the start of your next turn, the first time the creature you help hits a target with an attack roll, that target has disadvantage on the next attack roll it makes within the next minute. ;; act:B ; use:pb/lr ; roll:Hospitality=1d6+pb
+Fortune from the Many :: If you miss with an attack roll or fail an ability check or save, gain a bonus to the roll equal to the number of allies you can see within 30 ft (max +3). Uses: PB/long rest. ;; act:S ; use:pb/lr
+@race Kenku | MOTM | 14 | S/M | 30 | asi=flex
+Expert Duplication :: When you copy writing or craftwork produced by yourself or someone else, you have advantage on any ability checks to make an exact duplicate.
+Kenku Recall :: Proficiency in two skills. When you make an ability check using any skill you are proficient in, you can give yourself advantage before rolling. Uses: PB/long rest. ;; skill?2:any ; act:S ; use:pb/lr
+Mimicry :: You can accurately mimic sounds you have heard, including voices. A creature can tell they are imitations only with a successful Wisdom (Insight) check against DC 8 + PB + Cha mod. ;; dc:cha
+@race Kobold | MOTM | 14 | S | 30 | asi=flex
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Draconic Cry :: Bonus action: let out a cry at your enemies within 10 ft. Until the start of your next turn you and your allies have advantage on attack rolls against any of those enemies that could hear you. Uses: PB/long rest. ;; act:B ; use:pb/lr
+Kobold Legacy :: Pick one:\n- **Craftiness:** Proficiency in Arcana, Investigation, Medicine, Sleight of Hand, or Survival.\n- **Defiance:** Advantage on saves to avoid or end being frightened.\n- **Draconic Sorcery:** One sorcerer cantrip (Intelligence, Wisdom, or Charisma). ;; list?1:kobold legacy
+@race Lizardfolk | MOTM | 14 | M | 30 | asi=flex
+Swim Speed :: Swimming speed equal to your walking speed. ;; swim:=
+Bite :: Unarmed strikes with your maw deal 1d6 + Str mod slashing damage. ;; flag:unarmed=1d6 slashing
+Hold Breath :: You can hold your breath for up to 15 minutes.
+Hungry Jaws :: Bonus action: make a special bite attack. If it hits, it deals its normal damage and you gain temporary HP equal to your PB. Uses: PB/long rest. ;; act:B ; use:pb/lr
+Natural Armor :: While you aren't wearing armor your AC is 13 + Dex mod. You can use it if armor you wear would leave you with a lower AC. A shield's benefits apply as normal. ;; acf:13+dex/s
+Nature's Intuition :: Proficiency in two of: Animal Handling, Medicine, Nature, Perception, Stealth, Survival. ;; skill?2:animal handling,medicine,nature,perception,stealth,survival
+@race Minotaur | MOTM | 14 | M | 30 | asi=flex
+Horns :: Unarmed strikes with your horns deal 1d6 + Str mod piercing damage. ;; flag:unarmed=1d6 piercing
+Goring Rush :: Right after you Dash on your turn and move at least 20 ft, you can make one melee attack with your horns as a bonus action. ;; act:B
+Hammering Horns :: Right after you hit a creature with a melee attack as part of the Attack action on your turn, you can use a bonus action to try to push it with your horns. It must be within 5 ft and no more than one size larger than you. It makes a Strength save (DC 8 + PB + Str mod) or is pushed up to 10 ft away. ;; act:B ; dc:str
+Labyrinthine Recall :: You always know which direction is north, and have advantage on any Wisdom (Survival) check to navigate or track.
+@race Orc | MOTM | 14 | M | 30 | asi=flex
+Adrenaline Rush :: You can Dash as a bonus action. Uses: PB/long rest. Whenever you do, gain temporary HP equal to your PB. ;; act:B ; use:pb/lr ; roll:Temporary HP=pb
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Powerful Build :: You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift. ;; flag:carry2
+Relentless Endurance :: When you are reduced to 0 HP but not killed outright, you can drop to 1 HP instead. 1/long rest. ;; act:S ; use:1/lr
+@race Satyr | MOTM | 14 | M | 35 | asi=flex | type=Fey
+Ram :: Unarmed strikes with your head deal 1d6 + Str mod bludgeoning damage. ;; flag:unarmed=1d6 bludgeoning
+Magic Resistance :: Advantage on saves against spells. ;; adv:Saves against spells
+Mirthful Leaps :: Whenever you make a long or high jump, roll a d8 and add the number to the feet you cover, even from standing. The extra distance costs movement as normal. ;; roll:Mirthful Leaps=1d8
+Reveler :: Proficiency in Performance and Persuasion and with one musical instrument. ;; skill:performance,persuasion ; tool?1:instrument
+@race Sea Elf | MOTM | 14 | M | 30 | asi=flex
+Child of the Sea :: Swimming speed equal to your walking speed, you can breathe air and water, and resistance to cold damage. ;; swim:= ; res:cold
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Fey Ancestry :: Advantage on saves to avoid or end being charmed. ;; adv:Saves against being charmed
+Friend of the Sea :: Aquatic animals have an affinity with you. You can communicate simple ideas to any beast that has a swimming speed. It can understand your words, though you can't necessarily understand it in return.
+Keen Senses :: Proficiency in Perception. ;; skill:perception
+Trance :: You don't need sleep and magic can't put you to sleep. You can finish a long rest in 4 hours of trance, staying conscious. After this trance you gain two proficiencies you lack until your next long rest, each with a weapon or a tool from the *Player's Handbook*. ;; text?2:Trance proficiency
+@race Shadar-kai | MOTM | 14 | M | 30 | asi=flex
+Blessing of the Raven Queen :: Bonus action: teleport up to 30 ft to an open space you can see. Uses: PB/long rest. From 3rd level you also gain resistance to all damage when you do, until the start of your next turn. ;; act:B ; use:pb/lr
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Fey Ancestry :: Advantage on saves to avoid or end being charmed. ;; adv:Saves against being charmed
+Keen Senses :: Proficiency in Perception. ;; skill:perception
+Necrotic Resistance :: Resistance to necrotic damage. ;; res:necrotic
+Trance :: You don't need sleep and magic can't put you to sleep. You can finish a long rest in 4 hours of trance, staying conscious. After this trance you gain two proficiencies you lack until your next long rest, each with a weapon or a tool from the *Player's Handbook*. ;; text?2:Trance proficiency
+@race Shifter | MOTM | 14 | S/M | 30 | asi=flex
+Bestial Instincts :: Proficiency in Acrobatics, Athletics, Intimidation, or Survival. ;; skill?1:acrobatics,athletics,intimidation,survival
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Shifting :: Bonus action: take a more bestial appearance for 1 minute, until you die, or until you revert as a bonus action. When you shift, gain temporary HP equal to twice your PB, plus a benefit from the option you choose. Uses: PB/long rest. ;; act:B ; use:pb/lr ; list?1:shifting14
+@race Tabaxi | MOTM | 14 | S/M | 30 | asi=flex
+Climb Speed :: Climbing speed equal to your walking speed. ;; climb:=
+Cat's Claws :: Unarmed strikes with your claws deal 1d6 + Str mod slashing damage. ;; flag:unarmed=1d6 slashing
+Cat's Talent :: Proficiency in Perception and Stealth. ;; skill:perception,stealth
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Feline Agility :: When you move on your turn in combat, you can double your speed until the end of the turn. Once you use this, you can't use it again until you move 0 ft on one of your turns. ;; act:S
+@race Tortle | MOTM | 14 | S/M | 30 | asi=flex
+Claws :: Unarmed strikes with your claws deal 1d6 + Str mod slashing damage. ;; flag:unarmed=1d6 slashing
+Hold Breath :: You can hold your breath for up to 1 hour.
+Natural Armor :: Your base AC is 17 (your Dex mod doesn't affect it). You can't wear light, medium, or heavy armor, but a shield's bonus applies as normal. ;; acf:17/s!only
+Nature's Intuition :: Proficiency in Animal Handling, Medicine, Nature, Perception, Stealth, or Survival. ;; skill?1:animal handling,medicine,nature,perception,stealth,survival
+Shell Defense :: Action: withdraw into your shell. Until you emerge you have +4 AC and advantage on Strength and Constitution saves; you are prone, your speed is 0 and can't increase, you have disadvantage on Dexterity saves, you can't take reactions, and the only action you can take is a bonus action to emerge. ;; act:A
+@race Triton | MOTM | 14 | M | 30 | asi=flex
+Swim Speed :: Swimming speed equal to your walking speed. ;; swim:=
+Amphibious :: You can breathe air and water.
+Control Air and Water :: Cast *fog cloud*; from 3rd level *gust of wind*; from 5th level *water walk*. Each once per long rest, or with your slots. Intelligence, Wisdom, or Charisma. ;; spell:fog cloud@1/lr+ ; spell:gust of wind@1/lr+#3 ; spell:water walk@1/lr+#5 ; abil?int,wis,cha
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Emissary of the Sea :: You can communicate simple ideas to any beast, elemental, or monstrosity that has a swimming speed. It can understand your words, though you can't necessarily understand it in return.
+Guardian of the Depths :: Resistance to cold damage. ;; res:cold
+@race Yuan-ti | MOTM | 14 | S/M | 30 | asi=flex
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Magic Resistance :: Advantage on saves against spells. ;; adv:Saves against spells
+Poison Resilience :: Advantage on saves to avoid or end being poisoned, and resistance to poison damage. ;; res:poison ; adv:Saves against being poisoned
+Serpentine Spellcasting :: You know *poison spray*. Cast *animal friendship* at will, targeting only snakes. From 3rd level cast *suggestion* once per long rest, or with your slots. Intelligence, Wisdom, or Charisma. ;; spell:poison spray@at ; spell:animal friendship@will ; spell:suggestion@1/lr+#3 ; abil?int,wis,cha
+
+@race Custom Lineage | TCE | 14 | S/M | 30 | asi=?1x2 | lang=common,?1
+Feat :: You gain one feat of your choice for which you qualify. ;; feat?1:any
+Variable Trait :: Pick darkvision 60 ft or proficiency in one skill of your choice. ;; list?1:custom lineage trait
+@race Dhampir | VRGR | 14 | S/M | 35 | asi=flex
+Ancestral Legacy :: If you replace a race with this lineage, you can keep any skill proficiencies and any climbing, flying, or swimming speed it gave you. Otherwise gain proficiency in two skills. ;; skill?2:any
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Deathless Nature :: You don't need to breathe.
+Spider Climb :: Climbing speed equal to your walking speed. From 3rd level you can move up, down, and across vertical surfaces and upside down along ceilings with your hands free. ;; climb:=
+Vampiric Bite :: Your bite is a natural weapon that counts as a simple melee weapon you are proficient with: 1d4 piercing, using Con for attack and damage. While missing half or more of your HP, you have advantage on attack rolls with it. When you hit a creature that isn't a construct or undead, you can empower yourself: regain HP equal to the piercing damage dealt, or gain a bonus to the next ability check or attack roll you make equal to it. Uses of the empowerment: PB/long rest. ;; atk:Vampiric Bite|con|1d4|piercing|5 ; act:S ; use:pb/lr
+@race Hexblood | VRGR | 14 | S/M | 30 | asi=flex | type=Fey
+Ancestral Legacy :: If you replace a race with this lineage, you can keep any skill proficiencies and any climbing, flying, or swimming speed it gave you. Otherwise gain proficiency in two skills. ;; skill?2:any
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Eerie Token :: Bonus action: harmlessly remove a lock of hair, a nail, or a tooth. It is imbued with magic until you finish a long rest. 1/long rest.\n- **Telepathic Message:** Action: send a message of up to 25 words to the creature holding the token, if it is within 10 miles.\n- **Remote Viewing:** Action, if the token is within 10 miles: for up to 1 minute see and hear from its location, while blinded and deafened to your own surroundings. This destroys the token. ;; act:B ; act:A:Use token ; use:1/lr
+Hex Magic :: Cast *disguise self* and *hex* once each per long rest, or with your slots. Intelligence, Wisdom, or Charisma. ;; spell:disguise self,hex@1/lr+ ; abil?int,wis,cha
+@race Reborn | VRGR | 14 | S/M | 30 | asi=flex
+Ancestral Legacy :: If you replace a race with this lineage, you can keep any skill proficiencies and any climbing, flying, or swimming speed it gave you. Otherwise gain proficiency in two skills. ;; skill?2:any
+Deathless Nature :: - Advantage on saves against disease and being poisoned, and resistance to poison damage.\n- Advantage on death saves.\n- You don't need to eat, drink, or breathe.\n- You don't need sleep and magic can't put you to sleep. You can finish a long rest in 4 hours if you spend them inactive and motionless, staying conscious. ;; res:poison ; adv:Saves against disease and being poisoned; death saves
+Knowledge from a Past Life :: When you make an ability check that uses a skill, roll a d6 after seeing the d20 and add it to the check. Uses: PB/long rest. ;; act:S ; use:pb/lr ; roll:Knowledge from a Past Life=1d6
+
+@race Chromatic Dragonborn | FTD | 14 | M | 30 | asi=flex
+Chromatic Ancestry :: Pick a dragon: it sets your damage type. ;; list?1:chromatic ancestry
+Breath Weapon :: When you take the Attack action on your turn, you can replace one attack with a 30-ft line 5 ft wide. Each creature in it makes a Dexterity save (DC 8 + Con mod + PB), taking 1d10 damage of your ancestry's type on a failure (2d10 at 5th level, 3d10 at 11th, 4d10 at 17th) or half on a success. Uses: PB/long rest. ;; act:S ; use:pb/lr ; dc:con ; roll:Breath Weapon={L1:1,5:2,11:3,17:4}d10
+Draconic Resistance :: Resistance to your ancestry's damage type.
+Chromatic Warding #5 :: Action: for 1 minute you are immune to your ancestry's damage type. 1/long rest. ;; act:A ; use:1/lr
+@race Gem Dragonborn | FTD | 14 | M | 30 | asi=flex
+Gem Ancestry :: Pick a dragon: it sets your damage type. ;; list?1:gem ancestry
+Breath Weapon :: When you take the Attack action on your turn, you can replace one attack with a 15-ft cone. Each creature in it makes a Dexterity save (DC 8 + Con mod + PB), taking 1d10 damage of your ancestry's type on a failure (2d10 at 5th level, 3d10 at 11th, 4d10 at 17th) or half on a success. Uses: PB/long rest. ;; act:S ; use:pb/lr ; dc:con ; roll:Breath Weapon={L1:1,5:2,11:3,17:4}d10
+Draconic Resistance :: Resistance to your ancestry's damage type.
+Psionic Mind :: Send telepathic messages to any creature you can see within 30 ft. You don't need to share a language, but it must understand at least one to comprehend you. ;; sense:Telepathy 30 ft. (send only)
+Gem Flight #5 :: Bonus action: spectral wings for 1 minute give you a flying speed equal to your walking speed, and you can hover. 1/long rest. ;; act:B ; use:1/lr
+@race Metallic Dragonborn | FTD | 14 | M | 30 | asi=flex
+Metallic Ancestry :: Pick a dragon: it sets your damage type. ;; list?1:metallic ancestry
+Breath Weapon :: When you take the Attack action on your turn, you can replace one attack with a 15-ft cone. Each creature in it makes a Dexterity save (DC 8 + Con mod + PB), taking 1d10 damage of your ancestry's type on a failure (2d10 at 5th level, 3d10 at 11th, 4d10 at 17th) or half on a success. Uses: PB/long rest. ;; act:S ; use:pb/lr ; dc:con ; roll:Breath Weapon={L1:1,5:2,11:3,17:4}d10
+Draconic Resistance :: Resistance to your ancestry's damage type.
+Metallic Breath Weapon #5 :: When you take the Attack action on your turn, you can replace one attack with a 15-ft cone of one of these. Save DC 8 + Con mod + PB. 1/long rest.\n- **Enervating Breath:** Constitution save or incapacitated until the start of your next turn.\n- **Repulsion Breath:** Strength save or pushed 20 ft away from you and knocked prone. ;; act:S ; use:1/lr ; dc:con
+@race Draconblood Dragonborn | EGW | 14 | M | 30 | asi=int+2,cha+1 | lang=common,draconic
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Draconic Ancestry :: Pick a dragon: it sets your breath weapon's damage type and shape. ;; list?1:draconic ancestry14
+Breath Weapon :: Action: each creature in the area makes a save (type set by your ancestry, DC 8 + Con mod + PB), taking 2d6 damage on a failure (3d6 at 6th level, 4d6 at 11th, 5d6 at 16th) or half on a success. 1/short or long rest. ;; act:A ; use:1/sr ; dc:con ; roll:Breath Weapon={L1:2,6:3,11:4,16:5}d6
+Forceful Presence :: When you make a Charisma (Intimidation or Persuasion) check, do so with advantage. 1/short or long rest. ;; act:S ; use:1/sr
+@race Ravenite Dragonborn | EGW | 14 | M | 30 | asi=str+2,con+1 | lang=common,draconic
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Draconic Ancestry :: Pick a dragon: it sets your breath weapon's damage type and shape. ;; list?1:draconic ancestry14
+Breath Weapon :: Action: each creature in the area makes a save (type set by your ancestry, DC 8 + Con mod + PB), taking 2d6 damage on a failure (3d6 at 6th level, 4d6 at 11th, 5d6 at 16th) or half on a success. 1/short or long rest. ;; act:A ; use:1/sr ; dc:con ; roll:Breath Weapon={L1:2,6:3,11:4,16:5}d6
+Vengeful Assault :: Reaction, when you take damage from a creature in range of a weapon you are wielding: make an attack with the weapon against it. 1/short or long rest. ;; act:R ; use:1/sr
+
+@race Changeling | ERLW | 14 | M | 30 | asi=cha+2,?1x1 | lang=common,?2
+Shapechanger :: Action: change your appearance and voice: coloration, hair length, sex, and height and weight, though not so much that your size changes. You can appear as a member of another race, but your statistics don't change. You can't duplicate a creature you've never seen, must keep the same basic arrangement of limbs, and your clothing and equipment don't change. You stay in the form until you use an action to revert or you die. ;; act:A
+Changeling Instincts :: Proficiency in two of: Deception, Insight, Intimidation, Persuasion. ;; skill?2:deception,insight,intimidation,persuasion
+@race Kalashtar | ERLW | 14 | M | 30 | asi=wis+2,cha+1 | lang=common,quori,?1
+Dual Mind :: Advantage on all Wisdom saves. ;; adv:Wisdom saves
+Mental Discipline :: Resistance to psychic damage. ;; res:psychic
+Mind Link :: Speak telepathically to any creature you can see within 10 ft times your level. You needn't share a language, but it must understand at least one. While speaking this way, use your action to let that creature speak telepathically with you for 1 hour or until you end this as an action; it must be able to see you and be within range. Only one creature at a time. ;; act:A ; roll:Range (ft)=10*lvl
+Severed from Dreams :: You are immune to spells and other magical effects that require you to dream, like *dream*, but not to those that put you to sleep, like *sleep*.
+@race Shifter | ERLW | 14 | M | 30 | lang=common
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Shifting :: Bonus action: take a more bestial appearance for 1 minute, until you die, or until you revert as a bonus action. Gain temporary HP equal to your level + Con mod (min 1), plus a benefit from your subrace. 1/short or long rest. ;; act:B ; use:1/sr ; roll:Shifting temporary HP=max(1,lvl+con)
+@subrace Beasthide | ERLW | asi=con+2,str+1
+Natural Athlete :: Proficiency in Athletics. ;; skill:athletics
+Shifting Feature :: When you shift gain an extra 1d6 temporary HP. While shifted, +1 AC. ;; roll:Extra temporary HP=1d6
+@subrace Longtooth | ERLW | asi=str+2,dex+1
+Fierce :: Proficiency in Intimidation. ;; skill:intimidation
+Shifting Feature :: While shifted, use your fangs to make an unarmed strike as a bonus action: 1d6 + Str mod piercing damage. ;; act:B ; atk:Longtooth Fangs|str|1d6|piercing|5
+@subrace Swiftstride | ERLW | asi=dex+2,cha+1
+Graceful :: Proficiency in Acrobatics. ;; skill:acrobatics
+Shifting Feature :: While shifted, +10 ft walking speed. Reaction, when a creature ends its turn within 5 ft of you: move up to 10 ft without provoking opportunity attacks. ;; act:R
+@subrace Wildhunt | ERLW | asi=wis+2,dex+1
+Natural Tracker :: Proficiency in Survival. ;; skill:survival
+Shifting Feature :: While shifted, advantage on Wisdom checks, and no creature within 30 ft of you can make an attack roll with advantage against you unless you're incapacitated.
+@race Warforged | ERLW | 14 | M | 30 | asi=con+2,?1x1 | lang=common,?1
+Constructed Resilience :: Advantage on saves against being poisoned, and resistance to poison damage. You don't need to eat, drink, or breathe. You are immune to disease. You don't need to sleep, and magic can't put you to sleep. ;; res:poison ; adv:Saves against being poisoned ; cimm:diseased
+Sentry's Rest :: When you take a long rest you must spend at least 6 hours inactive and motionless; you appear inert but aren't unconscious, and you see and hear as normal.
+Integrated Protection :: +1 AC. You can don only armor you are proficient with; doing so takes 1 hour of incorporating it into your body, and doffing it takes 1 hour, both possible during a rest. While you live, incorporated armor can't be removed against your will. ;; ac:+1
+Specialized Design :: Proficiency in one skill and with one tool. ;; skill?1:any ; tool?1:any
+
+@race Aasimar | VGM | 14 | M | 30 | asi=cha+2 | lang=common,celestial
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Celestial Resistance :: Resistance to necrotic and radiant damage. ;; res:necrotic,radiant
+Healing Hands :: Action: touch a creature; it regains HP equal to your level. 1/long rest. ;; act:A ; use:1/lr ; roll:Healing Hands=lvl
+Light Bearer :: You know *light* (Charisma). ;; spell:light@at~cha
+@subrace Protector | VGM | asi=wis+1
+Radiant Soul #3 :: Action: for 1 minute or until you end it as a bonus action, flying speed 30 ft, and once on each of your turns deal extra radiant damage equal to your level to one target when you deal damage to it with an attack or spell. 1/long rest. ;; act:A ; use:1/lr ; roll:Radiant Soul=lvl radiant
+@subrace Scourge | VGM | asi=con+1
+Radiant Consumption #3 :: Action: for 1 minute or until you end it as a bonus action, shed bright light in a 10-ft radius and dim light 10 ft beyond. At the end of each of your turns, you and each creature within 10 ft take radiant damage equal to half your level (rounded up). Once on each of your turns deal extra radiant damage equal to your level to one target when you deal damage to it with an attack or spell. 1/long rest. ;; act:A ; use:1/lr ; roll:Extra radiant damage=lvl radiant ; roll:Aura damage=ceil(lvl/2) radiant
+@subrace Fallen | VGM | asi=str+1
+Necrotic Shroud #3 :: Action: for 1 minute or until you end it as a bonus action. When you transform, other creatures within 10 ft that can see you make a Charisma save (DC 8 + PB + Cha mod) or are frightened of you until the end of your next turn. Once on each of your turns deal extra necrotic damage equal to your level to one target when you deal damage to it with an attack or spell. 1/long rest. ;; act:A ; use:1/lr ; dc:cha ; roll:Necrotic Shroud=lvl necrotic
+@race Bugbear | VGM | 14 | M | 30 | asi=str+2,dex+1 | lang=common,goblin
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Long-Limbed :: When you make a melee attack on your turn, your reach for it is 5 ft greater than normal.
+Powerful Build :: You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift. ;; flag:carry2
+Sneaky :: Proficiency in Stealth. ;; skill:stealth
+Surprise Attack :: If you surprise a creature and hit it with an attack on your first turn in combat, it takes an extra 2d6 damage. Once per combat. ;; roll:Surprise Attack=2d6
+@race Firbolg | VGM | 14 | M | 30 | asi=wis+2,str+1 | lang=common,elvish,giant
+Firbolg Magic :: Cast *detect magic* and *disguise self* once each per short or long rest. With this *disguise self* you can seem up to 3 ft shorter than normal. Wisdom. ;; spell:detect magic,disguise self@1/sr~wis
+Hidden Step :: Bonus action: turn invisible until the start of your next turn, or until you attack, make a damage roll, or force someone to make a save. 1/short or long rest. ;; act:B ; use:1/sr
+Powerful Build :: You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift. ;; flag:carry2
+Speech of Beast and Leaf :: You can communicate in a limited manner with beasts and plants. They understand the meaning of your words, though you have no special ability to understand them in return. Advantage on all Charisma checks to influence them.
+@race Goblin | VGM | 14 | S | 30 | asi=dex+2,con+1 | lang=common,goblin
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Fury of the Small :: When you damage a creature with an attack or spell and it is larger than you, deal extra damage equal to your level. 1/short or long rest. ;; act:S ; use:1/sr ; roll:Fury of the Small=lvl
+Nimble Escape :: You can Disengage or Hide as a bonus action on each of your turns. ;; act:B
+@race Goliath | EEPC | 14 | M | 30 | asi=str+2,con+1 | lang=common,giant
+Natural Athlete :: Proficiency in Athletics. ;; skill:athletics
+Stone's Endurance :: Reaction, when you take damage: roll 1d12, add your Con mod, and reduce the damage by that total. 1/short or long rest. ;; act:R ; use:1/sr ; roll:Stone's Endurance=1d12+con
+Powerful Build :: You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift. ;; flag:carry2
+Mountain Born :: You're acclimated to high altitude, even above 20,000 ft, and naturally adapted to cold climates.
+@race Hobgoblin | VGM | 14 | M | 30 | asi=con+2,int+1 | lang=common,goblin
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Martial Training :: Proficiency with two martial weapons of your choice and with light armor. ;; text?2:Martial weapon ; armor:light
+Saving Face :: If you miss with an attack roll or fail an ability check or save, gain a bonus to the roll equal to the number of allies you can see within 30 ft (max +5). 1/short or long rest. ;; act:S ; use:1/sr
+@race Kenku | VGM | 14 | M | 30 | asi=dex+2,wis+1 | lang=common,auran
+Expert Forgery :: You can duplicate other creatures' handwriting and craftwork. Advantage on all checks to produce forgeries or duplicates of existing objects.
+Kenku Training :: Proficiency in two of: Acrobatics, Deception, Stealth, Sleight of Hand. ;; skill?2:acrobatics,deception,stealth,sleight of hand
+Mimicry :: You can mimic sounds you have heard, including voices, and can speak only this way. A creature that hears them can tell they are imitations with a successful Wisdom (Insight) check opposed by your Charisma (Deception) check.
+@race Kobold | VGM | 14 | S | 30 | asi=dex+2 | lang=common,draconic
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Grovel, Cower, and Beg :: Action: until the end of your next turn your allies have advantage on attack rolls against enemies within 10 ft of you that can see you. 1/short or long rest. ;; act:A ; use:1/sr
+Pack Tactics :: Advantage on an attack roll against a creature if at least one of your allies is within 5 ft of it and isn't incapacitated.
+Sunlight Sensitivity :: Disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight when you, your target, or whatever you are trying to perceive is in direct sunlight.
+@race Lizardfolk | VGM | 14 | M | 30 | asi=con+2,wis+1 | lang=common,draconic
+Bite :: Unarmed strikes with your maw deal 1d6 + Str mod piercing damage. ;; flag:unarmed=1d6 piercing
+Swim Speed :: Swimming speed 30 ft. ;; swim:30
+Cunning Artisan :: As part of a short rest, harvest bone and hide from a slain beast, construct, dragon, monstrosity, or plant creature of size Small or larger to make one of: a shield, a club, a javelin, or 1d4 darts or blowgun needles. You need a blade such as a dagger, or leatherworker's tools.
+Hold Breath :: You can hold your breath for up to 15 minutes.
+Hunter's Lore :: Proficiency in two of: Animal Handling, Nature, Perception, Stealth, Survival. ;; skill?2:animal handling,nature,perception,stealth,survival
+Natural Armor :: While you aren't wearing armor your AC is 13 + Dex mod. You can use it if armor you wear would leave you with a lower AC. A shield's benefits apply as normal. ;; acf:13+dex/s
+Hungry Jaws :: Bonus action: make a special bite attack. If it hits, it deals its normal damage and you gain temporary HP equal to your Con mod (min 1). 1/short or long rest. ;; act:B ; use:1/sr ; roll:Hungry Jaws temporary HP=max(1,con)
+@race Orc | VGM | 14 | M | 30 | asi=str+2,con+1 | lang=common,orc
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Aggressive :: Bonus action: move up to your speed toward an enemy you can see or hear. You must end closer to it than you started. ;; act:B
+Primal Intuition :: Proficiency in two of: Animal Handling, Insight, Intimidation, Medicine, Nature, Perception, Survival. ;; skill?2:animal handling,insight,intimidation,medicine,nature,perception,survival
+Powerful Build :: You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift. ;; flag:carry2
+@race Tabaxi | VGM | 14 | M | 30 | asi=dex+2,cha+1 | lang=common,?1
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Feline Agility :: When you move on your turn in combat, you can double your speed until the end of the turn. Once you use this, you can't use it again until you move 0 ft on one of your turns. ;; act:S
+Cat's Claws :: Climbing speed 20 ft. Unarmed strikes with your claws deal 1d4 + Str mod slashing damage. ;; climb:20 ; flag:unarmed=1d4 slashing
+Cat's Talent :: Proficiency in Perception and Stealth. ;; skill:perception,stealth
+@race Triton | VGM | 14 | M | 30 | asi=str+1,con+1,cha+1 | lang=common,primordial
+Swim Speed :: Swimming speed 30 ft. ;; swim:30
+Amphibious :: You can breathe air and water.
+Control Air and Water :: Cast *fog cloud*; from 3rd level *gust of wind*; from 5th level *wall of water*. Each once per long rest. Charisma. ;; spell:fog cloud@1/lr~cha ; spell:gust of wind@1/lr~cha#3 ; spell:wall of water@1/lr~cha#5
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Emissary of the Sea :: Beasts that can breathe water understand the meaning of your words, though you have no special ability to understand them in return.
+Guardians of the Depths :: Resistance to cold damage, and you ignore any of the drawbacks caused by a deep, underwater environment. ;; res:cold
+@race Yuan-ti Pureblood | VGM | 14 | M | 30 | asi=cha+2,int+1 | lang=common,abyssal,draconic
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Innate Spellcasting :: You know *poison spray*. Cast *animal friendship* an unlimited number of times, targeting only snakes. From 3rd level cast *suggestion* once per long rest. Charisma. ;; spell:poison spray@at~cha ; spell:animal friendship@will~cha ; spell:suggestion@1/lr~cha#3
+Magic Resistance :: Advantage on saves against spells and other magical effects. ;; adv:Saves against spells and magical effects
+Poison Immunity :: Immunity to poison damage and the poisoned condition. ;; imm:poison ; cimm:poisoned
+@race Aarakocra | EEPC | 14 | M | 25 | asi=dex+2,wis+1 | lang=common,aarakocra,auran
+Flight :: Flying speed 50 ft. Not while wearing medium or heavy armor. ;; fly:50
+Talons :: Unarmed strikes with your talons deal 1d4 + Str mod slashing damage. ;; flag:unarmed=1d4 slashing
+@race Genasi | EEPC | 14 | M | 30 | asi=con+2 | lang=common,primordial
+@subrace Air | EEPC | asi=dex+1
+Unending Breath :: You can hold your breath indefinitely while you're not incapacitated.
+Mingle with the Wind :: Cast *levitate* once per long rest with no material components. Constitution. ;; spell:levitate@1/lr~con
+@subrace Earth | EEPC | asi=str+1
+Earth Walk :: You can move across difficult terrain made of earth or stone without spending extra movement.
+Merge with Stone :: Cast *pass without trace* once per long rest with no material components. Constitution. ;; spell:pass without trace@1/lr~con
+@subrace Fire | EEPC | asi=int+1
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Fire Resistance :: Resistance to fire damage. ;; res:fire
+Reach to the Blaze :: You know *produce flame*. From 3rd level cast *burning hands* once per long rest as a 1st-level spell. Constitution. ;; spell:produce flame@at~con ; spell:burning hands@1/lr~con#3
+@subrace Water | EEPC | asi=wis+1
+Acid Resistance :: Resistance to acid damage. ;; res:acid
+Amphibious :: You can breathe air and water.
+Swim :: Swimming speed 30 ft. ;; swim:30
+Call to the Wave :: You know *shape water*. From 3rd level cast *create or destroy water* as a 2nd-level spell once per long rest. Constitution. ;; spell:shape water@at~con ; spell:create or destroy water@1/lr~con#3
+@race Gith | MTF | 14 | M | 30 | asi=int+1 | lang=common,gith
+@subrace Githyanki | MTF | asi=str+2
+Decadent Mastery :: You learn one language of your choice, and gain proficiency with one skill or tool of your choice. ;; lang?1 ; skillortool?1:any
+Martial Prodigy :: Proficiency with light and medium armor and with shortswords, longswords, and greatswords. ;; armor:light,medium ; weapon:shortsword,longsword,greatsword
+Githyanki Psionics :: You know *mage hand*, and the hand is invisible. At 3rd level cast *jump*; at 5th level cast *misty step*. Each once per long rest. No components. Intelligence. ;; spell:mage hand@at~int ; spell:jump@1/lr~int#3 ; spell:misty step@1/lr~int#5
+@subrace Githzerai | MTF | asi=wis+2
+Mental Discipline :: Advantage on saves against being charmed and frightened. ;; adv:Saves against being charmed or frightened
+Githzerai Psionics :: You know *mage hand*, and the hand is invisible. At 3rd level cast *shield*; at 5th level cast *detect thoughts*. Each once per long rest. No components. Wisdom. ;; spell:mage hand@at~wis ; spell:shield@1/lr~wis#3 ; spell:detect thoughts@1/lr~wis#5
+@race Tortle | TTP | 14 | M | 30 | asi=str+2,wis+1 | lang=common,aquan
+Claws :: Unarmed strikes with your claws deal 1d4 + Str mod slashing damage. ;; flag:unarmed=1d4 slashing
+Hold Breath :: You can hold your breath for up to 1 hour.
+Natural Armor :: Your base AC is 17 (your Dex mod doesn't affect it). You are ill-suited to wearing armor, but a shield's bonus applies as normal. ;; acf:17/s!only
+Shell Defense :: Action: withdraw into your shell. Until you emerge you have +4 AC and advantage on Strength and Constitution saves; you are prone, your speed is 0 and can't increase, you have disadvantage on Dexterity saves, you can't take reactions, and the only action you can take is a bonus action to emerge. ;; act:A
+Survival Instinct :: Proficiency in Survival. ;; skill:survival
+@race Grung | OGA | 14 | S | 25 | asi=dex+2,con+1 | lang=grung
+Climb Speed :: Climbing speed 25 ft. ;; climb:25
+Arboreal Alertness :: Proficiency in Perception. ;; skill:perception
+Amphibious :: You can breathe air and water.
+Poison Immunity :: Immunity to poison damage and the poisoned condition. ;; imm:poison ; cimm:poisoned
+Poisonous Skin :: A creature that grapples you or otherwise comes into direct contact with your skin makes a DC 12 Constitution save or is poisoned for 1 minute; once no longer in contact it can repeat the save at the end of each of its turns. You can also apply this poison to a piercing weapon as part of an attack with it; a target you hit makes a DC 12 Constitution save or takes 2d4 poison damage. ;; roll:Poisonous Skin (weapon)=2d4 poison
+Standing Leap :: Your long jump is up to 25 ft and your high jump up to 15 ft, with or without a running start.
+Water Dependency :: If you fail to immerse yourself in water for at least 1 hour during a day, you gain 1 level of exhaustion at the end of it. You can recover from this only through magic or by immersing yourself in water for at least 1 hour.
+@race Locathah | LR | 14 | M | 30 | asi=str+2,dex+1 | lang=common,aquan
+Swim Speed :: Swimming speed 30 ft. ;; swim:30
+Natural Armor :: While you aren't wearing armor your AC is 12 + Dex mod. You can use it if armor you wear would leave you with a lower AC. A shield's benefits apply as normal. ;; acf:12+dex/s
+Observant & Athletic :: Proficiency in Athletics and Perception. ;; skill:athletics,perception
+Leviathan Will :: Advantage on saves against being charmed, frightened, paralyzed, poisoned, stunned, or put to sleep. ;; adv:Saves against charmed, frightened, paralyzed, poisoned, stunned, or sleep
+Limited Amphibiousness :: You can breathe air and water, but need to be submerged at least once every 4 hours to avoid suffocating.
+@race Verdan | AI | 14 | S | 30 | asi=cha+2,con+1 | lang=common,goblin,?1
+Size :: You are Small. At 5th level you become Medium.
+Black Blood Healing :: When you roll a 1 or 2 on any Hit Die you spend at the end of a short rest, reroll it and use the new roll.
+Limited Telepathy :: You can telepathically speak to any creature you can see within 30 ft. You don't need to share a language, but it must understand at least one. It conveys only simple ideas and straightforward concepts. ;; sense:Telepathy 30 ft. (simple ideas)
+Persuasive :: Proficiency in Persuasion. ;; skill:persuasion
+Telepathic Insight :: Advantage on all Wisdom and Charisma saves. ;; adv:Wisdom and Charisma saves
+@race Centaur | GGR | 14 | M | 40 | asi=str+2,wis+1 | lang=common,sylvan | type=Fey
+Charge :: If you move at least 30 ft straight toward a target and then hit it with a melee weapon attack on the same turn, you can right away make one hooves attack against it as a bonus action. ;; act:B
+Hooves :: Unarmed strikes with your hooves deal 1d4 + Str mod bludgeoning damage. ;; flag:unarmed=1d4 bludgeoning
+Equine Build :: You count as one size larger when determining carrying capacity and the weight you can push or drag. A climb that requires hands and feet is hard for you: each foot costs 4 extra feet. ;; flag:carry2
+Survivor :: Proficiency in Animal Handling, Medicine, Nature, or Survival. ;; skill?1:animal handling,medicine,nature,survival
+@race Goblin (Dankwood) | AWM | 14 | S | 30 | asi=wis+2,dex+1 | lang=common,goblin
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Speak with Small Beasts :: You can communicate simple ideas with Small or smaller beasts.
+Nimble Escape :: You can Disengage or Hide as a bonus action on each of your turns. ;; act:B
+@race Loxodon | GGR | 14 | M | 30 | asi=con+2,wis+1 | lang=common,loxodon
+Powerful Build :: You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift. ;; flag:carry2
+Loxodon Serenity :: Advantage on saves against being charmed or frightened. ;; adv:Saves against being charmed or frightened
+Natural Armor :: While you aren't wearing armor your AC is 12 + Con mod. You can use it if armor you wear would leave you with a lower AC. A shield's benefits apply as normal. ;; acf:12+con/s
+Trunk :: Your trunk can grasp things and serve as a snorkel. Reach 5 ft; lifts up to five times your Strength score in pounds. Use it to lift, drop, hold, push, or pull an object or creature; open or close a door or container; grapple; or make an unarmed strike. It can't wield weapons or shields or do anything that needs manual precision, such as using tools or magic items or performing somatic components.
+Keen Smell :: Advantage on Wisdom (Perception), Wisdom (Survival), and Intelligence (Investigation) checks that involve smell.
+@race Minotaur | GGR | 14 | M | 30 | asi=str+2,con+1 | lang=common,minotaur
+Horns :: Unarmed strikes with your horns deal 1d6 + Str mod piercing damage. ;; flag:unarmed=1d6 piercing
+Goring Rush :: Right after you Dash on your turn and move at least 20 ft, you can make one melee attack with your horns as a bonus action. ;; act:B
+Hammering Horns :: Right after you hit a creature with a melee attack as part of the Attack action on your turn, you can use a bonus action to try to shove it with your horns. It must be no more than one size larger than you and within 5 ft. It makes a Strength save (DC 8 + PB + Str mod) or is pushed up to 10 ft away. ;; act:B ; dc:str
+Imposing Presence :: Proficiency in Intimidation or Persuasion. ;; skill?1:intimidation,persuasion
+@race Simic Hybrid | GGR | 14 | M | 30 | asi=con+2,?1x1 | lang=common,?1
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Animal Enhancement :: Pick one enhancement at 1st level and another at 5th. ;; list?{L1:1,5:2}:animal enhancement
+@race Vedalken | GGR | 14 | M | 30 | asi=int+2,wis+1 | lang=common,vedalken,?1
+Vedalken Dispassion :: Advantage on all Intelligence, Wisdom, and Charisma saves. ;; adv:Intelligence, Wisdom, and Charisma saves
+Tireless Precision :: Proficiency in one of Arcana, History, Investigation, Medicine, Performance, or Sleight of Hand, and with one tool. When you make a check with the chosen skill or tool, roll 1d4 and add it. ;; skill?1:arcana,history,investigation,medicine,performance,sleight of hand ; tool?1:any ; roll:Tireless Precision=1d4
+Partially Amphibious :: You can breathe underwater for up to 1 hour. 1/long rest. ;; act:S ; use:1/lr
+@race Leonin | MOT | 14 | M | 35 | asi=con+2,str+1 | lang=common,leonin
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Claws :: Unarmed strikes with your claws deal 1d4 + Str mod slashing damage. ;; flag:unarmed=1d4 slashing
+Hunter's Instincts :: Proficiency in Athletics, Intimidation, Perception, or Survival. ;; skill?1:athletics,intimidation,perception,survival
+Daunting Roar :: Bonus action: creatures you choose within 10 ft that can hear you make a Wisdom save (DC 8 + PB + Con mod) or are frightened of you until the end of your next turn. 1/short or long rest. ;; act:B ; use:1/sr ; dc:con
+@race Satyr | MOT | 14 | M | 35 | asi=cha+2,dex+1 | lang=common,sylvan | type=Fey
+Ram :: Unarmed strikes with your head deal 1d4 + Str mod bludgeoning damage. ;; flag:unarmed=1d4 bludgeoning
+Magic Resistance :: Advantage on saves against spells and other magical effects. ;; adv:Saves against spells and magical effects
+Mirthful Leaps :: Whenever you make a long or high jump, roll a d8 and add the number to the feet you cover, even from standing. The extra distance costs movement as normal. ;; roll:Mirthful Leaps=1d8
+Reveler :: Proficiency in Performance and Persuasion and with one musical instrument. ;; skill:performance,persuasion ; tool?1:instrument
+@race Owlin | SCC | 14 | S/M | 30 | asi=flex
+Darkvision :: Darkvision 120 ft. ;; dv:120
+Flight :: Flying speed equal to your walking speed. Not while wearing medium or heavy armor. ;; fly:=
+Silent Feathers :: Proficiency in Stealth. ;; skill:stealth
+@race Astral Elf | AAG | 14 | M | 30 | asi=flex
+Astral Fire :: You know *dancing lights*, *light*, or *sacred flame* (choose one). Intelligence, Wisdom, or Charisma. ;; spell?1:names=dancing lights/light/sacred flame@at ; abil?int,wis,cha
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Fey Ancestry :: Advantage on saves to avoid or end being charmed. ;; adv:Saves against being charmed
+Keen Senses :: Proficiency in Perception. ;; skill:perception
+Starlight Step :: Bonus action: teleport up to 30 ft to an open space you can see. Uses: PB/long rest. ;; act:B ; use:pb/lr
+Astral Trance :: You don't need sleep and magic can't put you to sleep. You can finish a long rest in 4 hours of trance, staying conscious. After this trance gain proficiency in one skill and with one weapon or tool from the *Player's Handbook* until your next long rest. ;; skill?1:any ; text?1:Weapon or tool
+@race Autognome | AAG | 14 | S | 30 | asi=flex | type=Construct
+Armored Casing :: While you aren't wearing armor, your base AC is 13 + Dex mod. ;; acf:13+dex/s
+Built for Success :: Add 1d4 to one attack roll, ability check, or save you make, after seeing the d20 but before the effects are resolved. Uses: PB/long rest. ;; act:S ; use:pb/lr ; roll:Built for Success=1d4
+Healing Machine :: If *mending* is cast on you, you can spend a Hit Die, roll it, and regain HP equal to the roll + Con mod (min 1). Your creator also designed you to benefit from *cure wounds*, *healing word*, *mass cure wounds*, *mass healing word*, and *spare the dying*.
+Mechanical Nature :: Resistance to poison damage, immunity to disease, and advantage on saves against being paralyzed or poisoned. You don't need to eat, drink, or breathe. ;; res:poison ; cimm:diseased ; adv:Saves against being paralyzed or poisoned
+Sentry's Rest :: When you take a long rest you spend at least 6 hours inactive and motionless; you appear inert but remain conscious.
+Specialized Design :: Proficiency with two tools of your choice from the *Player's Handbook*. ;; tool?2:any
+@race Giff | AAG | 14 | M | 30 | asi=flex
+Swim Speed :: Swimming speed equal to your walking speed. ;; swim:=
+Astral Spark :: When you hit a target with a simple or martial weapon, deal extra force damage equal to your PB. Uses: PB/long rest, no more than once per turn. ;; act:S ; use:pb/lr ; roll:Astral Spark=pb force
+Firearms Mastery :: Proficiency with all firearms, and you ignore their loading property. Attacking at long range with a firearm doesn't impose disadvantage. ;; weapon:firearms
+Hippo Build :: Advantage on Strength-based ability checks and Strength saves. You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift. ;; adv:Strength checks and saves ; flag:carry2
+@race Hadozee | AAG | 14 | S/M | 30 | asi=flex
+Climb Speed :: Climbing speed equal to your walking speed. ;; climb:=
+Dexterous Feet :: Bonus action: use your feet to manipulate an object, open or close a door or container, or pick up or set down a Tiny object. ;; act:B
+Glide :: If you aren't incapacitated or wearing heavy armor, when you fall at least 10 ft you can use your reaction to glide horizontally a number of feet equal to your walking speed, and you take 0 damage from the fall. ;; act:R
+Hadozee Dodge :: Reaction, when you take damage: roll a d6, add your PB, and reduce the damage by that total (min 0). Uses: PB/long rest. ;; act:R ; use:pb/lr ; roll:Hadozee Dodge=1d6+pb
+@race Plasmoid | AAG | 14 | S/M | 30 | asi=flex | type=Ooze
+Amorphous :: You can squeeze through a space as narrow as 1 inch if you are wearing and carrying nothing. Advantage on checks to initiate or escape a grapple.
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Hold Breath :: You can hold your breath for 1 hour.
+Natural Resilience :: Resistance to acid and poison damage, and advantage on saves against being poisoned. ;; res:acid,poison ; adv:Saves against being poisoned
+Shape Self :: Action: reshape your body to give yourself a head, one or two arms, one or two legs, and makeshift hands and feet, or revert to a limbless blob. While you have a humanlike shape you can wear clothing and armor made for a Humanoid of your size. Bonus action: extrude or reabsorb a pseudopod up to 6 inches wide and 10 ft long. As part of that bonus action it can manipulate an object, open or close a door or container, or pick up or set down a Tiny object. It has no sensory organs and can't attack, activate magic items, or lift more than 10 pounds. ;; act:A ; act:B:Pseudopod
+@race Thri-kreen | AAG | 14 | S/M | 30 | asi=flex | type=Monstrosity
+Chameleon Carapace :: While you aren't wearing armor your base AC is 13 + Dex mod. As an action you can change your carapace's color to match your surroundings, giving you advantage on Dexterity (Stealth) checks to hide there. ;; acf:13+dex/s ; act:A
+Darkvision :: Darkvision 60 ft. ;; dv:60
+Secondary Arms :: You have two slightly smaller secondary arms below your primary arms. They can manipulate an object, open or close a door or container, pick up or set down a Tiny object, or wield a weapon that has the light property.
+Sleepless :: You don't require sleep and can remain conscious during a long rest, though you must still refrain from strenuous activity to benefit from it.
+Thri-kreen Telepathy :: You can transmit your thoughts mentally to willing creatures you can see within 120 ft, without sharing a language, but they must understand at least one. The link ends if you and the creature are more than 120 ft apart, either is incapacitated, or either breaks contact (no action). You can't speak non-thri-kreen languages. ;; sense:Telepathy 120 ft. (willing)
+@race Kender | DSDQ | 14 | S | 30 | asi=flex
+Fearless :: Advantage on saves to avoid or end being frightened. When you fail such a save you can succeed instead. 1/long rest. ;; act:S ; use:1/lr ; adv:Saves against being frightened
+Kender Aptitude :: Proficiency in Insight, Investigation, Sleight of Hand, Stealth, or Survival. ;; skill?1:insight,investigation,sleight of hand,stealth,survival
+Taunt :: Bonus action: one creature within 60 ft that can hear and understand you makes a Wisdom save (DC 8 + PB + Int, Wis, or Cha mod; choose when you select this race) or has disadvantage on attack rolls against targets other than you until the start of your next turn. Uses: PB/long rest. ;; act:B ; use:pb/lr ; abil?int,wis,cha

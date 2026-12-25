@@ -1,0 +1,13 @@
+Double-Bladed Scimitar | ERLW | martial | melee | 2d4 | slashing | special,two-handed | - | 100 | 6 | | When you take the Attack action with it on your turn, you can make one more melee attack with it as a bonus action: 1d4 slashing instead of 2d4.
+Yklwa | TOA | simple | melee | 1d8 | piercing | thrown | 10/30 | 1 | 2
+Hoopak | DSDQ | martial | melee | 1d6 | piercing | finesse,ammunition,special,two-handed | 40/160 | 0.1 | 2 | | Melee: 1d6 piercing. Ranged with sling bullets (40/160): 1d4 bludgeoning, and it isn't two-handed for melee use by a wielder it was made for.
+Spiked Armor (attack) | SCAG | martial | melee | 1d4 | piercing | - | - | 0 | 0
+Light Repeating Crossbow | OOTA | simple | ranged | 1d8 | piercing | ammunition,special,two-handed | 40/120 | 100 | 6 | | Holds 6 bolts; while it has bolts you ignore loading. Reloading the magazine takes an action.
+Pistol, Automatic | DMG14 | martial | ranged | 2d6 | piercing | ammunition,reload | 50/150 | 0 | 3 | | Reload: 15 shots.
+Revolver | DMG14 | martial | ranged | 2d8 | piercing | ammunition,reload | 40/120 | 0 | 3 | | Reload: 6 shots.
+Rifle, Hunting | DMG14 | martial | ranged | 2d10 | piercing | ammunition,reload,two-handed | 80/240 | 0 | 8 | | Reload: 5 shots.
+Rifle, Automatic | DMG14 | martial | ranged | 2d8 | piercing | ammunition,burst fire,reload,two-handed | 80/240 | 0 | 8 | | Reload: 30 shots. Burst fire: spend 10 shots on a 10-ft cube in normal range; Dex save (DC 15) or normal damage.
+Shotgun | DMG14 | martial | ranged | 2d8 | piercing | ammunition,reload,two-handed | 30/90 | 0 | 7 | | Reload: 2 shots.
+Laser Pistol | DMG14 | martial | ranged | 3d6 | radiant | ammunition,reload | 40/120 | 0 | 2 | | Reload: 50 shots.
+Antimatter Rifle | DMG14 | martial | ranged | 6d8 | necrotic | ammunition,reload,two-handed | 120/360 | 0 | 10 | | Reload: 2 shots.
+Laser Rifle | DMG14 | martial | ranged | 3d8 | radiant | ammunition,reload,two-handed | 100/300 | 0 | 7 | | Reload: 30 shots.

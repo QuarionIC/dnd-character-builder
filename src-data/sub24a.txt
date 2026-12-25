@@ -1,0 +1,159 @@
+@sub barbarian | Path of the Berserker | PHB24
+3 Frenzy ;; act:S ; roll:Frenzy={1:2,9:3,16:4}d6
+6 Mindless Rage
+10 Retaliation ;; act:R
+14 Intimidating Presence ;; act:B ; use:1/lr ; dc:str
+
+@sub barbarian | Path of the Wild Heart | PHB24
+3 Animal Speaker :: Ritual-only casting of *Beast Sense* and *Speak with Animals*, using Wisdom. ;; spell:beast sense,speak with animals@ritual~wis
+3 Rage of the Wilds :: Pick one each time you Rage; it lasts for that Rage.\n- **Bear:** Resistance to all damage except Force, Necrotic, Psychic, and Radiant.\n- **Eagle:** The Bonus Action that starts the Rage also lets you Dash and Disengage. On later turns a Bonus Action gives you both again.\n- **Wolf:** Your allies have Advantage on attack rolls against any enemy that is within 5 ft of you.
+6 Aspect of the Wilds :: Pick one; you can swap it after any Long Rest.\n- **Owl:** Darkvision 60 ft, or +60 ft if you already have Darkvision.\n- **Panther:** Climb Speed equal to your Speed.\n- **Salmon:** Swim Speed equal to your Speed. ;; list?1:aspect of the wilds
+10 Nature Speaker :: Ritual-only casting of *Commune with Nature*, using Wisdom. ;; spell:commune with nature@ritual~wis
+14 Power of the Wilds :: Pick one each time you Rage; it lasts for that Rage.\n- **Falcon:** Fly Speed equal to your Speed while you wear no armor.\n- **Lion:** Enemies within 5 ft of you have Disadvantage on attacks against anyone except you or another Barbarian using this option.\n- **Ram:** A melee hit of yours can knock a Large or smaller target Prone.
+
+@sub barbarian | Path of the World Tree | PHB24
+3 Vitality of the Tree :: - **Vitality Surge:** Starting a Rage gives you Temporary HP equal to your Barbarian level.\n- **Life-Giving Force:** While raging, at the start of each of your turns pick another creature within 10 ft; it gains Temporary HP equal to a roll of Xd6, where X is your Rage Damage bonus. Those Temporary HP disappear when the Rage ends. ;; roll:Life-Giving Force={1:2,9:3,16:4}d6 ; roll:Vitality Surge=cl
+6 Branches of the Tree :: Reaction, while raging, when a creature you can see starts its turn within 30 ft of you: it makes a Strength save (DC 8 + Str mod + PB). On a failure you teleport it to an open space you can see within 5 ft of you (or the closest open space you can see), and you may set its Speed to 0 for the rest of that turn. ;; act:R ; dc:str
+10 Battering Roots :: On your turn, your reach with Heavy or Versatile Melee weapons grows by 10 ft. When such a weapon hits on your turn, you can apply Push or Topple on top of a different mastery property you are using with it.
+14 Travel Along the Tree :: When you start a Rage, and as a Bonus Action while raging, teleport up to 60 ft to an open space you can see. Once per Rage you can stretch this to 150 ft and bring up to six willing creatures from within 10 ft of you; each lands in an open space you choose within 10 ft of where you arrive. ;; act:B
+
+@sub barbarian | Path of the Zealot | PHB24
+3 Divine Fury :: While raging, the first creature you hit on each of your turns with a weapon or Unarmed Strike takes an extra 1d6 + half your Barbarian level (round down) damage, Necrotic or Radiant (choose each time). ;; roll:Divine Fury=1d6+floor(cl/2)
+3 Warrior of the Gods :: Pool of d12s: 4 dice (5 at level 6, 6 at level 12, 7 at level 17). Bonus Action: spend any number of dice, roll them, and regain that many HP. The pool refills on a Long Rest. ;; act:B ; use:{3:4,6:5,12:6,17:7}/lr ; roll:Warrior of the Gods die=1d12
+6 Fanatical Focus :: Once per Rage, after failing a saving throw, reroll it with a bonus equal to your Rage Damage bonus. The new roll stands. ;; act:S
+10 Zealous Presence :: Bonus Action. Up to ten other creatures you choose within 60 ft have Advantage on attack rolls and saving throws until your next turn starts. 1/Long Rest; you can also spend one use of Rage (no action) to recover it. ;; act:B ; use:1/lr
+14 Rage of the Gods :: When you Rage you can also take a divine form for 1 minute (ends if you drop to 0 HP). 1/Long Rest. While in the form:\n- Fly Speed equal to your Speed, and you can hover.\n- Resistance to Necrotic, Psychic, and Radiant damage.\n- Reaction, when a creature within 30 ft would drop to 0 HP: spend one use of Rage and its HP become your Barbarian level instead. ;; act:S ; act:R ; use:1/lr
+
+@sub bard | College of Lore | PHB24
+3 Bonus Proficiencies ;; skill?3:any
+3 Cutting Words ;; act:R ; useof:Bardic Inspiration
+6 Magical Discoveries ;; spell?2:cls=cleric/druid/wizard,max@prep
+14 Peerless Skill ;; act:S ; useof:Bardic Inspiration
+
+@sub bard | College of Dance | PHB24
+3 Dazzling Footwork :: While you wear no armor and hold no Shield:\n- Advantage on Charisma (Performance) checks that involve dancing.\n- Base AC is 10 + Dex mod + Cha mod.\n- Whenever an action, Bonus Action, or Reaction of yours spends a Bardic Inspiration use, you can make one Unarmed Strike as part of it.\n- Your Unarmed Strikes can use Dexterity to hit, and can deal Bludgeoning damage equal to your Bardic Inspiration die + Dex mod in place of their usual damage (the die isn't spent). ;; acf:10+dex+cha/ns ; flag:unarmed=1d{1:6,5:8,10:10,15:12}
+6 Inspiring Movement :: Reaction, when an enemy you can see ends its turn within 5 ft of you: spend one Bardic Inspiration to move up to half your Speed. One ally within 30 ft can then use its own Reaction to move up to half its Speed. None of this movement provokes Opportunity Attacks. ;; act:R ; useof:Bardic Inspiration
+6 Tandem Footwork :: When you roll Initiative and aren't Incapacitated, you can spend one Bardic Inspiration and roll the die. You and every ally within 30 ft that can see or hear you add the result to Initiative. ;; act:S ; useof:Bardic Inspiration
+14 Leading Evasion :: When a Dexterity save would halve damage for you, you take none on a success and half on a failure. Creatures within 5 ft of you making that same save can share this benefit. Doesn't work while you are Incapacitated.
+
+@sub bard | College of Glamour | PHB24 | 3=charm person,mirror image
+3 Beguiling Magic :: *Charm Person* and *Mirror Image* are always prepared.\n\nRight after you cast an Enchantment or Illusion spell with a spell slot, one creature you can see within 60 ft makes a Wisdom save against your spell save DC or is Charmed or Frightened (your pick) for 1 minute; it repeats the save at the end of each of its turns. 1/Long Rest; you can also spend one Bardic Inspiration (no action) to recover it. ;; act:S ; use:1/lr ; dc:spell
+3 Mantle of Inspiration :: Bonus Action: spend one Bardic Inspiration and roll the die. Up to Cha mod (min 1) other creatures within 60 ft each gain Temporary HP equal to twice the roll, and each can then use its Reaction to move up to its Speed without provoking Opportunity Attacks. ;; act:B ; useof:Bardic Inspiration
+6 Mantle of Majesty :: *Command* is always prepared.\n\nBonus Action: cast *Command* without a slot and take on an unearthly look for 1 minute (or until your Concentration ends). Meanwhile you can cast *Command* as a Bonus Action without a slot. Creatures you have Charmed automatically fail saves against these castings. 1/Long Rest; you can also spend a level 3+ spell slot (no action) to recover it. ;; act:B ; use:1/lr ; spell:command@prep
+14 Unbreakable Majesty :: Bonus Action. For 1 minute (ends if you are Incapacitated): the first time on a turn that a given creature hits you with an attack roll, it makes a Charisma save against your spell save DC, and on a failure that attack misses. 1/Short or Long Rest. ;; act:B ; use:1/sr ; dc:spell
+
+@sub bard | College of Valor | PHB24
+3 Combat Inspiration :: Someone holding your Bardic Inspiration die has two more ways to spend it.\n- **Defense:** Reaction when hit by an attack roll: add the die to their AC against that attack, which may turn it into a miss.\n- **Offense:** Right after hitting with an attack roll: add the die to that attack's damage against the target.
+3 Martial Training :: Proficiency with Martial weapons; training with Medium armor and Shields. Any Simple or Martial weapon can serve as your focus for Bard spells. ;; weapon:martial ; armor:medium,shield
+6 Extra Attack :: The Attack action gives you two attacks. You can swap one of them for a cantrip of yours that has a casting time of an action. ;; extra:2
+14 Battle Magic :: After casting a spell with a casting time of an action, you can make one weapon attack as a Bonus Action. ;; act:B
+
+@sub cleric | Life Domain | PHB24 | 3=aid,bless,cure wounds,lesser restoration;5=mass healing word,revivify;7=aura of life,death ward;9=greater restoration,mass cure wounds
+3 Disciple of Life
+3 Life Domain Spells
+3 Preserve Life ;; act:A ; useof:Channel Divinity ; roll:Hit Points to divide=5*cl
+6 Blessed Healer
+17 Supreme Healing
+
+@sub cleric | Light Domain | PHB24 | 3=burning hands,faerie fire,scorching ray,see invisibility;5=daylight,fireball;7=arcane eye,wall of fire;9=flame strike,scrying
+3 Radiance of the Dawn :: Magic action, spend one Channel Divinity: a 30-ft Emanation of light dispels magical Darkness (such as the *Darkness* spell) inside it. Creatures you choose in the area make a Constitution save, taking 2d10 + your Cleric level Radiant damage on a failure or half on a success. ;; act:A ; useof:Channel Divinity ; dc:spell ; roll:Radiance of the Dawn=2d10+cl radiant
+3 Warding Flare :: Reaction, when a creature you can see within 30 ft makes an attack roll: that roll has Disadvantage. Uses: Wis mod (min 1)/Long Rest. ;; act:R ; use:max(1,wis)/lr
+6 Improved Warding Flare :: Warding Flare now recharges on a Short or Long Rest. When you use it you can also give the attack's target 2d6 + Wis mod Temporary HP. ;; roll:Improved Warding Flare=2d6+wis
+17 Corona of Light :: Magic action. For 1 minute (or until you dismiss it, no action) you shed 60 ft of Bright Light plus 30 ft of Dim Light. Enemies in the Bright Light have Disadvantage on saves against your Radiance of the Dawn and against any spell that deals Fire or Radiant damage. Uses: Wis mod (min 1)/Long Rest. ;; act:A ; use:max(1,wis)/lr
+
+@sub cleric | Trickery Domain | PHB24 | 3=charm person,disguise self,invisibility,pass without trace;5=hypnotic pattern,nondetection;7=confusion,dimension door;9=dominate person,modify memory
+3 Blessing of the Trickster :: Magic action: you or a willing creature within 30 ft has Advantage on Dexterity (Stealth) checks until you finish a Long Rest or use this again. ;; act:A
+3 Invoke Duplicity :: Bonus Action, spend one Channel Divinity: an intangible illusory copy of you appears in an open space you can see within 30 ft for 1 minute. It ends early if you dismiss it (no action) or are Incapacitated.\n- **Cast Spells:** You can cast as if standing in its space, still using your own senses.\n- **Distract:** You have Advantage on attacks against a creature that can see the copy while both you and the copy are within 5 ft of that creature.\n- **Move:** Bonus Action: shift the copy up to 30 ft to an open space you can see within 120 ft of you. ;; act:B ; useof:Channel Divinity
+6 Trickster's Transposition :: Whenever you take the Bonus Action to create or move your Invoke Duplicity copy, you can teleport to swap places with it.
+17 Improved Duplicity :: - **Shared Distraction:** You and your allies have Advantage on attacks against any creature within 5 ft of the copy.\n- **Healing Illusion:** When the copy ends, you or a creature of your choice within 5 ft of it regains HP equal to your Cleric level.
+
+@sub cleric | War Domain | PHB24 | 3=guiding bolt,magic weapon,shield of faith,spiritual weapon;5=crusader's mantle,spirit guardians;7=fire shield,freedom of movement;9=hold monster,steel wind strike
+3 Guided Strike :: When you or a creature within 30 ft misses with an attack roll, spend one Channel Divinity to add +10 to that roll, possibly making it hit. Helping another creature this way costs your Reaction. ;; act:S ; act:R ; useof:Channel Divinity
+3 War Priest :: Bonus Action: make one weapon attack or Unarmed Strike. Uses: Wis mod (min 1)/Short or Long Rest. ;; act:B ; use:max(1,wis)/sr
+6 War God's Blessing :: Spend one Channel Divinity in place of a spell slot to cast *Shield of Faith* or *Spiritual Weapon*. Cast this way the spell needs no Concentration and lasts 1 minute; it ends early if you cast that spell again, are Incapacitated, or die. ;; act:S ; useof:Channel Divinity
+17 Avatar of Battle :: Resistance to Bludgeoning, Piercing, and Slashing damage. ;; res:bludgeoning,piercing,slashing
+
+@sub druid | Circle of the Land | PHB24
+3 Circle of the Land Spells ;; list?1:land24
+3 Land's Aid ;; act:A ; useof:Wild Shape ; dc:spell ; roll:Land's Aid={3:2,10:3,14:4}d6
+6 Natural Recovery ;; act:S ; use:1/lr
+10 Nature's Ward ;; cimm:poisoned
+14 Nature's Sanctuary ;; act:A ; useof:Wild Shape
+
+@sub druid | Circle of the Moon | PHB24 | 3=cure wounds,moonbeam,starry wisp;5=conjure animals;7=fount of moonlight;9=mass cure wounds
+3 Circle Forms :: Your Wild Shape improves.\n- Maximum CR is your Druid level divided by 3 (round down).\n- While transformed, your AC is 13 + Wis mod if that beats the Beast's AC.\n- You gain Temporary HP equal to three times your Druid level (in place of the usual amount). ;; flag:moonforms24 ; roll:Wild Shape Temporary HP=3*cl ; roll:Maximum CR=max(1,floor(cl/3))
+3 Circle of the Moon Spells :: Your circle spells are always prepared, and you can cast them while in a Wild Shape form.
+6 Improved Circle Forms :: While in a Wild Shape form:\n- **Lunar Radiance:** Each hit can deal Radiant damage instead of its normal type (choose per hit).\n- **Increased Toughness:** Add your Wis mod to Constitution saving throws.
+10 Moonlight Step :: Bonus Action: teleport up to 30 ft to an open space you can see, and your next attack roll this turn has Advantage. Uses: Wis mod (min 1)/Long Rest; a level 2+ spell slot recovers one use (no action). ;; act:B ; use:max(1,wis)/lr
+14 Lunar Form :: - **Improved Lunar Radiance:** Once per turn, a hit with a Wild Shape form's attack deals an extra 2d10 Radiant damage.\n- **Shared Moonlight:** Moonlight Step can also carry one willing creature within 10 ft of you to an open space you can see within 10 ft of where you land. ;; roll:Improved Lunar Radiance=2d10 radiant
+
+@sub druid | Circle of the Sea | PHB24 | 3=fog cloud,gust of wind,ray of frost,shatter,thunderwave;5=lightning bolt,water breathing;7=control water,ice storm;9=conjure elemental,hold monster
+3 Wrath of the Sea :: Bonus Action, spend one Wild Shape: a 5-ft Emanation of sea spray surrounds you for 10 minutes. It ends early if you dismiss it (no action), create it again, or are Incapacitated.\n\nOn creating it, and as a Bonus Action on later turns, pick another creature you can see in it. It makes a Constitution save against your spell save DC or takes Cold damage equal to Xd6 (X = Wis mod, min 1) and, if Large or smaller, is pushed up to 15 ft from you. ;; act:B ; useof:Wild Shape ; dc:spell ; roll:Wrath of the Sea=max(1,wis)d6 cold
+6 Aquatic Affinity :: Wrath of the Sea's Emanation grows to 10 ft. You gain a Swim Speed equal to your Speed. ;; swim:=
+10 Stormborn :: While Wrath of the Sea is active you have a Fly Speed equal to your Speed and Resistance to Cold, Lightning, and Thunder damage.
+14 Oceanic Gift :: You can place the Wrath of the Sea Emanation around one willing creature within 60 ft instead of yourself; it gets all the benefits, using your spell save DC and Wis mod. Spending two Wild Shape uses instead of one covers both of you.
+
+@sub druid | Circle of the Stars | PHB24
+3 Star Map :: You have a Tiny star chart that works as a Druid Spellcasting Focus. While you hold it, *Guidance* and *Guiding Bolt* are prepared, and you can cast *Guiding Bolt* without a slot Wis mod (min 1) times per Long Rest.\n\nIf it is lost, a 1-hour ceremony (possible during a Short or Long Rest) makes a new one and destroys the old. ;; spell:guidance@at ; spell:guiding bolt@max(1,wis)/lr+
+3 Starry Form :: Bonus Action, spend one Wild Shape: for 10 minutes you become luminous while keeping your own statistics (Bright Light 10 ft, Dim Light 10 ft beyond). It ends early if you dismiss it (no action), are Incapacitated, or use this again. Pick a constellation:\n- **Archer:** On activation, and as a Bonus Action on later turns, make a ranged spell attack against a creature within 60 ft: 1d8 + Wis mod Radiant damage.\n- **Chalice:** When you cast a spell with a slot that restores HP, you or another creature within 30 ft also regains 1d8 + Wis mod HP.\n- **Dragon:** On Intelligence checks, Wisdom checks, and Constitution saves to keep Concentration, treat a d20 roll of 9 or lower as a 10. ;; act:B ; useof:Wild Shape ; roll:Archer / Chalice={3:1,10:2}d8+wis
+6 Cosmic Omen :: After each Long Rest, roll a die while consulting your Star Map. Until your next Long Rest you have the matching Reaction, usable when a creature you can see within 30 ft is about to make a D20 Test:\n- **Weal (even):** add 1d6 to the total.\n- **Woe (odd):** subtract 1d6 from the total.\n\nUses: Wis mod (min 1)/Long Rest. ;; act:R ; use:max(1,wis)/lr ; roll:Weal or Woe=1d6
+10 Twinkling Constellations :: Archer and Chalice use 2d8 instead of 1d8. While Dragon is active you have a Fly Speed of 20 ft and can hover. At the start of each of your turns in Starry Form you can switch constellations.
+14 Full of Stars :: While in Starry Form you have Resistance to Bludgeoning, Piercing, and Slashing damage.
+
+@sub fighter | Champion | PHB24
+3 Improved Critical ;; crit:{3:19,15:18}
+3 Remarkable Athlete ;; initadv ; adv:Strength (Athletics) checks
+7 Additional Fighting Style ;; feat?1:fighting
+10 Heroic Warrior
+15 Superior Critical
+18 Survivor ;; roll:Heroic Rally=5+con
+
+@sub fighter | Battle Master | PHB24
+3 Combat Superiority :: - **Maneuvers:** You know three (five at level 7, seven at 10, nine at 15). You can use only one per attack. Whenever you learn more, you can also swap one you know.\n- **Superiority Dice:** Four d8s (five at level 7, six at 15). Each is spent when used; all return on a Short or Long Rest.\n- **Save DC:** 8 + PB + Str or Dex mod (your choice). ;; use:{3:4,7:5,15:6}/sr:Superiority Dice ; roll:Superiority Die=1d{3:8,10:10,18:12} ; dc:max(str,dex) ; list?{3:3,7:5,10:7,15:9}:maneuvers24
+3 Student of War :: Proficiency with one kind of Artisan's Tools and with one skill from the Fighter's level 1 list. ;; tool?1:artisan ; skill?1:acrobatics,animal handling,athletics,history,insight,intimidation,persuasion,perception,survival
+7 Know Your Enemy :: Bonus Action: learn whether a creature you can see within 30 ft has any Immunities, Resistances, or Vulnerabilities, and what they are. 1/Long Rest; spending one Superiority Die (no action) recovers it. ;; act:B ; use:1/lr
+10 Improved Combat Superiority :: Your Superiority Dice are d10s.
+15 Relentless :: Once per turn when you use a maneuver, you can roll 1d8 and use that instead of spending a Superiority Die. ;; use:1/turn ; roll:Relentless=1d8
+18 Ultimate Combat Superiority :: Your Superiority Dice are d12s.
+
+@sub fighter | Eldritch Knight | PHB24 | cast=third,int,prepared,wizard,cantrips 3:2/10:3,prepared 3:3/4:4/7:5/8:6/10:7/11:8/13:9/14:10/16:11/19:12/20:13
+3 Spellcasting :: You cast Wizard spells with Intelligence, and an Arcane Focus works for them.\n- **Cantrips:** Two Wizard cantrips, three at Fighter level 10. You can swap one whenever you gain a Fighter level.\n- **Prepared spells:** Three level 1+ Wizard spells at level 3, rising with Fighter level; each must be of a level you have slots for. You can swap one whenever you gain a Fighter level.\n- **Slots:** All return on a Long Rest.
+3 War Bond :: A 1-hour ritual (possible during a Short Rest) with a weapon in reach bonds you to it. It fails if another Fighter is bonded to the weapon or someone else is attuned to it.\n\nYou can't be disarmed of a bonded weapon unless you are Incapacitated, and as a Bonus Action you can call one bonded weapon on the same plane to your hand. You can have two bonds; a third requires breaking one. ;; act:B
+7 War Magic :: When you take the Attack action on your turn, you can swap one attack for a Wizard cantrip that has a casting time of an action.
+10 Eldritch Strike :: A creature you hit with a weapon has Disadvantage on its next save against a spell you cast before the end of your next turn.
+15 Arcane Charge :: When you use Action Surge you can teleport up to 30 ft to an open space you can see, before or after the extra action.
+18 Improved War Magic :: When you take the Attack action on your turn, you can swap two attacks for a level 1 or 2 Wizard spell that has a casting time of an action.
+
+@sub fighter | Psi Warrior | PHB24
+3 Psionic Power :: You have Psionic Energy Dice: 4d6 at level 3, 6d8 at 5, 8d8 at 9, 8d10 at 11, 10d10 at 13, 12d12 at 17. One returns on a Short Rest, all on a Long Rest.\n- **Protective Field:** Reaction, when you or a creature you can see within 30 ft takes damage: spend a die and reduce the damage by the roll + Int mod (at least 1).\n- **Psionic Strike:** Once on each of your turns, right after a weapon attack deals damage to a target within 30 ft: spend a die to deal Force damage equal to the roll + Int mod.\n- **Telekinetic Movement:** Magic action: move a loose Large or smaller object, or one willing creature other than you, that you can see within 30 ft up to 30 ft to an open space you can see. A Tiny object can go to or from your hand. 1/Short or Long Rest; spending a die (no action) recovers it. ;; use:{3:4,5:6,9:8,13:10,17:12}/sr1:Psionic Energy Dice ; roll:Psionic Energy Die=1d{3:6,5:8,11:10,17:12} ; act:R:Protective Field ; act:S:Psionic Strike ; act:A:Telekinetic Movement
+7 Telekinetic Adept :: - **Psi-Powered Leap:** Bonus Action: Fly Speed of twice your Speed until the turn ends. 1/Short or Long Rest; spending a Psionic Energy Die (no action) recovers it.\n- **Telekinetic Thrust:** When Psionic Strike deals damage, the target can be forced to make a Strength save (DC 8 + Int mod + PB); on a failure you knock it Prone or move it up to 10 ft horizontally. ;; act:B:Psi-Powered Leap ; use:1/sr ; dc:int
+10 Guarded Mind :: Resistance to Psychic damage. If you start your turn Charmed or Frightened, you can spend a Psionic Energy Die (no action) to end every effect causing either condition on you. ;; res:psychic
+15 Bulwark of Force :: Bonus Action: up to Int mod (min 1) creatures within 30 ft, which can include you, have Half Cover for 1 minute (ends if you are Incapacitated). 1/Long Rest; spending a Psionic Energy Die (no action) recovers it. ;; act:B ; use:1/lr
+18 Telekinetic Master :: *Telekinesis* is always prepared, and you can cast it through this feature without a slot or components, using Intelligence. On each turn you concentrate on it, including the turn you cast it, you can make one weapon attack as a Bonus Action. 1/Long Rest; spending a Psionic Energy Die (no action) recovers it. ;; act:B ; spell:telekinesis@1/lr~int
+
+@sub monk | Warrior of the Open Hand | PHB24
+3 Open Hand Technique ;; dc:wis
+6 Wholeness of Body ;; act:B ; use:max(1,wis)/lr ; roll:Wholeness of Body=1d{1:6,5:8,11:10,17:12}+wis
+11 Fleet Step
+17 Quivering Palm ;; act:S ; useof:Focus Points*4 ; dc:wis ; roll:Quivering Palm=10d12 force
+
+@sub monk | Warrior of Mercy | PHB24
+3 Hand of Harm :: Once per turn, when an Unarmed Strike of yours hits and deals damage, spend 1 Focus Point to add Necrotic damage equal to your Martial Arts die + Wis mod. ;; act:S ; useof:Focus Points ; roll:Hand of Harm=1d{1:6,5:8,11:10,17:12}+wis necrotic
+3 Hand of Healing :: Magic action, spend 1 Focus Point: a creature you touch regains HP equal to your Martial Arts die + Wis mod. During Flurry of Blows you can swap one strike for this without paying for the healing. ;; act:A ; useof:Focus Points ; roll:Hand of Healing=1d{1:6,5:8,11:10,17:12}+wis
+3 Implements of Mercy :: Proficiency in Insight, Medicine, and the Herbalism Kit. ;; skill:insight,medicine ; tool:herbalism kit
+6 Physician's Touch :: - **Hand of Harm** can also leave the target Poisoned until the end of your next turn.\n- **Hand of Healing** can also end one disease or one of these conditions on the target: Blinded, Deafened, Paralyzed, Poisoned, Stunned.
+11 Flurry of Healing and Harm :: During Flurry of Blows you can swap any or all of the strikes for Hand of Healing without paying for the healing. When a Flurry strike deals damage you can add Hand of Harm without spending a Focus Point (still once per turn). Total uses of these benefits: Wis mod (min 1)/Long Rest. ;; use:max(1,wis)/lr
+17 Hand of Ultimate Mercy :: Magic action, spend 5 Focus Points: touch the corpse of a creature dead no more than 24 hours. It returns to life with 4d10 + Wis mod HP and is freed of any of these it had: Blinded, Deafened, Paralyzed, Poisoned, Stunned. 1/Long Rest. ;; act:A ; use:1/lr ; useof:Focus Points*5 ; roll:Hand of Ultimate Mercy=4d10+wis
+
+@sub monk | Warrior of Shadow | PHB24
+3 Shadow Arts :: - **Darkness:** Spend 1 Focus Point to cast *Darkness* without components. You can see inside that area, and at the start of each of your turns you can move it to a space within 60 ft of you.\n- **Darkvision:** 60 ft, or +60 ft if you already have it.\n- **Shadowy Figments:** You know *Minor Illusion* (Wisdom). ;; dv+:60 ; spell:minor illusion@at~wis ; spell:darkness@fp1~wis ; act:S ; useof:Focus Points
+6 Shadow Step :: Bonus Action, while entirely in Dim Light or Darkness: teleport up to 60 ft to an open space you can see that is also in Dim Light or Darkness. Your next melee attack this turn has Advantage. ;; act:B
+11 Improved Shadow Step :: Spend 1 Focus Point when you Shadow Step to ignore the need to start and end in Dim Light or Darkness. That Bonus Action then also includes one Unarmed Strike right after you arrive.
+17 Cloak of Shadows :: Magic action, while entirely in Dim Light or Darkness, spend 3 Focus Points. For 1 minute (ends if you are Incapacitated or end a turn in Bright Light):\n- You are Invisible.\n- You can pass through occupied spaces as Difficult Terrain; ending a turn in one sends you back to the last open space you were in.\n- Flurry of Blows costs no Focus Points. ;; act:A ; useof:Focus Points*3
+
+@sub monk | Warrior of the Elements | PHB24
+3 Elemental Attunement :: At the start of your turn, spend 1 Focus Point. For 10 minutes (ends if you are Incapacitated):\n- **Reach:** Your Unarmed Strikes reach 10 ft farther.\n- **Elemental Strikes:** Each Unarmed Strike hit can deal Acid, Cold, Fire, Lightning, or Thunder damage instead of its normal type. When it does, you can make the target attempt a Strength save (your Focus save DC); on a failure you move it up to 10 ft toward or away from you. ;; act:S ; useof:Focus Points ; dc:wis
+3 Manipulate Elements :: You know *Elementalism* (Wisdom). ;; spell:elementalism@at~wis
+6 Elemental Burst :: Magic action, spend 2 Focus Points: a 20-ft-radius Sphere centered within 120 ft erupts in Acid, Cold, Fire, Lightning, or Thunder (your pick). Creatures inside make a Dexterity save, taking three Martial Arts dice of that damage on a failure or half on a success. ;; act:A ; useof:Focus Points*2 ; dc:wis ; roll:Elemental Burst=3d{1:6,5:8,11:10,17:12}
+11 Stride of the Elements :: While Elemental Attunement is active you have Fly and Swim Speeds equal to your Speed.
+17 Elemental Epitome :: While Elemental Attunement is active:\n- **Damage Resistance:** Resistance to Acid, Cold, Fire, Lightning, or Thunder; you can change the type at the start of each of your turns.\n- **Destructive Stride:** Step of the Wind adds 20 ft to your Speed until the turn ends, and creatures you choose take one Martial Arts die of damage (one of those five types) when you enter a space within 5 ft of them, once per turn each.\n- **Empowered Strikes:** Once on each of your turns, an Unarmed Strike hit deals one extra Martial Arts die of the same type as the strike.

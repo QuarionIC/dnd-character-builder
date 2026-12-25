@@ -1,0 +1,234 @@
+@sub cleric14 | Life Domain | PHB14 | 1=bless,cure wounds;3=lesser restoration,spiritual weapon;5=beacon of hope,revivify;7=death ward,guardian of faith;9=mass cure wounds,raise dead
+1 Bonus Proficiency ;; armor:heavy
+1 Disciple of Life
+2 Channel Divinity: Preserve Life ;; act:A ; useof:Channel Divinity ; roll:Hit points to divide=5*cl
+6 Blessed Healer
+8 Divine Strike ;; roll:Divine Strike={8:1,14:2}d8 radiant
+17 Supreme Healing
+
+@sub cleric14 | Knowledge Domain | PHB14 | 1=command,identify;3=augury,suggestion;5=nondetection,speak with dead;7=arcane eye,confusion;9=legend lore,scrying
+1 Blessings of Knowledge :: You learn two languages, and gain proficiency in two of Arcana, History, Nature, and Religion with double your proficiency bonus on checks using them. ;; lang?2 ; skillexp?2:arcana,history,nature,religion
+2 Channel Divinity: Knowledge of the Ages :: Action, spend one Channel Divinity: choose a skill or tool; you have proficiency with it for 10 minutes. ;; act:A ; useof:Channel Divinity
+6 Channel Divinity: Read Thoughts :: Action, spend one Channel Divinity: a creature you can see within 60 ft makes a Wisdom save. On a success you can't use this on it again until you finish a long rest. On a failure you can read its surface thoughts while it is within 60 ft, for 1 minute. During that time you can use an action to end this and cast *suggestion* on it without a slot; it automatically fails its save. ;; act:A ; useof:Channel Divinity ; dc:spell
+8 Potent Spellcasting :: Add your Wis mod to the damage of your cleric cantrips. ;; flag:potentcantrip
+17 Visions of the Past :: Meditate in prayer for at least 1 minute to receive shadowy glimpses of recent events, for up to your Wis score in minutes, concentrating as if on a spell.\n- **Object Reading:** Holding an object, you see visions of its previous owner: how they got and lost it, and the most recent significant event involving both. If others owned it within a number of days equal to your Wis score, you can spend 1 extra minute per owner to learn the same.\n- **Area Reading:** You see visions of your immediate surroundings (up to a 50-ft cube) going back a number of days equal to your Wis score, learning of one significant event per minute, starting with the most recent.\n\n1/short or long rest. ;; act:S ; use:1/sr
+
+@sub cleric14 | Light Domain | PHB14 | 1=burning hands,faerie fire;3=flaming sphere,scorching ray;5=daylight,fireball;7=guardian of faith,wall of fire;9=flame strike,scrying
+1 Bonus Cantrip :: You learn *light* if you don't already know it. ;; spell:light@at
+1 Warding Flare :: Reaction, when a creature you can see within 30 ft attacks you: impose disadvantage on the attack roll before it hits or misses. An attacker that can't be blinded is immune. Uses: Wis mod (min 1)/long rest. ;; act:R ; use:max(1,wis)/lr
+2 Channel Divinity: Radiance of the Dawn :: Action, spend one Channel Divinity: magical darkness within 30 ft is dispelled. Each hostile creature within 30 ft makes a Constitution save, taking 2d10 + your cleric level radiant damage on a failure or half on a success. Creatures with total cover from you are unaffected. ;; act:A ; useof:Channel Divinity ; dc:spell ; roll:Radiance of the Dawn=2d10+cl radiant
+6 Improved Flare :: You can also use Warding Flare when a creature you can see within 30 ft attacks someone other than you.
+8 Potent Spellcasting :: Add your Wis mod to the damage of your cleric cantrips. ;; flag:potentcantrip
+17 Corona of Light :: Action: for 1 minute (or until you dismiss it as another action) you shed bright light in a 60-ft radius and dim light 30 ft beyond. Enemies in the bright light have disadvantage on saves against any spell that deals fire or radiant damage. ;; act:A
+
+@sub cleric14 | Nature Domain | PHB14 | 1=animal friendship,speak with animals;3=barkskin,spike growth;5=plant growth,wind wall;7=dominate beast,grasping vine;9=insect plague,tree stride
+1 Acolyte of Nature :: You learn one druid cantrip, which counts as a cleric cantrip but not against the number you know, and gain proficiency in Animal Handling, Nature, or Survival. ;; spell?1:cls=druid,lv=0@at ; skill?1:animal handling,nature,survival
+1 Bonus Proficiency :: Proficiency with heavy armor. ;; armor:heavy
+2 Channel Divinity: Charm Animals and Plants :: Action, spend one Channel Divinity: each beast or plant creature that can see you within 30 ft makes a Wisdom save or is charmed by you for 1 minute or until it takes damage. While charmed it is friendly to you and creatures you designate. ;; act:A ; useof:Channel Divinity ; dc:spell
+6 Dampen Elements :: Reaction, when you or a creature within 30 ft takes acid, cold, fire, lightning, or thunder damage: grant resistance to that instance of damage. ;; act:R
+8 Divine Strike :: Once on each of your turns when a weapon attack hits a creature, deal an extra 1d8 cold, fire, or lightning damage (your pick); 2d8 at 14th level. ;; roll:Divine Strike={8:1,14:2}d8
+17 Master of Nature :: While creatures are charmed by Charm Animals and Plants, you can use a bonus action on your turn to command what each of them will do on its next turn. ;; act:B
+
+@sub cleric14 | Tempest Domain | PHB14 | 1=fog cloud,thunderwave;3=gust of wind,shatter;5=call lightning,sleet storm;7=control water,ice storm;9=destructive wave,insect plague
+1 Bonus Proficiencies :: Proficiency with martial weapons and heavy armor. ;; weapon:martial ; armor:heavy
+1 Wrath of the Storm :: Reaction, when a creature you can see within 5 ft hits you with an attack: it makes a Dexterity save, taking 2d8 lightning or thunder damage (your pick) on a failure or half on a success. Uses: Wis mod (min 1)/long rest. ;; act:R ; use:max(1,wis)/lr ; dc:spell ; roll:Wrath of the Storm=2d8
+2 Channel Divinity: Destructive Wrath :: When you roll lightning or thunder damage, spend one Channel Divinity to deal maximum damage instead of rolling. ;; act:S ; useof:Channel Divinity
+6 Thunderbolt Strike :: When you deal lightning damage to a Large or smaller creature, you can push it up to 10 ft away from you.
+8 Divine Strike :: Once on each of your turns when a weapon attack hits a creature, deal an extra 1d8 thunder damage; 2d8 at 14th level. ;; roll:Divine Strike={8:1,14:2}d8 thunder
+17 Stormborn :: Flying speed equal to your walking speed whenever you aren't underground or indoors. ;; fly:=
+
+@sub cleric14 | Trickery Domain | PHB14 | 1=charm person,disguise self;3=mirror image,pass without trace;5=blink,dispel magic;7=dimension door,polymorph;9=dominate person,modify memory
+1 Blessing of the Trickster :: Action: touch a willing creature other than yourself; it has advantage on Dexterity (Stealth) checks for 1 hour or until you use this again. ;; act:A
+2 Channel Divinity: Invoke Duplicity :: Action, spend one Channel Divinity: a perfect illusion of you appears in an open space you can see within 30 ft. It lasts 1 minute or until you lose concentration (as if on a spell). As a bonus action on your turn you can move it up to 30 ft to a space you can see, but it must stay within 120 ft of you. You can cast spells as if you were in its space, using your own senses. While both you and it are within 5 ft of a creature that can see it, you have advantage on attack rolls against that creature. ;; act:A ; act:B:Move duplicate ; useof:Channel Divinity
+6 Channel Divinity: Cloak of Shadows :: Action, spend one Channel Divinity: you are invisible until the end of your next turn. It ends early if you attack or cast a spell. ;; act:A ; useof:Channel Divinity
+8 Divine Strike :: Once on each of your turns when a weapon attack hits a creature, deal an extra 1d8 poison damage; 2d8 at 14th level. ;; roll:Divine Strike={8:1,14:2}d8 poison
+17 Improved Duplicity :: Invoke Duplicity creates up to four duplicates instead of one. As a bonus action you can move any number of them up to 30 ft, each to a maximum of 120 ft from you.
+
+@sub cleric14 | War Domain | PHB14 | 1=divine favor,shield of faith;3=magic weapon,spiritual weapon;5=crusader's mantle,spirit guardians;7=freedom of movement,stoneskin;9=flame strike,hold monster
+1 Bonus Proficiencies :: Proficiency with martial weapons and heavy armor. ;; weapon:martial ; armor:heavy
+1 War Priest :: When you use the Attack action, you can make one weapon attack as a bonus action. Uses: Wis mod (min 1)/long rest. ;; act:B ; use:max(1,wis)/lr
+2 Channel Divinity: Guided Strike :: When you make an attack roll, spend one Channel Divinity to add +10 to it. Decide after seeing the roll but before learning whether it hits. ;; act:S ; useof:Channel Divinity
+6 Channel Divinity: War God's Blessing :: Reaction, when a creature within 30 ft makes an attack roll: spend one Channel Divinity to add +10 to it. Decide after seeing the roll but before learning whether it hits. ;; act:R ; useof:Channel Divinity
+8 Divine Strike :: Once on each of your turns when a weapon attack hits a creature, deal an extra 1d8 damage of the weapon's type; 2d8 at 14th level. ;; roll:Divine Strike={8:1,14:2}d8
+17 Avatar of Battle :: Resistance to bludgeoning, piercing, and slashing damage from nonmagical attacks. ;; res:nonmagical bludgeoning/piercing/slashing
+
+@sub cleric14 | Death Domain | DMG14 | 1=false life,ray of sickness;3=blindness/deafness,ray of enfeeblement;5=animate dead,vampiric touch;7=blight,death ward;9=antilife shell,cloudkill
+1 Bonus Proficiency :: Proficiency with martial weapons. ;; weapon:martial
+1 Reaper :: You learn one necromancy cantrip from any spell list. A necromancy cantrip that normally targets one creature can target two that are within range and within 5 ft of each other. ;; spell?1:lv=0,sch=necromancy@at
+2 Channel Divinity: Touch of Death :: When you hit a creature with a melee attack, spend one Channel Divinity to deal extra necrotic damage equal to 5 + twice your cleric level. ;; act:S ; useof:Channel Divinity ; roll:Touch of Death=5+2*cl
+6 Inescapable Destruction :: Necrotic damage from your cleric spells and Channel Divinity options ignores resistance to necrotic damage.
+8 Divine Strike :: Once on each of your turns when a weapon attack hits a creature, deal an extra 1d8 necrotic damage; 2d8 at 14th level. ;; roll:Divine Strike={8:1,14:2}d8 necrotic
+17 Improved Reaper :: When you cast a necromancy spell of 1st through 5th level that targets only one creature, it can instead target two that are within range and within 5 ft of each other. If its material components are consumed, you must supply them for each target.
+
+@sub cleric14 | Arcana Domain | SCAG | 1=detect magic,magic missile;3=magic weapon,nystul's magic aura;5=dispel magic,magic circle;7=arcane eye,leomund's secret chest;9=planar binding,teleportation circle
+1 Arcane Initiate :: Proficiency in Arcana, and two wizard cantrips that count as cleric cantrips for you. ;; skill:arcana ; spell?2:cls=wizard,lv=0@at
+2 Channel Divinity: Arcane Abjuration :: Action, spend one Channel Divinity: a celestial, elemental, fey, or fiend within 30 ft that can see or hear you makes a Wisdom save or is turned for 1 minute or until it takes damage. A turned creature must spend its turns moving as far from you as it can, can't willingly end its move within 30 ft of you, and can't take reactions. For its action it can only Dash or try to escape an effect that stops it moving; with nowhere to go it can Dodge.\n\nFrom 5th level, a creature that fails is instead banished for 1 minute (as in *banishment*, no concentration) if it isn't on its home plane and its CR is no higher than 1/2 (1 at 8th level, 2 at 11th, 3 at 14th, 4 at 17th). ;; act:A ; useof:Channel Divinity ; dc:spell
+6 Spell Breaker :: When you restore HP to an ally with a spell of 1st level or higher, you can also end one spell on that ally whose level is no higher than the slot you used.
+8 Potent Spellcasting :: Add your Wis mod to the damage of your cleric cantrips. ;; flag:potentcantrip
+17 Arcane Mastery :: Choose one wizard spell of each of 6th, 7th, 8th, and 9th level. They join your domain spells: always prepared and counting as cleric spells. ;; spell?1:cls=wizard,lv=6@prep ; spell?1:cls=wizard,lv=7@prep ; spell?1:cls=wizard,lv=8@prep ; spell?1:cls=wizard,lv=9@prep
+
+@sub cleric14 | Forge Domain | XGE | 1=identify,searing smite;3=heat metal,magic weapon;5=elemental weapon,protection from energy;7=fabricate,wall of fire;9=animate objects,creation
+1 Bonus Proficiencies :: Proficiency with heavy armor and smith's tools. ;; armor:heavy ; tool:smith's tools
+1 Blessing of the Forge :: After a long rest, touch one nonmagical suit of armor or simple or martial weapon. Until your next long rest or your death it is a magic item with +1 AC (armor) or +1 to attack and damage rolls (weapon). 1/long rest. ;; act:S ; use:1/lr
+2 Channel Divinity: Artisan's Blessing :: Conduct an hour-long ritual and spend one Channel Divinity to craft a nonmagical item containing some metal: a simple or martial weapon, a suit of armor, ten pieces of ammunition, a set of tools, or another metal object, worth no more than 100 gp. You must lay out metal worth as much, which is consumed. The item appears in an open space within 5 ft at the end. It can duplicate a nonmagical item that contains metal, such as a key, if you have the original during the ritual. ;; act:S ; useof:Channel Divinity
+6 Soul of the Forge :: Resistance to fire damage, and +1 AC while you wear heavy armor. ;; res:fire ; ac:+1!heavyonly
+8 Divine Strike :: Once on each of your turns when a weapon attack hits a creature, deal an extra 1d8 fire damage; 2d8 at 14th level. ;; roll:Divine Strike={8:1,14:2}d8 fire
+17 Saint of Forge and Fire :: Immunity to fire damage. While you wear heavy armor, resistance to bludgeoning, piercing, and slashing damage from nonmagical attacks. ;; imm:fire
+
+@sub cleric14 | Grave Domain | XGE | 1=bane,false life;3=gentle repose,ray of enfeeblement;5=revivify,vampiric touch;7=blight,death ward;9=antilife shell,raise dead
+1 Circle of Mortality :: Healing dice you roll for a spell that restores HP to a creature at 0 HP count as their maximum. You learn *spare the dying*, which doesn't count against your cantrips; for you it has a range of 30 ft and can be cast as a bonus action. ;; spell:spare the dying@at
+1 Eyes of the Grave :: Action: until the end of your next turn, you know the location of any undead within 60 ft that isn't behind total cover or protected from divination magic. You learn nothing of its abilities or identity. Uses: Wis mod (min 1)/long rest. ;; act:A ; use:max(1,wis)/lr
+2 Channel Divinity: Path to the Grave :: Action, spend one Channel Divinity: a creature you can see within 30 ft is cursed until the end of your next turn. The next time you or an ally hits it with an attack, it has vulnerability to all of that attack's damage, then the curse ends. ;; act:A ; useof:Channel Divinity
+6 Sentinel at Death's Door :: Reaction, when you or a creature you can see within 30 ft suffers a critical hit: turn it into a normal hit; effects triggered by a critical hit are canceled. Uses: Wis mod (min 1)/long rest. ;; act:R ; use:max(1,wis)/lr
+8 Potent Spellcasting :: Add your Wis mod to the damage of your cleric cantrips. ;; flag:potentcantrip
+17 Keeper of Souls :: When an enemy you can see dies within 60 ft, you or a creature you choose within 60 ft regains HP equal to the enemy's number of Hit Dice. Not while you are incapacitated; once per turn. ;; act:S ; use:1/turn
+
+@sub cleric14 | Order Domain | TCE | 1=command,heroism;3=hold person,zone of truth;5=mass healing word,slow;7=compulsion,locate creature;9=commune,dominate person
+1 Bonus Proficiencies :: Proficiency with heavy armor, and with Intimidation or Persuasion. ;; armor:heavy ; skill?1:intimidation,persuasion
+1 Voice of Authority :: When you cast a spell with a slot of 1st level or higher that targets an ally, that ally can use its reaction right after the spell to make one weapon attack against a creature you choose that you can see. If several allies are targeted, you pick which one.
+2 Channel Divinity: Order's Demand :: Action, spend one Channel Divinity: each creature you choose within 30 ft that can see or hear you makes a Wisdom save or is charmed by you until the end of your next turn or until it takes damage. You can also make any charmed creature drop what it is holding when it fails. ;; act:A ; useof:Channel Divinity ; dc:spell
+6 Embodiment of the Law :: When you cast an enchantment spell of 1st level or higher with a casting time of 1 action, you can cast it as a bonus action instead. Uses: Wis mod (min 1)/long rest. ;; act:S ; use:max(1,wis)/lr
+8 Divine Strike :: Once on each of your turns when a weapon attack hits a creature, deal an extra 1d8 psychic damage; 2d8 at 14th level. ;; roll:Divine Strike={8:1,14:2}d8 psychic
+17 Order's Wrath :: When you deal Divine Strike damage to a creature on your turn, you can curse it until the start of your next turn. The next time one of your allies hits it with an attack, it takes 2d8 psychic damage and the curse ends. You can curse a creature this way once per turn. ;; roll:Order's Wrath=2d8 psychic
+
+@sub cleric14 | Peace Domain | TCE | 1=heroism,sanctuary;3=aid,warding bond;5=beacon of hope,sending;7=aura of purity,otiluke's resilient sphere;9=greater restoration,rary's telepathic bond
+1 Implement of Peace :: Proficiency in Insight, Performance, or Persuasion. ;; skill?1:insight,performance,persuasion
+1 Emboldening Bond :: Action: choose up to PB willing creatures within 30 ft (you can be one). For 10 minutes or until you use this again, while a bonded creature is within 30 ft of another, it can roll 1d4 and add it to an attack roll, ability check, or save it makes, once per turn. Uses: PB/long rest. ;; act:A ; use:pb/lr ; roll:Emboldening Bond=1d4
+2 Channel Divinity: Balm of Peace :: Action, spend one Channel Divinity: move up to your speed without provoking opportunity attacks. Whenever you move within 5 ft of another creature during this action you can restore 2d6 + Wis mod (min 1) HP to it, once per creature. ;; act:A ; useof:Channel Divinity ; roll:Balm of Peace=2d6+max(1,wis)
+6 Protective Bond :: When a creature under your Emboldening Bond is about to take damage, a second bonded creature within 30 ft of it can use its reaction to teleport to an open space within 5 ft of the first and take all the damage instead.
+8 Potent Spellcasting :: Add your Wis mod to the damage of your cleric cantrips. ;; flag:potentcantrip
+17 Expansive Bond :: Emboldening Bond and Protective Bond work within 60 ft. A creature that uses Protective Bond to take another's damage has resistance to that damage.
+
+@sub cleric14 | Twilight Domain | TCE | 1=faerie fire,sleep;3=moonbeam,see invisibility;5=aura of vitality,leomund's tiny hut;7=aura of life,greater invisibility;9=circle of power,mislead
+1 Bonus Proficiencies :: Proficiency with martial weapons and heavy armor. ;; weapon:martial ; armor:heavy
+1 Eyes of Night :: Darkvision 300 ft; in that radius you see dim light as bright light and darkness as dim light. As an action, share this darkvision with up to Wis mod (min 1) willing creatures you can see within 10 ft for 1 hour. 1/long rest, or spend a spell slot of any level. ;; dv:300 ; act:A ; use:1/lr
+1 Vigilant Blessing :: Action: touch a creature (you can choose yourself); it has advantage on its next initiative roll. Ends right after that roll or if you use this again. ;; act:A
+2 Channel Divinity: Twilight Sanctuary :: Action, spend one Channel Divinity: a 30-ft-radius sphere of dim light centered on you moves with you for 1 minute, or until you are incapacitated or die. When a creature (you included) ends its turn in it, you can give it one: 1d6 + your cleric level temporary HP, or end one effect causing it to be charmed or frightened. ;; act:A ; useof:Channel Divinity ; roll:Twilight Sanctuary=1d6+cl
+6 Steps of Night :: Bonus action, while in dim light or darkness: gain a flying speed equal to your walking speed for 1 minute. Uses: PB/long rest. ;; act:B ; use:pb/lr
+8 Divine Strike :: Once on each of your turns when a weapon attack hits a creature, deal an extra 1d8 radiant damage; 2d8 at 14th level. ;; roll:Divine Strike={8:1,14:2}d8 radiant
+17 Twilight Shroud :: You and your allies have half cover while in your Twilight Sanctuary.
+
+@sub druid14 | Circle of the Land | PHB14
+2 Bonus Cantrip ;; spell?1:cls=druid,lv=0@at
+2 Natural Recovery ;; act:S ; use:1/lr
+3 Circle Spells ;; list?1:land14
+6 Land's Stride
+10 Nature's Ward ;; imm:poison ; cimm:diseased
+14 Nature's Sanctuary ;; dc:spell
+
+@sub druid14 | Circle of the Moon | PHB14
+2 Combat Wild Shape :: You can use Wild Shape as a bonus action. While transformed, you can use a bonus action to spend a spell slot and regain 1d8 HP per level of the slot. ;; act:B
+2 Circle Forms :: You can turn into a beast of CR 1 or lower, ignoring the Max. CR column of the Beast Shapes table (its other limits still apply). From 6th level the maximum CR is your druid level divided by 3, rounded down. ;; flag:moonforms14 ; roll:Maximum CR=max(1,floor(cl/3))
+6 Primal Strike :: Your attacks in beast form count as magical for overcoming resistance and immunity to nonmagical attacks and damage.
+10 Elemental Wild Shape :: Spend two uses of Wild Shape at once to become an air, earth, fire, or water elemental. ;; act:B ; useof:Wild Shape*2
+14 Thousand Forms :: Cast *alter self* at will. ;; spell:alter self@will
+
+@sub druid14 | Circle of Dreams | XGE
+2 Balm of the Summer Court :: You have a pool of d6s equal to your druid level. Bonus action: choose a creature you can see within 120 ft and spend up to half your druid level in dice; it regains HP equal to their total and gains 1 temporary HP per die spent. The pool refills on a long rest. ;; act:B ; use:cl/lr ; roll:Balm die=1d6
+6 Hearth of Moonlight and Shadow :: At the start of a short or long rest, touch a point; an invisible 30-ft-radius sphere centered there (blocked by total cover) lasts until the rest ends or you leave it. Inside, you and your allies have +5 to Dexterity (Stealth) and Wisdom (Perception) checks, and light from open flames isn't visible from outside.
+10 Hidden Paths :: Bonus action: teleport up to 60 ft to an open space you can see. Or, as an action, teleport one willing creature you touch up to 30 ft to an open space you can see. Uses: Wis mod (min 1)/long rest. ;; act:B ; use:max(1,wis)/lr
+14 Walker in Dreams :: When you finish a short rest you can cast one of these without a slot or material components: *dream* (with you as the messenger), *scrying*, or *teleportation circle*. This *teleportation circle* opens a portal to the last place where you finished a long rest on your current plane; if you haven't taken one there, the spell fails but isn't wasted. 1/long rest. ;; act:S ; use:1/lr ; spell:dream,scrying,teleportation circle@special
+
+@sub druid14 | Circle of the Shepherd | XGE
+2 Speech of the Woods :: You can speak, read, and write Sylvan. Beasts can understand your speech, and you can decipher their noises and motions. ;; lang:sylvan
+2 Spirit Totem :: Bonus action: summon an incorporeal spirit to a point you can see within 60 ft, with a 30-ft-radius aura. It isn't a creature or object. As a bonus action you can move it up to 60 ft to a point you can see. It lasts 1 minute or until you are incapacitated.\n- **Bear:** Creatures you choose in the aura when it appears gain temporary HP equal to 5 + your druid level. While in the aura, you and your allies have advantage on Strength checks and Strength saves.\n- **Hawk:** Reaction, when a creature makes an attack roll against a target in the aura: grant advantage on that roll. You and your allies have advantage on Wisdom (Perception) checks while in the aura.\n- **Unicorn:** You and your allies have advantage on ability checks to detect creatures in the aura. When you cast a spell with a slot that restores HP to any creature inside or outside the aura, each creature you choose in the aura also regains HP equal to your druid level.\n\n1/short or long rest. ;; act:B ; use:1/sr ; roll:Bear temporary HP=5+cl
+6 Mighty Summoner :: Beasts and fey you summon or create with a spell have 2 extra HP per Hit Die, and their natural weapons count as magical for overcoming resistance and immunity to nonmagical attacks and damage.
+10 Guardian Spirit :: When a beast or fey you summoned or created with a spell ends its turn in your Spirit Totem aura, it regains HP equal to half your druid level.
+14 Faithful Summons :: If you are reduced to 0 HP or incapacitated against your will, you can gain the benefit of *conjure animals* as if cast with a 9th-level slot. It summons four beasts of your choice of CR 2 or lower within 20 ft of you. With no commands they protect you from harm and attack your foes. It lasts 1 hour without concentration, or until you dismiss it (no action). 1/long rest. ;; act:S ; use:1/lr
+
+@sub druid14 | Circle of Spores | TCE | 3=blindness/deafness,gentle repose;5=animate dead,gaseous form;7=blight,confusion;9=cloudkill,contagion
+2 Circle Spells :: You learn *chill touch*. Your circle spells are always prepared, don't count against your prepared spells, and are druid spells for you. ;; spell:chill touch@at
+2 Halo of Spores :: Reaction, when a creature you can see moves into a space within 10 ft of you or starts its turn there: it makes a Constitution save against your spell save DC or takes 1d4 necrotic damage (1d6 at 6th level, 1d8 at 10th, 1d10 at 14th). ;; act:R ; dc:spell ; roll:Halo of Spores=1d{2:4,6:6,10:8,14:10} necrotic
+2 Symbiotic Entity :: Action, spend one Wild Shape instead of transforming: gain 4 temporary HP per druid level. For 10 minutes, or until you lose all of them or use Wild Shape again:\n- When you deal Halo of Spores damage, roll the die a second time and add it.\n- Your melee weapon attacks deal an extra 1d6 necrotic damage to targets they hit. ;; act:A ; useof:Wild Shape ; roll:Symbiotic temporary HP=4*cl ; roll:Symbiotic strike=1d6 necrotic
+6 Fungal Infestation :: Reaction, when a Small or Medium beast or humanoid dies within 10 ft: it rises with 1 HP as a zombie (see the zombie stat block) for 1 hour, then dies. It acts right after your turn, obeys your mental commands, and can only take the Attack action, making one melee attack. Uses: Wis mod (min 1)/long rest. ;; act:R ; use:max(1,wis)/lr
+10 Spreading Spores :: Bonus action, while Symbiotic Entity is active: hurl spores up to 30 ft, filling a 10-ft cube for 1 minute. They vanish if you use this again, dismiss them as a bonus action, or your Symbiotic Entity ends. A creature that moves into the cube or starts its turn there takes your Halo of Spores damage unless it succeeds on a Constitution save, once per turn at most. While the cube lasts you can't use the Halo of Spores reaction. ;; act:B ; dc:spell
+14 Fungal Body :: You can't be blinded, deafened, frightened, or poisoned, and critical hits against you count as normal hits unless you're incapacitated. ;; cimm:blinded,deafened,frightened,poisoned
+
+@sub druid14 | Circle of Stars | TCE
+2 Star Map :: You have a Tiny star map that can be your focus for druid spells. While holding it you know *guidance*, have *guiding bolt* prepared (it counts as a druid spell and not against your prepared spells), and can cast *guiding bolt* without a slot PB times per long rest. If you lose the map, a 1-hour ceremony during a short or long rest replaces it and destroys the old one. ;; spell:guidance@at ; spell:guiding bolt@pb/lr+
+2 Starry Form :: Bonus action, spend one Wild Shape: take a starry form for 10 minutes while keeping your statistics; you shed bright light in a 10-ft radius and dim light 10 ft beyond. Ends early if you dismiss it (no action), are incapacitated, die, or use this again. Pick a constellation:\n- **Archer:** On activation, and as a bonus action on later turns, make a ranged spell attack against a creature within 60 ft: 1d8 + Wis mod radiant damage.\n- **Chalice:** When you cast a spell with a slot that restores HP to a creature, you or another creature within 30 ft can regain 1d8 + Wis mod HP.\n- **Dragon:** On Intelligence checks, Wisdom checks, and Constitution saves to keep concentration, treat a d20 roll of 9 or lower as a 10. ;; act:B ; useof:Wild Shape ; roll:Archer / Chalice={2:1,10:2}d8+wis
+6 Cosmic Omen :: After a long rest, roll a die while consulting your Star Map. Until your next long rest you have the matching reaction, usable when a creature you can see within 30 ft is about to make an attack roll, a save, or an ability check:\n- **Weal (even):** add 1d6 to the total.\n- **Woe (odd):** subtract 1d6 from the total.\n\nUses: PB/long rest. ;; act:R ; use:pb/lr ; roll:Weal or Woe=1d6
+10 Twinkling Constellations :: Archer and Chalice use 2d8 instead of 1d8. While Dragon is active you have a flying speed of 20 ft and can hover. At the start of each of your turns in Starry Form you can switch constellations.
+14 Full of Stars :: While in Starry Form you have resistance to bludgeoning, piercing, and slashing damage.
+
+@sub druid14 | Circle of Wildfire | TCE | 2=burning hands,cure wounds;3=flaming sphere,scorching ray;5=plant growth,revivify;7=aura of life,fire shield;9=flame strike,mass cure wounds
+2 Summon Wildfire Spirit :: Action, spend one Wild Shape instead of transforming: a wildfire spirit (see its stat block) appears in an open space you can see within 30 ft. Each creature within 10 ft of it other than you makes a Dexterity save against your spell save DC or takes 2d6 fire damage. It is friendly and obeys you, acting right after your turn; it can move and use its reaction on its own but only Dodges unless you spend a bonus action to command an action from its stat block or another action. If you are incapacitated it can take any action. It lasts 1 hour, until it drops to 0 HP, you use this again, or you die. ;; act:A ; act:B:Command spirit ; useof:Wild Shape ; dc:spell ; roll:Summon Wildfire Spirit=2d6 fire ; flag:companion:wildfire spirit
+6 Enhanced Bond :: While your wildfire spirit is summoned, when you cast a spell that deals fire damage or restores HP, roll 1d8 and add it to one damage or healing roll of the spell. Spells with a range other than self can originate from you or the spirit. ;; roll:Enhanced Bond=1d8
+10 Cauterizing Flames :: When a Small or larger creature dies within 30 ft of you or your wildfire spirit, a harmless spectral flame appears in its space for 1 minute. When a creature you can see enters that space, you can use your reaction to extinguish the flame and either restore 2d10 + Wis mod HP to it or deal it that much fire damage. Uses: PB/long rest. ;; act:R ; use:pb/lr ; roll:Cauterizing Flames=2d10+wis
+14 Blazing Revival :: If your wildfire spirit is within 120 ft when you drop to 0 HP and fall unconscious, you can make it drop to 0 HP. You then regain half your HP maximum and immediately stand up. 1/long rest. ;; act:S ; use:1/lr
+
+@sub fighter14 | Champion | PHB14
+3 Improved Critical ;; crit:{3:19,15:18}
+7 Remarkable Athlete ;; flag:remarkableathlete
+10 Additional Fighting Style ;; list?1:style14 fighter
+15 Superior Critical
+18 Survivor
+
+@sub fighter14 | Battle Master | PHB14
+3 Combat Superiority :: - **Maneuvers:** You know three (five at 7th level, seven at 10th, nine at 15th) and can use only one per attack. Each time you learn more you can also swap one.\n- **Superiority dice:** Four d8s (five at 7th level, six at 15th). Spent when used; all return on a short or long rest. They become d10s at 10th level and d12s at 18th.\n- **Save DC:** 8 + PB + Str or Dex mod (your choice). ;; use:{3:4,7:5,15:6}/sr:Superiority Dice ; roll:Superiority Die=1d{3:8,10:10,18:12} ; dc:max(str,dex) ; list?{3:3,7:5,10:7,15:9}:maneuvers14
+3 Student of War :: Proficiency with one kind of artisan's tools. ;; tool?1:artisan
+7 Know Your Enemy :: After observing or interacting with a creature outside combat for at least 1 minute, learn whether it is your equal, superior, or inferior in two of these: Strength, Dexterity, or Constitution score; Armor Class; current HP; total class levels (if any); fighter class levels (if any).
+10 Improved Combat Superiority :: Your superiority dice are d10s (d12s at 18th level).
+15 Relentless :: When you roll initiative with no superiority dice left, you regain one.
+
+@sub fighter14 | Eldritch Knight | PHB14 | cast=third,int,known,wizard,cantrips 3:2/10:3,known 3:3/4:4/7:5/8:6/10:7/11:8/13:9/14:10/16:11/19:12/20:13,schools=abjuration/evocation,free 3:1/8:2/14:3/20:4
+3 Spellcasting :: You cast wizard spells with Intelligence.\n- **Cantrips:** Two wizard cantrips, three at 10th level.\n- **Spells known:** Three 1st-level wizard spells at 3rd level, two of which must be abjuration or evocation, rising with fighter level. Each must be abjuration or evocation and of a level you have slots for, except the ones learned at 8th, 14th, and 20th level, which can be from any school. You can swap one spell each fighter level (same school limit unless it replaces a free-school spell).
+3 Weapon Bond :: A 1-hour ritual (possible during a short rest) with a weapon in reach bonds you to it. You can't be disarmed of it unless you are incapacitated, and as a bonus action you can call it to your hand if it is on the same plane. You can have two bonded weapons, but can call only one per bonus action; a third requires breaking a bond. ;; act:B
+7 War Magic :: When you use your action to cast a cantrip, you can make one weapon attack as a bonus action. ;; act:B
+10 Eldritch Strike :: A creature you hit with a weapon attack has disadvantage on its next save against a spell you cast before the end of your next turn.
+15 Arcane Charge :: When you use Action Surge you can teleport up to 30 ft to an open space you can see, before or after the extra action.
+18 Improved War Magic :: When you use your action to cast a spell, you can make one weapon attack as a bonus action. ;; act:B
+
+@sub fighter14 | Purple Dragon Knight (Banneret) | SCAG
+3 Rallying Cry :: When you use Second Wind, choose up to three allies within 60 ft that can see or hear you. Each regains HP equal to your fighter level if it can see or hear you. ;; act:S ; roll:Rallying Cry=cl
+7 Royal Envoy :: Proficiency in Persuasion; if you already have it, in Animal Handling, Insight, Intimidation, or Performance instead. Your proficiency bonus is doubled for any check using Persuasion, whether or not it came from this feature. ;; exp:persuasion
+10 Inspiring Surge :: When you use Action Surge, one ally within 60 ft (two at 18th level) that can see or hear you can use its reaction to make one melee or ranged weapon attack. ;; act:S
+15 Bulwark :: When you use Indomitable to reroll an Intelligence, Wisdom, or Charisma save and aren't incapacitated, one ally within 60 ft that also failed its save against the same effect and can see or hear you can reroll too and must use the new roll.
+
+@sub fighter14 | Arcane Archer | XGE
+3 Arcane Archer Lore :: Proficiency in Arcana or Nature, and you learn *prestidigitation* or *druidcraft* (Intelligence). ;; skill?1:arcana,nature ; spell?1:names=druidcraft/prestidigitation@at~int
+3 Arcane Shot :: You know two Arcane Shot options (three at 7th level, four at 10th, five at 15th, six at 18th). Once per turn, when you fire an arrow from a shortbow or longbow as part of the Attack action, you can apply one; decide when the arrow hits, unless the option has no attack roll. Save DC: 8 + PB + Int mod. Each time you learn an option you can also swap one. Uses: 2/short or long rest. ;; act:S ; use:2/sr ; dc:int ; list?{3:2,7:3,10:4,15:5,18:6}:arcane shots
+7 Magic Arrow :: When you fire a nonmagical arrow from a shortbow or longbow, you can make it magical for overcoming resistance and immunity to nonmagical attacks and damage. The magic fades right after it hits or misses.
+7 Curving Shot :: Bonus action, when an attack roll with a magic arrow misses: reroll the attack against a different target within 60 ft of the original one. ;; act:B
+15 Ever-Ready Shot :: When you roll initiative with no uses of Arcane Shot left, you regain one.
+
+@sub fighter14 | Cavalier | XGE
+3 Bonus Proficiency :: Proficiency in Animal Handling, History, Insight, Performance, or Persuasion, or one language instead. ;; skillorlang?1:animal handling,history,insight,performance,persuasion
+3 Born to the Saddle :: Advantage on saves to avoid falling off your mount. If you fall off and descend no more than 10 ft, you land on your feet if you aren't incapacitated. Mounting or dismounting costs 5 ft of movement instead of half your speed.
+3 Unwavering Mark :: When you hit a creature with a melee weapon attack you can mark it until the end of your next turn (ends early if you are incapacitated or die, or someone else marks it). While it is within 5 ft of you, a marked creature has disadvantage on attack rolls that don't target you. If it damages anyone other than you, you can make a special melee weapon attack against it as a bonus action on your next turn, with advantage on the attack roll and extra damage equal to half your fighter level. Uses of the special attack: Str mod (min 1)/long rest, regardless of how many creatures you mark. ;; act:B:Special attack ; use:max(1,str)/lr ; roll:Extra damage=floor(cl/2)
+7 Warding Maneuver :: Reaction, when you or a creature you can see within 5 ft is hit by an attack, while you wield a melee weapon or a shield: roll 1d8 and add it to the target's AC against that attack. If it still hits, the target has resistance to the attack's damage. Uses: Con mod (min 1)/long rest. ;; act:R ; use:max(1,con)/lr ; roll:Warding Maneuver=1d8
+10 Hold the Line :: Creatures provoke an opportunity attack from you when they move 5 ft or more while within your reach, and a creature you hit with an opportunity attack has its speed reduced to 0 until the end of the current turn.
+15 Ferocious Charger :: If you move at least 10 ft in a straight line right before attacking a creature and hit it, it makes a Strength save (DC 8 + PB + Str mod) or is knocked prone. Once on each of your turns. ;; dc:str
+18 Vigilant Defender :: You get a special reaction once on every creature's turn except your own, usable only for an opportunity attack, and not on the same turn you take your normal reaction.
+
+@sub fighter14 | Samurai | XGE
+3 Bonus Proficiency :: Proficiency in History, Insight, Performance, or Persuasion, or one language instead. ;; skillorlang?1:history,insight,performance,persuasion
+3 Fighting Spirit :: Bonus action: until the end of the turn you have advantage on weapon attack rolls, and you gain 5 temporary HP (10 at 10th level, 15 at 15th). Uses: 3/long rest. ;; act:B ; use:3/lr ; roll:Temporary HP={3:5,10:10,15:15}
+7 Elegant Courtier :: Add your Wis mod to Charisma (Persuasion) checks. Proficiency in Wisdom saves; if you already have it, Intelligence or Charisma saves instead (your choice). ;; save+:wis:int,cha ; flag:skillbonus=persuasion:wis
+10 Tireless Spirit :: When you roll initiative with no uses of Fighting Spirit left, you regain one.
+15 Rapid Strike :: If you take the Attack action on your turn and have advantage on an attack roll against one of the targets, you can give up the advantage on that roll to make one more weapon attack against it as part of the same action. Once per turn.
+18 Strength before Death :: If you take damage that reduces you to 0 HP and doesn't kill you outright, you can use your reaction to delay falling unconscious and take an extra turn right away, interrupting the current one. While you have 0 HP during it, damage causes death save failures as normal, and three failures can still kill you. When the turn ends you fall unconscious if you still have 0 HP. 1/long rest. ;; act:R ; use:1/lr
+
+@sub fighter14 | Psi Warrior | TCE
+3 Psionic Power :: You have Psionic Energy dice equal to twice your PB: d6s (d8 at 5th level, d10 at 11th, d12 at 17th). All return on a long rest. As a bonus action you can regain one spent die; 1/short or long rest.\n- **Protective Field:** Reaction, when you or a creature you can see within 30 ft takes damage: spend a die and reduce the damage by the roll + Int mod (at least 1).\n- **Psionic Strike:** Once on each of your turns, right after you hit a target within 30 ft and deal damage to it with a weapon: spend a die to deal force damage equal to the roll + Int mod.\n- **Telekinetic Movement:** Action: move one loose Large or smaller object or one willing creature other than you that you can see within 30 ft up to 30 ft to an open space you can see. A Tiny object can go to or from your hand. The target must be a creature or object you can see. 1/short or long rest, or spend a die to use it again. ;; use:2*pb/lr:Psionic Energy Dice ; roll:Psionic Energy die=1d{3:6,5:8,11:10,17:12} ; act:R:Protective Field ; act:S:Psionic Strike ; act:A:Telekinetic Movement ; act:B:Regain a die
+7 Telekinetic Adept :: - **Psi-Powered Leap:** Bonus action: flying speed equal to twice your walking speed until the end of the current turn. 1/short or long rest, or spend a Psionic Energy die.\n- **Telekinetic Thrust:** When Psionic Strike deals damage, you can force the target to make a Strength save (DC 8 + PB + Int mod); on a failure you knock it prone or move it up to 10 ft horizontally. ;; act:B:Psi-Powered Leap ; use:1/sr ; dc:int
+10 Guarded Mind :: Resistance to psychic damage. If you start your turn charmed or frightened, you can spend a Psionic Energy die to end every effect causing those conditions on you. ;; res:psychic
+15 Bulwark of Force :: Bonus action: choose up to Int mod (min 1) creatures you can see within 30 ft (you can be one). They have half cover for 1 minute or until you are incapacitated. 1/long rest, or spend a Psionic Energy die. ;; act:B ; use:1/lr
+18 Telekinetic Master :: You can cast *telekinesis* without components, using Intelligence. On each turn you concentrate on it, including the turn you cast it, you can make one weapon attack as a bonus action. 1/long rest, or spend a Psionic Energy die. ;; act:B ; spell:telekinesis@1/lr~int
+
+@sub fighter14 | Rune Knight | TCE
+3 Bonus Proficiencies :: Proficiency with smith's tools; you can speak, read, and write Giant. ;; tool:smith's tools ; lang:giant
+3 Rune Carver :: You know two runes (three at 7th level, four at 10th, five at 15th). After a long rest, touch as many weapons, suits of armor, shields, pieces of jewelry, or other objects you can wear or hold as you know runes, inscribing a different rune on each. An object can bear only one, and runes last until your next long rest. Whenever you gain a level in this class you can swap one rune. Save DC: 8 + PB + Con mod. ;; list?{3:2,7:3,10:4,15:5}:runes ; dc:con
+3 Giant's Might :: Bonus action: for 1 minute:\n- If smaller than Large, you and what you wear become Large if there is room.\n- Advantage on Strength checks and Strength saves.\n- Once on each of your turns, a weapon attack or unarmed strike that hits deals an extra 1d6 damage (1d8 at 10th level, 1d10 at 18th).\n\nUses: PB/long rest. ;; act:B ; use:pb/lr ; roll:Giant's Might=1d{3:6,10:8,18:10}
+7 Runic Shield :: Reaction, when another creature you can see within 60 ft is hit by an attack roll: force the attacker to reroll the d20 and use the new roll. Uses: PB/long rest. ;; act:R ; use:pb/lr
+10 Great Stature :: Roll 3d4 and grow that many inches. Giant's Might's extra damage becomes 1d8. ;; roll:Inches grown=3d4
+15 Master of Runes :: You can invoke each rune you know from Rune Carver twice rather than once, and regain all uses on a short or long rest.
+18 Runic Juggernaut :: Giant's Might's extra damage becomes 1d10, and your size can become Huge; while Huge your reach grows by 5 ft.
+
+@sub fighter14 | Echo Knight | EGW
+3 Manifest Echo :: Bonus action: manifest an echo of yourself in an open space you can see within 15 ft. It lasts until destroyed, dismissed as a bonus action, replaced, or you are incapacitated. AC 14 + PB, 1 HP, immune to all conditions; it uses your save bonuses, is your size, and occupies its space. On your turn you can move it up to 30 ft in any direction (no action). If it is more than 30 ft from you at the end of your turn it is destroyed.\n- Bonus action: teleport to swap places with it, at a cost of 15 ft of your movement, whatever the distance.\n- When you take the Attack action, each attack can originate from your space or the echo's.\n- When a creature you can see within 5 ft of the echo moves at least 5 ft away from it, you can use your reaction to make an opportunity attack as if you were in the echo's space. ;; act:B ; roll:Echo AC=14+pb
+3 Unleash Incarnation :: When you take the Attack action, make one more melee attack from the echo's position. Uses: Con mod (min 1)/long rest. ;; act:S ; use:max(1,con)/lr
+7 Echo Avatar :: Action: for up to 10 minutes see through your echo's eyes and hear through its ears while blinded and deafened yourself; you can end it at any time (no action). While you use it this way the echo can be up to 1,000 ft from you without being destroyed. ;; act:A
+10 Shadow Martyr :: Reaction, before an attack roll is made against another creature you can see: teleport your echo to an open space within 5 ft of that creature; the attack is made against the echo instead. 1/short or long rest. ;; act:R ; use:1/sr
+15 Reclaim Potential :: When an echo of yours is destroyed by taking damage, gain 2d6 + Con mod temporary HP if you have none already. Uses: Con mod (min 1)/long rest. ;; act:S ; use:max(1,con)/lr ; roll:Reclaim Potential=2d6+con
+18 Legion of One :: Your bonus action can create two echoes that exist together; creating a third destroys the previous two. Anything you can do from one echo's position you can do from the other's. When you roll initiative with no uses of Unleash Incarnation left, you regain one.

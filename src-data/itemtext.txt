@@ -1,0 +1,158 @@
+Alchemy Jug :: Action: name a liquid and the jug makes it; uncork it (action) to pour up to 2 gallons per minute. It makes one kind of liquid per day until the next dawn. Daily maximums: acid 8 oz, basic poison 1/2 oz, beer 4 gal, honey 1 gal, mayonnaise 2 gal, oil 1 qt, vinegar 2 gal, fresh water 8 gal, salt water 12 gal, wine 1 gal.
+Cap of Water Breathing :: While you wear it underwater, action (speak its command word): a bubble of air forms around your head and lets you breathe normally. It stays until you speak the word again, take the cap off, or leave the water.
+Cloak of Invisibility@14 :: Pull the hood up (action) to turn invisible, along with what you wear and carry; lower it (action) or take it off to end. Total duration 2 hours, used in 1-minute steps; it regains 1 hour per 12 hours unused.
+Cloak of Invisibility@24 :: 3 charges, regains 1d3 at dawn. Magic action, 1 charge: pull up the hood and be Invisible for 1 hour, or until you lower it (no action) or stop wearing the cloak.
+Driftglobe :: Command words: it sheds *light* or *daylight* (daylight once per day, back at dawn). Another command word, as an action: it rises up to 5 ft and floats, following you or a creature you named, staying within 60 ft; ends if you grab it or it is farther away.
+Elixir of Health@14 :: Drink: cures any disease and ends blinded, deafened, paralyzed, and poisoned.
+Elixir of Health@24 :: Drink: cures all magical contagions and ends Blinded, Deafened, Paralyzed, and Poisoned.
+Gloves of Thievery :: Invisible while worn. +5 to Dexterity (Sleight of Hand) checks and to Dexterity checks made to pick locks.
+* [Instrument of the Bards] :: A non-bard attuning to or trying to play it makes a DC 15 Wisdom save or takes 2d4 psychic damage. Playing it lets you cast each of its spells once per day (back at dawn) with your spellcasting ability and save DC, as an action. All instruments of this kind hold *fly*, *invisibility*, *levitate*, and *protection from evil and good*; extra spells by instrument: Fochlucan bandore *entangle*, *faerie fire*, *shillelagh*, *speak with animals*; Mac-Fuirmidh cittern *barkskin*, *cure wounds*, *fog cloud*; Doss lute *animal friendship*, *protection from energy* (fire only), *protection from poison*; Canaith mandolin *cure wounds* (3rd level), *dispel magic*, *protection from energy* (lightning only); Cli lyre *stone shape*, *wall of fire*, *wind wall*; Anstruth harp *control weather*, *cure wounds* (5th level), *wall of thorns*; Ollamh harp *confusion*, *control weather*, *fire storm*. Targets have disadvantage on saves against being charmed by spells you cast while using the instrument as a focus.
+Mariner's Armor :: While you wear it you have a swimming speed equal to your walking speed. If you start your turn underwater with 0 HP, it lifts you 60 ft toward the surface.
+Potion of Fire Breath :: After drinking, bonus action: exhale fire at a target within 30 ft: DC 13 Dex save, 4d6 fire; success half. Ends after three uses or 1 hour.
+Potion of Invulnerability :: For 1 minute you have resistance to all damage.
+Potion of Longevity :: You become 1d6 + 6 years younger (not below 13). Each later potion has a cumulative 10 percent chance to age you by that amount instead.
+Potion of Vitality :: Removes all exhaustion and cures any disease or poison affecting you. For the next 24 hours you regain the maximum for any Hit Die you spend.
+Rod of Resurrection :: 5 charges, regains 1 at dawn. Hold it to cast *heal* (1 charge) or *resurrection* (5 charges). At 0 charges roll a d20: on a 1 it vanishes.
+Rod of the Pact Keeper * :: While holding it you gain its bonus to spell attack rolls and to the save DCs of your warlock spells. Also, once per long rest, regain one warlock spell slot as an action.
+Saddle of the Cavalier :: While mounted in this saddle you can't be dismounted against your will if conscious, and attack rolls against the mount have disadvantage.
+Scroll of Protection from * :: Action: read it to make an invisible 5-ft-radius, 10-ft-high barrier around you for 5 minutes, moving with you. Creatures of the named type can't enter or affect anything inside it. Such a creature can use an action to try to overcome it: DC 15 Charisma check; on a success it is no longer affected.
+Sending Stones :: A pair of matching stones. Action while touching one: cast *sending* to whoever carries the other (no one there: you learn it and don't cast). Then neither works again until the next dawn. If one is destroyed the other becomes nonmagical.
+Sentinel Shield :: While holding it you have advantage on initiative rolls and Wisdom (Perception) checks.
+Staff of the Adder :: Bonus action: the staff's head becomes a poisonous snake for 1 minute (another bonus action ends it). You can attack with the head: 5 ft reach, proficiency applies, 1d6 piercing damage and DC 15 Con save or 3d6 poison. The head has AC 15 and 20 HP; at 0 HP the staff is destroyed. It regains all HP when it turns back.
+Sword of Answering* :: +3 longsword. Reaction when a creature hits you with an attack: one melee attack with it against that creature within your reach, with advantage, ignoring its damage immunities and resistances.
+Sword of Vengeance :: +1 sword. **Cursed:** you won't part with it, and you have disadvantage on attacks with other weapons. When you take damage from a creature in combat, DC 15 Wis save or you must attack it with this sword until you drop to 0 HP, it does, or you can't reach it. *Remove curse* or *banishment* cast on the sword ends the curse.
+Tentacle Rod :: Action: direct each of three 15-ft tentacles at a creature you can see within 15 ft: +9 to hit, 1d6 bludgeoning. If one target is hit by all three, DC 15 Con save or, for 1 minute, half speed, disadvantage on Dex saves, no reactions, and only an action or a bonus action each turn (repeats at the end of its turns).
+Tome of the Stilled Tongue :: Works as a spellbook and arcane focus. Once per long rest, bonus action: cast a wizard spell written in it without a slot and without verbal or somatic components. Check your book for its secrets.
+Weapon of Warning :: You have advantage on initiative rolls. You and companions within 30 ft can't be surprised except when incapacitated by something other than nonmagical sleep; it wakes you and them when combat starts.
+Efreeti Chain* :: +3 bonus to AC. You are immune to fire damage, can speak and understand Primordial, and can stand on and walk across molten rock as if it were solid ground.
+Bomb* :: Action: light it and throw it up to 60 ft. Creatures within 5 ft: DC 12 Dex save, 3d6 fire; success half.
+Dynamite stick :: Action: light it and throw it up to 60 ft. Creatures within 5 ft: DC 12 Dex save, 3d6 bludgeoning; success half. Extra sticks add 1d6 each (max 10d6) and 5 ft of radius (max 20 ft).
+Fragmentation Grenade :: Action: throw it up to 60 ft. Creatures within 20 ft: DC 15 Dex save, 5d6 piercing; success half.
+Smoke Grenade :: Action: throw it up to 60 ft. One round later it makes a heavily obscured 20-ft-radius cloud; moderate wind clears it in 4 rounds, strong wind in 1.
+Bead of Nourishment :: Dissolves on your tongue and feeds you as much as 1 day of rations.
+Bead of Refreshment :: Dissolves in liquid and turns up to a pint of it into fresh, cold drinking water. No effect on magical liquids or harmful substances such as poison.
+Energy Bow :: +1 longbow or shortbow that needs no ammunition: it makes arrows of force (Force damage instead of Piercing). Check your book for its other arrow options.
+Hat of Many Spells :: Spellcasting Focus for your Wizard spells. Lets you try to cast a Wizard spell of level 5 or lower that you haven't prepared, with an Intelligence (Arcana) check. Check your book for the DC and the mishap table.
+Ioun Stone of Absorption :: Orbits your head (Magic action to toss it up; AC 24, 10 HP, Resistance to all damage). Reaction: cancel a spell of level 4 or lower cast by a creature you can see and aimed only at you. Burns out after cancelling 20 levels of spells.
+Ioun Stone of Greater Absorption :: Orbits your head. Reaction: cancel a spell of level 8 or lower cast by a creature you can see and aimed only at you. Burns out after cancelling 50 levels of spells.
+Ioun Stone of Agility :: Orbits your head: Dexterity +2, max 20.
+Ioun Stone of Strength :: Orbits your head: Strength +2, max 20.
+Ioun Stone of Fortitude :: Orbits your head: Constitution +2, max 20.
+Ioun Stone of Insight :: Orbits your head: Wisdom +2, max 20.
+Ioun Stone of Intellect :: Orbits your head: Intelligence +2, max 20.
+Ioun Stone of Leadership :: Orbits your head: Charisma +2, max 20.
+Ioun Stone of Awareness :: Orbits your head: Advantage on Initiative rolls and Wisdom (Perception) checks.
+Ioun Stone of Mastery :: Orbits your head: Proficiency Bonus +1.
+Ioun Stone of Protection :: Orbits your head: +1 AC.
+Ioun Stone of Regeneration :: Orbits your head: regain 15 HP at the end of each hour if you have at least 1 HP.
+Ioun Stone of Reserve :: Orbits your head and stores up to 4 levels of spells (found with 1d4). Anyone can cast a level 1–4 spell into it by touch; you can cast stored spells with the original caster's slot level, DC, and attack bonus.
+Ioun Stone of Sustenance :: Orbits your head: you don't need to eat or drink.
+Potion of Hill Giant Strength :: Strength becomes 21 for 1 hour. No effect if yours is already that high.
+Potion of Frost Giant Strength :: Strength becomes 23 for 1 hour. No effect if yours is already that high.
+Potion of Stone Giant Strength :: Strength becomes 23 for 1 hour. No effect if yours is already that high.
+Potion of Fire Giant Strength :: Strength becomes 25 for 1 hour. No effect if yours is already that high.
+Potion of Cloud Giant Strength :: Strength becomes 27 for 1 hour. No effect if yours is already that high.
+Potion of Storm Giant Strength :: Strength becomes 29 for 1 hour. No effect if yours is already that high.
+Potion of Healing :: Bonus Action to drink or give to a creature within 5 ft: regain 2d4 + 2 HP.
+Potion of Greater Healing :: Bonus Action to drink or give to a creature within 5 ft: regain 4d4 + 4 HP.
+Potion of Superior Healing :: Bonus Action to drink or give to a creature within 5 ft: regain 8d4 + 8 HP.
+Potion of Supreme Healing :: Bonus Action to drink or give to a creature within 5 ft: regain 10d4 + 20 HP.
+Quarterstaff of the Acrobat :: +2 Quarterstaff, 1 hand. It can shine with green light (Bright 10 ft, Dim 10 ft more), become a light rod or a 10-ft pole, and can be thrown (30/120 ft) and return. Check your book for its defensive bonuses.
+Shield of the Cavalier :: +2 AC on top of the Shield's normal bonus. It also grants a shield bash and a protective field; check your book for their exact numbers.
+Spell Scroll (*) :: Holds one spell. If the spell is on your class's list you can read it to cast it with no Material components, at its normal casting time. Above your slot level: ability check, DC 10 + spell level, or it is wasted. Save DC / attack bonus by spell level: cantrip and 1st 13/+5; 2nd 13/+5; 3rd and 4th 15/+7; 5th 17/+9 and 6th 17/+9; 7th and 8th 18/+10; 9th 19/+11. A Wizard can copy a wizard scroll: Intelligence (Arcana), DC 10 + spell level.
+Thunderous Greatclub :: Greatclub with +1d8 Thunder on a hit; while you hold it your Strength is 20 (if lower). Magic action options make a clap, a line of ice or an earthquake; check your book for those numbers.
+Adamantine Ammunition :: Any hit on an object is a critical hit.
+Adamantine Weapon :: Any hit on an object is a critical hit.
+Silvered Weapon :: A critical hit against a shape-shifted creature deals one extra die of the weapon's damage.
+Armor of Gleaming :: Never gets dirty.
+Cast-Off Armor :: Take it off as an action.
+Boots of False Tracks :: Humanoids only. You can have the boots leave tracks like those of another kind of humanoid of your size.
+Candle of the Deep :: The flame isn't put out by water and gives light and heat like a normal candle.
+Charlatan's Die :: You control which number this six-sided die shows when you roll it.
+Cloak of Billowing :: Bonus action: make it billow dramatically.
+Cloak of Many Fashions :: Bonus action: change its style, color, and apparent quality. Its weight stays the same, it is always a cloak, and it can't copy another magic cloak's properties.
+Clockwork Amulet :: When you make an attack roll, you can take 10 on the d20 instead of rolling. 1/dawn.
+Clothes of Mending :: Mends itself of daily wear and tear. Pieces that are destroyed can't be repaired this way.
+Dark Shard Amulet :: Warlock spellcasting focus. Action: try a warlock cantrip you don't know; DC 10 Intelligence (Arcana) check, success you cast it, fail the action is lost. Either way, not again until a long rest.
+Dread Helm :: Your eyes glow red and the rest of your face is hidden in shadow while you wear it.
+Ear Horn of Hearing :: Held to your ear, it suppresses the deafened condition on you and lets you hear normally.
+Enduring Spellbook :: Can't be damaged by fire or water, and doesn't deteriorate with age.
+Enspelled Armor (*) :: Armor bound to one abjuration or illusion spell of the level shown (chosen when it was made). 6 charges, regains 1d6 at dawn. Magic action, 1 charge: cast it. Save DC / attack by level: cantrip–1 13/+5; 2 13/+5; 3–4 15/+7; 5–6 17/+9; 7–8 18/+10. At 0 charges roll 1d20: on a 1 it loses its magic.
+Enspelled Staff (*) :: Staff bound to one spell of the level shown (chosen when it was made). 6 charges, regains 1d6 at dawn. Magic action, 1 charge: cast it. Save DC / attack by level: cantrip–2 13/+5; 3–4 15/+7; 5–6 17/+9; 7–8 18/+10. At 0 charges roll 1d20: on a 1 it loses its magic.
+Enspelled Weapon (*) :: Weapon bound to one conjuration, divination, evocation, necromancy, or transmutation spell of the level shown (chosen when it was made). 6 charges, regains 1d6 at dawn. Magic action, 1 charge: cast it. Save DC / attack by level: cantrip–2 13/+5; 3–4 15/+7; 5–6 17/+9; 7–8 18/+10. At 0 charges roll 1d20: on a 1 it loses its magic.
+Ersatz Eye :: Replaces a real eye. You see through it as if it were normal, and it can't be removed by anyone but you while you are attuned.
+Hat of Vermin :: 3 charges, all back at dawn. Action, 1 charge: a bat, frog, or rat appears in the hat. It acts on its own, isn't under your control, and vanishes at 0 HP or after 1 hour.
+Hat of Wizardry :: Wizard spellcasting focus. Action: try a wizard cantrip you don't know; DC 10 Intelligence (Arcana) check, success you cast it, fail the action is lost. Either way, not again until a long rest.
+Heward's Handy Spice Pouch :: 10 charges, regains 1d6 + 4 at dawn. 1 charge: name a nonmagical food seasoning and take a pinch of it, enough for one meal.
+Horn of Silent Alarm :: 4 charges, regains 1d4 at dawn. Action, 1 charge: blow it; one creature you choose within 600 ft that isn't deafened hears it, and nobody else does.
+Instrument of Illusions* :: While you play it you create harmless illusory visuals within 5 ft (15 ft if you are a bard). They have no substance or sound and are obviously illusions; they end when you stop.
+Instrument of Scribing* :: 3 charges, all back at dawn. Action while playing, 1 charge: write a magical message of up to six words on a nonmagical surface within 30 ft you can see, in a language you know; it lasts 24 hours. A bard can write seven more words and make it glow faintly. *Dispel magic* erases it.
+Keoghtom's Ointment :: 1d4 + 1 doses. Action, 1 dose, swallowed or applied: regain 2d8 + 2 HP; it also ends poison and cures disease.
+Lock of Trickery :: Looks like an ordinary lock and comes with one key. The tumblers move to thwart burglars: Dexterity checks to pick it have disadvantage.
+Moon-Touched Sword :: In darkness the unsheathed blade sheds bright light 15 ft and dim light 15 ft more.
+Mystery Key :: 5 percent chance to open any lock it is put into. Once it opens something, it vanishes.
+Nature's Mantle :: Druid or ranger focus. While in a lightly obscured area you can Hide as a bonus action even if you are being directly observed.
+Orb of Direction :: Action: know which way is north. Material Plane only.
+Orb of Time :: Action: know whether it is morning, afternoon, evening, or night outside. Material Plane only.
+Perfume of Bewitching :: Action to apply; lasts 1 hour: advantage on Charisma checks aimed at humanoids of CR 1 or lower. Those affected aren't aware of it.
+Pipe of Smoke Monsters :: Action: exhale smoke in the shape of something, such as a dragon, fitting a 1-ft cube. It loses shape after a few seconds.
+Pole of Angling :: A 10-ft pole that becomes a fishing pole with hook, line, and reel on command, and back.
+Pole of Collapsing :: Action: a 10-ft pole shrinks to a 1-ft rod for storage; another action extends it (only as far as space allows).
+Pot of Awakening :: Plant an ordinary shrub in it and wait 30 days: it becomes an awakened shrub, friendly to you, and breaks the pot.
+Potion of Comprehension :: You gain the effect of *Comprehend Languages* for 1 hour.
+Potion of Greater Invisibility :: You are Invisible for 1 hour.
+Potion of Pugilism :: For 10 minutes your Unarmed Strikes deal an extra 1d6 Force damage on a hit.
+Prosthetic Limb :: Replaces a hand, arm, foot, leg, or similar part and works just like it. You can detach or attach it as an action; it can't be removed against your will while attuned.
+Rope of Mending :: Cut it into any number of pieces; on command (action) they knit back together. A lost piece shortens the rope for good.
+Ruby of the War Mage :: 1 inch across. Press it to a simple or martial weapon for 10 minutes: the weapon is a spellcasting focus for you until you do it again or your attunement ends.
+Shield of Expression :: Bonus action: change the expression of the face on its front.
+Smoldering Armor :: Harmless wisps of smoke rise from it while worn.
+Staff of Adornment :: An object weighing no more than 1 pound floats an inch above its tip while you hold it; up to three can orbit.
+Staff of Birdcalls :: 10 charges, regains 1d6 + 4 at dawn. Action, 1 charge: make a bird sound out to 60 ft (finch, raven, duck, chicken, goose, loon, turkey, seagull, owl, or eagle). At 0 charges roll a d20: on a 1 it explodes harmlessly into feathers.
+Staff of Flowers :: 10 charges, regains 1d6 + 4 at dawn. Action, 1 charge: a flower sprouts from the soil within 5 ft or from the staff. At 0 charges roll a d20: on a 1 it turns into flower petals.
+Talking Doll :: During a short rest within 5 ft, teach it up to six phrases of up to six words each and the condition for each. It says them when the condition occurs. New phrases replace old ones; they are lost when attunement ends.
+Tankard of Sobriety :: You can drink ale, wine, or other nonmagical alcohol from it without getting drunk. No effect on magical liquids or poison.
+Unbreakable Arrow :: Can't be broken, except in an antimagic field.
+Veteran's Cane :: Bonus action: it becomes an ordinary longsword and stops being magical.
+Walloping Ammunition :: A creature hit by it makes a DC 10 Strength save or is knocked prone. It stops working after one use.
+Wand of Conducting :: 3 charges, all back at dawn. Action, 1 charge: orchestral music plays while you wave it, audible to 120 ft, until you stop. If you use the last charge roll a d20: on a 1, a tuba sounds and the wand is destroyed.
+Wand of Pyrotechnics :: 7 charges, regains 1d6 + 1 at dawn. Action, 1 charge: a harmless burst of multicolored light at a point you can see within 60 ft, audible to 300 ft. At 0 charges roll a d20: on a 1 it is destroyed in a pyrotechnic display.
+Wand of Scowls :: 3 charges, all back at dawn. Action, 1 charge: a humanoid you can see within 30 ft makes a DC 10 Charisma save or must scowl for 1 minute. At 0 charges roll a d20: on a 1 it becomes a wand of smiles.
+Wand of Smiles :: 3 charges, all back at dawn. Action, 1 charge: a humanoid you can see within 30 ft makes a DC 10 Charisma save or must smile for 1 minute. At 0 charges roll a d20: on a 1 it becomes a wand of scowls.
+Wraps of Unarmed Power * :: You gain its bonus to attack and damage rolls made with Unarmed Strikes, which can deal Force or their normal damage type.
+Baba Yaga's Dancing Broom :: Bonus Action: it becomes an animated broom under your control until you turn it back.
+Armor of Magical Strength :: 6 charges, regains 1d6 at dawn. 1 charge: add your Int mod to a Strength check or save. Reaction, 1 charge: avoid being knocked prone.
+Helm of Awareness :: You have advantage on initiative rolls and can't be surprised unless incapacitated.
+Mind Sharpener* :: 4 charges, regains 1d4 at dawn. Reaction when you fail a Constitution save to keep concentration, 1 charge: succeed instead.
+Spell-Refueling Ring :: Action, once per dawn: regain one spent spell slot of 3rd level or lower.
+* Absorbing Tattoo :: You resist its damage type. Reaction when you take that type, once per dawn: be immune to that instance and regain HP equal to half the damage you would have taken.
+Barrier Tattoo (uncommon) :: While you wear no armor your AC is 12 + Dex mod. You can use a shield.
+Barrier Tattoo (rare) :: While you wear no armor your AC is 15 + Dex mod (max +2). You can use a shield.
+Barrier Tattoo (very rare) :: While you wear no armor your AC is 18. You can use a shield.
+Blood Fury Tattoo :: 10 charges, all back at dawn. When you hit a creature with a weapon attack, 1 charge: +4d6 necrotic and regain HP equal to the necrotic dealt. Reaction when a creature you can see damages you, 1 charge: melee attack against it with advantage.
+Coiling Grasp Tattoo :: Action: a creature you can see within 15 ft makes a DC 14 Strength save or takes 3d6 force damage and is grappled. Action, DC 14 Strength (Athletics) or Dexterity (Acrobatics) check to escape; also ends if you release it, it is out of reach, or you use the tattoo on another.
+Eldritch Claw Tattoo :: Your unarmed strikes are magical, +1 to attack and damage. Bonus action, 1/dawn: for 1 minute your melee attacks with weapons and unarmed strikes reach up to 15 ft and deal an extra 1d6 force on a hit.
+Ghost Step Tattoo :: 3 charges, all back at dawn. Bonus action, 1 charge: until the end of your next turn, resistance to bludgeoning, piercing, and slashing from nonmagical attacks; you can't be grappled or restrained; you can move through creatures and solid objects as difficult terrain (ending inside one: 1d10 force and ejected).
+Illuminator's Tattoo :: Write with your fingertip as if with a pen that never runs out. Action: touch up to a page of writing and speak a creature's name; only that creature can see it until you do this again or it is dispelled. 1/dawn.
+Lifewell Tattoo :: You resist necrotic damage. When you would drop to 0 HP, drop to 1 HP instead; 1/dawn.
+Masquerade Tattoo :: Bonus action: change the tattoo's look, or cast *disguise self* (DC 13); the spell is 1/dawn.
+Shadowfell Brand Tattoo :: Darkvision 60 ft (or +60 ft), advantage on Dexterity (Stealth) checks. Reaction when you take damage, 1/dawn: halve that damage.
+Spellwrought Tattoo (*) :: Holds one spell of the level shown. Touch it to cast without material components at its normal casting time; the tattoo then vanishes. Spell ability mod / save DC / attack: cantrip–1st +3/13/+5; 2nd +3/13/+5; 3rd–4th +4/15/+7; 5th +5/17/+9.
+All-Purpose Tool * :: Artificer. Bonus to spell attack rolls and artificer spell save DCs as shown. Action: turn it into any artisan's tools, with which you are proficient. Holding it, once per long rest: choose a cantrip you don't know from any list; it is an artificer cantrip for you for 8 hours.
+Amulet of the Devout * :: Cleric or paladin. Bonus to spell attack rolls and spell save DCs as shown. Once per dawn, use Channel Divinity without spending a use.
+Arcane Grimoire * :: Wizard. Works as a spellbook and focus; bonus to spell attack rolls and wizard spell save DCs as shown. Arcane Recovery restores one extra spell slot level.
+Bloodwell Vial * :: Sorcerer. Bonus to spell attack rolls and sorcerer spell save DCs as shown. When you roll Hit Dice to regain HP, you can also regain 5 sorcery points; 1/dawn.
+Moon Sickle * :: Druid or ranger. Bonus to attack and damage with this sickle, and to spell attack rolls and druid and ranger spell save DCs, as shown. When you cast a spell that restores HP, add 1d4 to the amount for one creature.
+Rhythm Maker's Drum * :: Bard. Bonus to spell attack rolls and bard spell save DCs as shown. Action, 1/long rest: regain one use of Bardic Inspiration.
+Arcane Propulsion Armor :: +5 ft walking speed. Gauntlets are magic weapons (20/60 thrown, return at once), 1d8 force. The armor can't be removed against your will and replaces missing limbs.
+Boots of the Winding Path@14 :: Bonus action: teleport up to 15 ft to a free space you can see that you occupied at some point this turn.
+Boots of the Winding Path@24 :: Bonus Action: teleport up to 15 ft to a free space you can see that you occupied at some point this turn.
+Repeating Shot@14 :: Weapon with the ammunition property. +1 to attack and damage when used for a ranged attack, ignores loading. With no ammunition loaded it makes its own, which vanishes when it hits or misses.
+Repulsion Shield@14 :: +1 AC on top of the shield's bonus. 4 charges, regains 1d4 at dawn. Reaction right after a melee hit on you, 1 charge: push the attacker up to 15 ft away.
+Returning Weapon@14 :: Thrown weapon with +1 to attack and damage. Returns to your hand right after a ranged attack with it.
+Radiant Weapon :: +1 to attack and damage; sheds bright light 30 ft and dim light 30 ft more (bonus action on or off). 4 charges, regains 1d4 at dawn. Reaction right after you are hit, 1 charge: the attacker makes a Con save (your spell DC) or is blinded until the end of its next turn.
+Enhanced Arcane Focus * :: Rod, staff, or wand (attunement). Bonus to spell attack rolls as shown, and you ignore half cover on spell attacks.
+Arcane Propulsion Arm :: Artificial arm for a missing hand or arm: magic melee weapon you are proficient with, 1d8 force, thrown (20/60) and returns at once.
+Armblade :: Warforged only. A one-handed weapon joined to your arm. Bonus action: extend or retract it; you can't be disarmed of it.
+Everbright Lantern :: Bright light 120 ft, dim 120 ft more; bonus action to turn it on or off; can be aimed as a bullseye.
+Ventilating Lungs :: You breathe normally in any environment, even a vacuum, with advantage on saves against harmful gases. Action, 1/dawn: exhale a gust as *gust of wind* (DC 15, no concentration).

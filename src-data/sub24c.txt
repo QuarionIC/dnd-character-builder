@@ -1,0 +1,154 @@
+@sub artificer | Reanimator | RHW
+3 Reanimator Spells :: Your always-prepared list includes *False Life* (level 3), *Animate Dead*, and *Raise Dead*. Add the rest of the list from the book with Manage Spells. ;; partial
+3 Jolt to Life :: You have a modified *Spare the Dying*: the target returns with 1 HP and nearby creatures take Lightning damage. ;; partial ; spell:spare the dying@at
+3 Reanimated Companion :: You have a reanimated companion that fights beside you. Its stat block is in the book; add it under Extras as a custom creature. ;; partial
+5 Strange Modifications :: Gives the companion extra traits, such as acting as a conduit for your spells or attacking more ferociously. ;; partial
+9 Improved Reanimation :: The companion takes a bloated (crowd control), gaunt (mobility and fear), or wet (aquatic combat and acid defense) form. ;; partial
+15 Promethean Reanimation :: Halves the component cost of your spells that restore life, and lets you draw on the companion's magic to heal yourself. ;; partial
+
+@sub bard | College of Spirits | RHW
+3 Channeler :: You learn *Guidance* and can use playing cards (with which you gain proficiency) as a Spellcasting Focus. ;; partial ; spell:guidance@at
+3 Spirits from Beyond :: Spend a Bardic Inspiration die to channel a random spirit, whose effect (healing, teleportation, Psychic damage, and others) comes from the book's Spirits table. ;; partial ; act:B ; useof:Bardic Inspiration
+6 Empowered Channeling :: Adds a bonus to damage and healing rolls, and gives you a modified *Spirit Guardians* that grants cover to allies. ;; partial
+14 Mystical Connection :: Roll twice on the Spirits table and choose which effect happens. ;; partial
+
+@sub cleric | Grave Domain | RHW
+3 Grave Domain Spells :: Your always-prepared list includes *Bane*, *Revivify*, and *Hold Monster*. Add the rest of the list from the book with Manage Spells. ;; partial
+3 Circle of Mortality :: Healing a creature that has 0 HP restores the maximum possible, and you deal extra Necrotic damage to Bloodied creatures. ;; partial
+3 Path to the Grave :: Channel Divinity: curse a creature, which then has Disadvantage on rolls and takes extra damage. ;; partial ; act:B ; useof:Channel Divinity
+6 Sentinel at Death's Door :: Reaction: halve the damage of an attack against you or a nearby Bloodied ally. ;; partial ; act:R
+17 Divine Reaper :: Certain Necromancy spells can target two creatures, and nearby allies regain HP when an enemy dies. ;; partial
+
+@sub ranger | Hollow Warden | RHW
+3 Hollow Warden Spells :: Your always-prepared list includes *Wrathful Smite* and *Spike Growth*. Add the rest of the list from the book with Manage Spells. ;; partial
+3 Wrath of the Wild :: Casting *Hunter's Mark* lets you transform, raising your AC and creating an aura that hinders enemies. ;; partial ; act:S
+7 Hungering Might :: Bonus to Constitution saves, and you regain HP when you hit an enemy while Bloodied. ;; partial
+11 Rot and Violence :: While transformed you add Necrotic, Poison, or Psychic damage to your hits and can apply more than one mastery property. ;; partial
+15 Ancient Endurance :: You are immune to Exhaustion, and you can spend spell slots to stay conscious at 0 HP. ;; partial ; cimm:exhaustion
+
+@sub rogue | Phantom | RHW
+3 Wails from the Grave :: When you deal Sneak Attack damage, a second creature near the target takes Necrotic damage. ;; partial ; act:S
+3 Whispers of the Dead :: After a rest you gain proficiency with one skill or tool of your choice until you use this again. ;; partial
+9 Tokens of the Departed :: Soul trinkets give you defensive bonuses, and you can spend them to cast *Speak with Dead* without a slot or components, or to power your other features. ;; partial ; act:R
+13 Ghost Walk :: Take a spectral form that can fly, is harder to hit, and can pass through solid objects. ;; partial ; act:B
+17 Death's Friend :: Wails from the Grave gets stronger, and you regain soul trinkets when you roll Initiative. ;; partial
+
+@sub cleric | Arcana Domain | AU | 3=detect magic,magic missile,magic weapon,nystul's magic aura;5=counterspell,dispel magic;7=arcane eye,leomund's secret chest;9=bigby's hand,teleportation circle
+3 Modify Magic :: Channel Divinity, as part of casting a spell: either roll 1d6 and subtract it from one target's successful first save against the spell, or grant Temporary HP. See the book for the Temporary HP amount and full conditions. ;; partial ; act:S ; useof:Channel Divinity
+3 Student of Arcana :: You learn two Wizard cantrips and gain Expertise in Arcana. ;; partial ; skill+:arcana ; spell?2:cls=wizard,lv=0@at
+6 Dispelling Recovery :: Lets you use *Dispel Magic* as a Bonus Action. See the book for its trigger and uses. ;; partial ; act:B
+17 Arcane Mastery :: You learn four Wizard spells: one each of levels 6, 7, 8, and 9. They are always prepared. You can replace one with another Wizard spell of the same level when you gain a Cleric level. ;; partial ; spell?1:cls=wizard,lv=6@prep ; spell?1:cls=wizard,lv=7@prep ; spell?1:cls=wizard,lv=8@prep ; spell?1:cls=wizard,lv=9@prep
+
+@sub fighter | Arcane Archer | AU
+3 Arcane Archer Lore :: You learn *Druidcraft* or *Prestidigitation* and gain proficiency in Arcana and Nature. ;; partial ; skill:arcana,nature ; spell?1:names=druidcraft/prestidigitation@at~int
+3 Arcane Shot :: When you hit with a ranged weapon you can apply an Arcane Shot option you know, using Intelligence. The options, uses, and dice are in the book. ;; partial ; act:S ; dc:int
+7 Curving Shot :: When a shot misses, you can redirect it at a different target in range. You also gain Magical Ammunition with effects usable outside combat. ;; partial ; act:B
+10 Ever-Ready Shot :: You regain one spent use of Arcane Shot when you roll Initiative. ;; partial
+15 Level 15 feature :: Using Indomitable also lets you teleport and release a burst of force. ;; partial
+18 Masterful Shots :: When an attack misses you, you can move away without provoking Opportunity Attacks and make a counterattack. ;; partial ; act:R
+
+@sub monk | Warrior of the Mystic Arts | AU | cast=third,wis,prepared,sorcerer,cantrips 3:2/10:3,prepared 3:3/4:4/7:5/8:6/10:7/11:8/13:9/14:10/16:11/19:12/20:13
+3 Spellcasting :: You cast Sorcerer cantrips and spells of up to level 4, using Wisdom. The numbers here follow the standard one-third caster progression; confirm them in the book. ;; partial
+6 Mystic Fighting Style :: When you take the Attack action, you can replace one attack with one of your cantrips. ;; partial
+6 Mystic Focus :: Convert spell slots into Focus Points and Focus Points into spell slots. The rates are in the book. ;; partial
+11 Focused Strike :: See the book for this feature's effect. ;; partial
+17 Improved Mystic Fighting Style :: During Flurry of Blows you can replace two of the strikes with a level 1 or 2 spell. ;; partial
+
+@sub warlock | Vestige Patron | AU
+3 Vestige Companion :: A dying god fights beside you as a Celestial, Fiend, or Undead companion that scales with your Warlock level and also acts as a familiar. Its stat block is in the book; add it under Extras as a custom creature. ;; partial
+3 Vestige Spells :: Your always-prepared spells come from a Cleric domain tied to your vestige. Add them with Manage Spells. ;; partial
+6 Level 6 feature :: Improves the companion's recovery and support. See the book. ;; partial
+10 Level 10 feature :: Adds an aura effect. See the book. ;; partial
+14 Level 14 feature :: See the book. ;; partial
+
+@sub wizard | Conjurer | AU
+3 Conjuration Savant :: Add two Wizard Conjuration spells of level 2 or lower to your spellbook for free, and one more each time you gain access to a new level of slots. ;; partial ; savant:conjuration
+3 Benign Transposition :: Teleport yourself, or swap places with a willing ally. The range, uses, and action are in the book. ;; partial ; act:B
+6 Level 6 feature :: Strengthens creatures you summon. See the book. ;; partial
+10 Level 10 feature :: Damage doesn't break your Concentration on Conjuration spells. See the book for conditions. ;; partial
+14 Level 14 feature :: Calls extra creatures. See the book. ;; partial
+
+@sub wizard | Enchanter | AU
+3 Enchantment Savant :: Add two Wizard Enchantment spells of level 2 or lower to your spellbook for free, and one more each time you gain access to a new level of slots. ;; partial ; savant:enchantment
+3 Enchanting Talker :: Add your Int mod to Charisma checks. See the book for limits. ;; partial ; flag:chachecks=max(0,int)
+3 Vexing Movement :: After casting an Enchantment spell you can Dash and Disengage. ;; partial ; act:S
+6 Split Enchantment :: An Enchantment spell that targets one creature can target a second. ;; partial
+10 Level 10 feature :: See the book. ;; partial
+14 Alter Memories :: Change the memories of a creature you enchanted. ;; partial
+
+@sub wizard | Necromancer | AU
+3 Necromancy Savant :: Add two Wizard Necromancy spells of level 2 or lower to your spellbook for free, and one more each time you gain access to a new level of slots. ;; partial ; savant:necromancy
+3 Necromancy Spellbook :: You have Resistance to Necrotic damage, and casting Necromancy spells gives you Temporary HP. You can also have an undead familiar. ;; partial ; res:necrotic
+6 Level 6 feature :: Your Wizard spells and features ignore Resistance to Necrotic damage, and Arcane Recovery also reduces your Exhaustion. ;; partial
+6 Undead Thralls :: Cast *Summon Undead* for free, with stronger undead. ;; partial ; spell:summon undead@1/lr+
+10 Level 10 feature :: Drain vitality from your undead. See the book. ;; partial
+14 Level 14 feature :: Teleport and regain HP when near death. See the book. ;; partial
+
+@sub wizard | Transmuter | AU
+3 Transmutation Savant :: Add two Wizard Transmutation spells of level 2 or lower to your spellbook for free, and one more each time you gain access to a new level of slots. ;; partial ; savant:transmutation
+3 Transmuter's Stone :: Your stone is a Spellcasting Focus and gives one benefit: Darkvision, a damage Resistance, extra Speed, or a saving throw proficiency. The amounts are in the book. ;; partial
+6 Level 6 feature :: *Alter Self* and *Polymorph* are always prepared. ;; partial ; spell:alter self,polymorph@prep
+10 Level 10 feature :: See the book. ;; partial
+14 Master Transmuter :: Use the stone to reshape objects, heal allies, or restore youth. ;; partial ; act:A
+
+@sub fighter | Sorrow Knight | DROP
+3 Sorrow Knight features :: Released in the October 2026 D&D Beyond Drop "Shadowfell Secrets". Its rules aren't confirmed here; use Add my own text to enter them. ;; partial
+
+@sub paladin | Oath of the Ebon Blade | WOW
+3 Death Knight :: This oath changes core Paladin features from level 1: Lay on Hands is replaced by Death Coil, Paladin's Smite is replaced (*Rune Strike* is always prepared), and your creature type is Undead. ;; partial
+3 Runeforging :: Choose Blood, Frost, or Unholy runes for your weapon; you can change specialization later. ;; partial ; text?1:Rune
+7 Level 7 feature :: See the book. ;; partial
+15 Level 15 feature :: See the book. ;; partial
+20 Level 20 feature :: See the book. ;; partial
+
+@sub paladin | Oath of the Holy | WOW
+3 Oath of the Holy Spells :: Includes *Cure Wounds*, *Healing Word*, and *Lesser Restoration*. Add the rest from the book with Manage Spells. ;; partial ; spell:cure wounds,healing word@prep ; spell:lesser restoration@prep#5
+3 Channel Divinity option :: For 1 minute, an ally you choose regains half of the healing you give to others. ;; partial ; act:B ; useof:Channel Divinity
+7 Level 7 feature :: Heals Bloodied creatures inside your Aura of Protection. ;; partial
+15 Level 15 feature :: Dealing Radiant damage refills your Lay on Hands pool. ;; partial
+20 Level 20 feature :: See the book. ;; partial
+
+@sub ranger | Demon Hunter | WOW
+3 Demon Hunter :: Changes core Ranger features, gives you Blindsight, and lets you collect soul fragments from fallen foes to cast certain spells or drain health. Choose Devourer, Havoc, or Vengeance. ;; partial ; text?1:Specialization
+7 Level 7 feature :: See the book. ;; partial
+11 Level 11 feature :: See the book. ;; partial
+15 Level 15 feature :: See the book. ;; partial
+
+@sub cleric | Discipline Domain | WOW
+3 Holy Bolt :: Channel Divinity: attack a foe and heal an ally at the same time. ;; partial ; act:A ; useof:Channel Divinity
+3 Atonement :: Your healing spells restore more HP on the target's next turn. ;; partial
+3 Discipline Domain Spells :: Includes *Shield of Faith*, *Stoneskin*, *Circle of Power*, and *Destructive Wave*. Add the rest from the book with Manage Spells. ;; partial ; spell:shield of faith@prep ; spell:stoneskin@prep#7 ; spell:circle of power,destructive wave@prep#9
+6 Level 6 feature :: See the book. ;; partial
+17 Level 17 feature :: See the book. ;; partial
+
+@sub cleric | Shadow Domain | WOW
+3 Shadowform :: Channel Divinity: take a shadowy form that conceals you in darkness, adds damage to your Psychic and Necrotic spells, and restores HP when you deal damage. ;; partial ; act:A ; useof:Channel Divinity
+3 Shadow Domain Spells :: Includes *Dissonant Whispers*, *Shadow Word: Pain*, *Vampiric Touch*, *Psychic Horror*, and *Void Eruption*. Add the rest from the book with Manage Spells. ;; partial ; spell:dissonant whispers@prep ; spell:vampiric touch@prep#5
+6 Level 6 feature :: See the book. ;; partial
+17 Level 17 feature :: See the book. ;; partial
+
+@sub barbarian | Path of the Elements | WOW
+3 Raging Elements :: When you Rage choose Icefury, Lava Burst, or Lightning Bolt; each has a different effect. ;; partial ; act:B
+6 Level 6 feature :: Spend a use of Rage to cast *Daylight*, *Water Walk*, or *Wind Wall*. ;; partial
+10 Level 10 feature :: Resistance to elemental damage. ;; partial
+14 Level 14 feature :: Your Raging Elements get stronger. ;; partial
+
+@sub barbarian | Path of the Spiritual Guardian | WOW
+3 Ancestral Protectors :: While raging, a creature you hit becomes a target for your spirits, which can impose Disadvantage on its attacks, slow it, or deal extra damage. ;; partial ; act:S
+6 Spirit Shield :: Your spirits reduce damage your allies take. ;; partial ; act:R
+10 Level 10 feature :: See the book. ;; partial
+14 Level 14 feature :: You can make one more attack beyond Extra Attack. ;; partial
+
+@sub monk | Warrior of Mystic Brews | WOW
+3 Brewmaster :: Proficiency in Performance and Brewer's Supplies. ;; partial ; skill:performance ; tool:brewer's supplies
+3 Drunken Technique :: When you spend a Focus Point on Patient Defense, your Speed goes up by 10 ft and you get one Unarmed Strike after the Bonus Action. ;; partial ; act:S
+6 Mystic Brews :: Brew drinks with effects such as breathing toxic flame, gaining a Resistance for the day, or gaining Heroic Inspiration. Brews last 1 hour, or 8 hours for 1 Focus Point. ;; partial
+11 Level 11 feature :: See the book. ;; partial
+17 Level 17 feature :: See the book. ;; partial
+
+@sub rogue | Swashbuckler | WOW
+3 Fancy Footwork :: After you attack a creature in melee on your turn, it can't make Opportunity Attacks against you for the rest of that turn. ;; partial
+3 Rakish Audacity :: You don't need Advantage or an ally nearby for Sneak Attack against a target if no other creature is within 5 ft of you. See the book for the Initiative bonus. ;; partial
+9 Panache :: Adds new Cunning Strike options. ;; partial
+13 Dashing Strikes :: Adds more Cunning Strike options, including one that raises your AC. ;; partial
+17 Level 17 feature :: See the book. ;; partial

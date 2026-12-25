@@ -1,0 +1,696 @@
+@class barbarian | Barbarian | 24 | PHB24 | hd=12 | saves=str,con | prim=str | mc=str13
+armor light,medium,shield
+weapons simple,martial
+skills 2: animal handling,athletics,intimidation,nature,perception,survival
+mcprof armor:shield ; weapon:martial
+equip A: greataxe, handaxe*4, explorer's pack, 15 gp | B: 75 gp
+1 Rage ;; act:B ; use:{1:2,3:3,6:4,12:5,17:6}/lr ; roll:Rage damage={1:2,9:3,16:4} ; adv:Strength checks and saves (while raging) ; flag:rage24
+1 Unarmored Defense ;; acf:10+dex+con/s
+1 Weapon Mastery ;; mastery:{1:2,4:3,10:4}:melee
+2 Danger Sense ;; adv:Dexterity saves (unless incapacitated)
+2 Reckless Attack ;; act:S
+3 Barbarian Subclass ;; subclass
+3 Primal Knowledge ;; skill?1:animal handling,athletics,intimidation,nature,perception,survival
+4 Ability Score Improvement ;; asi
+5 Extra Attack ;; extra:2
+5 Fast Movement ;; speed:+10!h
+7 Feral Instinct ;; initadv
+7 Instinctive Pounce ;; act:S
+8 Ability Score Improvement ;; asi
+9 Brutal Strike ;; act:S ; roll:Brutal Strike={9:1,17:2}d10
+11 Relentless Rage ;; act:S ; roll:HP on success=2*cl
+12 Ability Score Improvement ;; asi
+13 Improved Brutal Strike
+15 Persistent Rage ;; act:S ; use:1/lr
+16 Ability Score Improvement ;; asi
+17 Improved Brutal Strike<Improved Brutal Strike (Enhanced)>
+18 Indomitable Might
+19 Epic Boon ;; feat?1:epic
+20 Primal Champion ;; asi:str+4,con+4/25
+
+@class bard | Bard | 24 | PHB24 | hd=8 | saves=dex,cha | prim=cha | mc=cha13
+armor light
+weapons simple
+skills 3: any
+tools ?3 instrument
+mcprof armor:light ; skill?1:any ; tool?1:instrument
+equip A: leather armor, dagger*2, musical instrument, entertainer's pack, 19 gp | B: 90 gp
+cast full | cha | prepared | swap=level | focus=musical instrument
+cantrips 1:2,4:3,10:4
+prepared 1:4,2:5,3:6,4:7,5:9,6:10,7:11,8:12,9:14,10:15,11:16,13:17,15:18,17:19,18:20,19:21,20:22
+1 Bardic Inspiration ;; act:B ; use:max(1,cha)/{1:lr,5:sr} ; roll:Bardic Inspiration=1d{1:6,5:8,10:10,15:12}
+1 Spellcasting
+2 Expertise ;; exp?2:prof
+2 Jack of All Trades ;; flag:jack
+3 Bard Subclass ;; subclass
+4 Ability Score Improvement ;; asi
+5 Font of Inspiration ;; act:S
+7 Countercharm ;; act:R
+8 Ability Score Improvement ;; asi
+9 Expertise ;; exp?2:prof
+10 Magical Secrets ;; flag:magicalsecrets
+12 Ability Score Improvement ;; asi
+16 Ability Score Improvement ;; asi
+18 Superior Inspiration
+19 Epic Boon ;; feat?1:epic
+20 Words of Creation ;; spell:power word heal,power word kill@prep
+
+@class cleric | Cleric | 24 | PHB24 | hd=8 | saves=wis,cha | prim=wis | mc=wis13
+armor light,medium,shield
+weapons simple
+skills 2: history,insight,medicine,persuasion,religion
+mcprof armor:light,medium,shield
+equip A: chain shirt, shield, mace, holy symbol, priest's pack, 7 gp | B: 110 gp
+cast full | wis | prepared | swap=lr | focus=holy symbol
+cantrips 1:3,4:4,10:5
+prepared 1:4,2:5,3:6,4:7,5:9,6:10,7:11,8:12,9:14,10:15,11:16,13:17,15:18,17:19,18:20,19:21,20:22
+1 Spellcasting
+1 Divine Order ;; list?1:divine order
+2 Channel Divinity ;; act:A ; use:{2:2,6:3,18:4}/sr1 ; dc:spell ; roll:Divine Spark={2:1,7:2,13:3,18:4}d8+wis
+3 Cleric Subclass<Cleric Subclasses> ;; subclass
+4 Ability Score Improvement ;; asi
+5 Sear Undead ;; act:S ; roll:Sear Undead=max(1,wis)d8 radiant
+7 Blessed Strikes ;; list?1:blessed strikes
+8 Ability Score Improvement ;; asi
+10 Divine Intervention ;; act:A ; use:1/lr
+12 Ability Score Improvement ;; asi
+14 Improved Blessed Strikes
+16 Ability Score Improvement ;; asi
+19 Epic Boon ;; feat?1:epic
+20 Greater Divine Intervention
+
+@class druid | Druid | 24 | PHB24 | hd=8 | saves=int,wis | prim=wis | mc=wis13
+armor light,shield
+weapons simple
+skills 2: arcana,animal handling,insight,medicine,nature,perception,religion,survival
+tools herbalism kit
+mcprof armor:light,shield
+equip A: leather armor, shield, sickle, druidic focus (quarterstaff), explorer's pack, herbalism kit, 9 gp | B: 50 gp
+cast full | wis | prepared | swap=lr | focus=druidic focus
+cantrips 1:2,4:3,10:4
+prepared 1:4,2:5,3:6,4:7,5:9,6:10,7:11,8:12,9:14,10:15,11:16,13:17,15:18,17:19,18:20,19:21,20:22
+1 Spellcasting
+1 Druidic ;; lang:druidic ; spell:speak with animals@prep
+1 Primal Order ;; list?1:primal order
+2 Wild Shape ;; act:B ; use:{2:2,6:3,17:4}/sr1 ; flag:wildshape24
+2 Wild Companion ;; act:A ; useof:Wild Shape
+3 Druid Subclass ;; subclass
+4 Ability Score Improvement ;; asi
+5 Wild Resurgence ;; act:F ; use:1/lr
+7 Elemental Fury ;; list?1:elemental fury
+8 Ability Score Improvement ;; asi
+12 Ability Score Improvement ;; asi
+15 Improved Elemental Fury
+16 Ability Score Improvement ;; asi
+18 Beast Spells
+19 Epic Boon ;; feat?1:epic
+20 Archdruid
+
+@class fighter | Fighter | 24 | PHB24 | hd=10 | saves=str,con | prim=str/dex | mc=str13/dex13
+armor light,medium,heavy,shield
+weapons simple,martial
+skills 2: acrobatics,animal handling,athletics,history,insight,intimidation,persuasion,perception,survival
+mcprof armor:light,medium,shield ; weapon:martial
+equip A: chain mail, greatsword, flail, javelin*8, dungeoneer's pack, 4 gp | B: studded leather armor, scimitar, shortsword, longbow, arrow*20, quiver, dungeoneer's pack, 11 gp | C: 155 gp
+1 Fighting Style ;; feat?1:fighting
+1 Second Wind ;; act:B ; use:{1:2,4:3,10:4}/sr1 ; roll:Second Wind=1d10+cl
+1 Weapon Mastery ;; mastery:{1:3,4:4,10:5,16:6}:any
+2 Action Surge ;; act:F ; use:{2:1,17:2}/sr
+2 Tactical Mind ;; act:S ; useof:Second Wind ; roll:Tactical Mind=1d10
+3 Fighter Subclass ;; subclass
+4 Ability Score Improvement ;; asi
+5 Extra Attack ;; extra:2
+5 Tactical Shift
+6 Ability Score Improvement ;; asi
+8 Ability Score Improvement ;; asi
+9 Indomitable ;; act:S ; use:{9:1,13:2,17:3}/lr
+9 Tactical Master
+11 Two Extra Attacks ;; extra:3
+12 Ability Score Improvement ;; asi
+13 Studied Attacks<Studdied Attacks>
+14 Ability Score Improvement ;; asi
+16 Ability Score Improvement ;; asi
+19 Epic Boon ;; feat?1:epic
+20 Three Extra Attacks ;; extra:4
+
+@class monk | Monk | 24 | PHB24 | hd=8 | saves=str,dex | prim=dex,wis | mc=dex13,wis13
+armor -
+weapons simple,martial(light)
+skills 2: acrobatics,athletics,history,insight,religion,stealth
+tools ?1 artisan/instrument
+mcprof -
+equip A: spear, dagger*5, artisan's tools or musical instrument, explorer's pack, 11 gp | B: 50 gp
+1 Martial Arts ;; act:B ; flag:martialarts ; roll:Martial Arts die=1d{1:6,5:8,11:10,17:12}
+1 Unarmored Defense ;; acf:10+dex+wis/ns
+2 Monk's Focus ;; act:B ; use:cl/sr:Focus Points ; dc:wis
+2 Unarmored Movement<Unarmoed Movement> ;; speed:+{2:10,6:15,10:20,14:25,18:30}!a!s
+2 Uncanny Metabolism ;; act:F ; use:1/lr
+3 Deflect Attacks ;; act:R ; roll:Damage reduction=1d10+dex+cl ; roll:Redirected damage=2d{1:6,5:8,11:10,17:12}+dex
+3 Monk Subclass ;; subclass
+4 Ability Score Improvement ;; asi
+4 Slow Fall ;; act:R
+5 Extra Attack ;; extra:2
+5 Stunning Strike ;; act:S ; use:1/turn ; useof:Focus Points ; dc:wis
+6 Empowered Strikes
+7 Evasion
+8 Ability Score Improvement ;; asi
+9 Acrobatic Movement
+10 Heightened Focus
+10 Self-Restoration
+12 Ability Score Improvement ;; asi
+13 Deflect Energy
+14 Disciplined Survivor ;; save:str,dex,con,int,wis,cha
+15 Perfect Focus
+16 Ability Score Improvement ;; asi
+18 Superior Defense ;; act:F ; useof:Focus Points*3
+19 Epic Boon ;; feat?1:epic
+20 Body and Mind ;; asi:dex+4,wis+4/25
+
+@class paladin | Paladin | 24 | PHB24 | hd=10 | saves=wis,cha | prim=str,cha | mc=str13,cha13
+armor light,medium,heavy,shield
+weapons simple,martial
+skills 2: athletics,insight,intimidation,medicine,persuasion,religion
+mcprof armor:light,medium,shield ; weapon:martial
+equip A: chain mail, shield, longsword, javelin*6, holy symbol, priest's pack, 9 gp | B: 150 gp
+cast half | cha | prepared | swap=lr1 | focus=holy symbol
+prepared 1:2,2:3,3:4,4:5,5:6,7:7,9:9,11:10,13:11,15:12,17:14,19:15
+1 Lay on Hands<Lay On Hands> ;; act:B ; use:5*cl/lr
+1 Spellcasting
+1 Weapon Mastery ;; mastery:2:any
+2 Fighting Style ;; list?1:paladin style
+2 Paladin's Smite ;; spell:divine smite@1/lr+
+3 Channel Divinity ;; act:B ; use:{3:2,11:3}/sr1
+3 Paladin Subclass ;; subclass
+4 Ability Score Improvement ;; asi
+5 Extra Attack ;; extra:2
+5 Faithful Steed ;; spell:find steed@1/lr+
+6 Aura of Protection ;; saves:max(1,cha)
+8 Ability Score Improvement ;; asi
+9 Abjure Foes ;; act:A ; useof:Channel Divinity ; dc:spell
+10 Aura of Courage ;; cimm:frightened
+11 Radiant Strikes ;; dmgb:melee+1d8 radiant
+12 Ability Score Improvement ;; asi
+14 Restoring Touch
+16 Ability Score Improvement ;; asi
+18 Aura Expansion
+19 Epic Boon ;; feat?1:epic
+
+@class ranger | Ranger | 24 | PHB24 | hd=10 | saves=str,dex | prim=dex,wis | mc=dex13,wis13
+armor light,medium,shield
+weapons simple,martial
+skills 3: animal handling,athletics,insight,investigation,nature,perception,stealth,survival
+mcprof armor:light,medium,shield ; weapon:martial ; skill?1:animal handling,athletics,insight,investigation,nature,perception,stealth,survival
+equip A: studded leather armor, scimitar, shortsword, longbow, arrow*20, quiver, druidic focus (sprig of mistletoe), explorer's pack, 7 gp | B: 150 gp
+cast half | wis | prepared | swap=lr1 | focus=druidic focus
+prepared 1:2,2:3,3:4,4:5,5:6,7:7,9:9,11:10,13:11,15:12,17:14,19:15
+1 Spellcasting
+1 Favored Enemy ;; spell:hunter's mark@{1:2,5:3,9:4,13:5,17:6}/lr+
+1 Weapon Mastery ;; mastery:2:any
+2 Deft Explorer ;; exp?1:prof ; lang?2
+2 Fighting Style ;; list?1:ranger style
+3 Ranger Subclass ;; subclass
+4 Ability Score Improvement ;; asi
+5 Extra Attack ;; extra:2
+6 Roving ;; speed:+10!h ; climb:= ; swim:=
+8 Ability Score Improvement ;; asi
+9 Expertise ;; exp?2:prof
+10 Tireless ;; act:A ; use:max(1,wis)/lr ; roll:Temporary HP=1d8+max(1,wis)
+12 Ability Score Improvement ;; asi
+13 Relentless Hunter
+14 Nature's Veil ;; act:B ; use:max(1,wis)/lr
+16 Ability Score Improvement ;; asi
+17 Precise Hunter
+18 Feral Senses ;; bs:30
+19 Epic Boon ;; feat?1:epic
+20 Foe Slayer
+
+@class rogue | Rogue | 24 | PHB24 | hd=8 | saves=dex,int | prim=dex | mc=dex13
+armor light
+weapons simple,martial(finesse/light)
+skills 4: acrobatics,athletics,deception,insight,intimidation,investigation,perception,persuasion,sleight of hand,stealth
+tools thieves' tools
+mcprof armor:light ; tool:thieves' tools ; skill?1:acrobatics,athletics,deception,insight,intimidation,investigation,perception,persuasion,sleight of hand,stealth
+equip A: leather armor, dagger*2, shortsword, shortbow, arrow*20, quiver, thieves' tools, burglar's pack, 8 gp | B: 100 gp
+1 Expertise ;; exp?2:prof
+1 Sneak Attack ;; act:S ; use:1/turn ; roll:Sneak Attack=ceil(cl/2)d6
+1 Thieves' Cant ;; lang:thieves' cant ; lang?1
+1 Weapon Mastery ;; mastery:2:any
+2 Cunning Action ;; act:B
+3 Rogue Subclass ;; subclass
+3 Steady Aim ;; act:B
+4 Ability Score Improvement ;; asi
+5 Cunning Strike ;; act:S ; dc:dex
+5 Uncanny Dodge ;; act:R
+6 Expertise ;; exp?2:prof
+7 Evasion
+7 Reliable Talent ;; flag:reliable
+8 Ability Score Improvement ;; asi
+10 Ability Score Improvement ;; asi
+11 Improved Cunning Strike
+12 Ability Score Improvement ;; asi
+14 Devious Strikes
+15 Slippery Mind ;; save:wis,cha
+16 Ability Score Improvement ;; asi
+18 Elusive
+19 Epic Boon ;; feat?1:epic
+20 Stroke of Luck ;; act:S ; use:1/sr
+
+@class sorcerer | Sorcerer | 24 | PHB24 | hd=6 | saves=con,cha | prim=cha | mc=cha13
+armor -
+weapons simple
+skills 2: arcana,deception,insight,intimidation,persuasion,religion
+mcprof -
+equip A: spear, dagger*2, arcane focus (crystal), dungeoneer's pack, 28 gp | B: 50 gp
+cast full | cha | prepared | swap=level | focus=arcane focus
+cantrips 1:4,4:5,10:6
+prepared 1:2,2:4,3:6,4:7,5:9,6:10,7:11,8:12,9:14,10:15,11:16,13:17,15:18,17:19,18:20,19:21,20:22
+1 Spellcasting
+1 Innate Sorcery ;; act:B ; use:2/lr
+2 Font of Magic ;; act:F ; use:cl/lr:Sorcery Points
+2 Metamagic ;; list?{2:2,10:4,17:6}:metamagic24
+3 Sorcerer Subclass ;; subclass
+4 Ability Score Improvement ;; asi
+5 Sorcerous Restoration ;; act:S ; use:1/lr
+7 Sorcery Incarnate
+8 Ability Score Improvement ;; asi
+12 Ability Score Improvement ;; asi
+16 Ability Score Improvement ;; asi
+19 Epic Boon ;; feat?1:epic
+20 Arcane Apotheosis
+
+@class warlock | Warlock | 24 | PHB24 | hd=8 | saves=wis,cha | prim=cha | mc=cha13
+armor light
+weapons simple
+skills 2: arcana,deception,history,intimidation,investigation,nature,religion
+mcprof armor:light
+equip A: leather armor, sickle, dagger*2, arcane focus (orb), book (occult lore), scholar's pack, 15 gp | B: 100 gp
+cast pact | cha | prepared | swap=level | focus=arcane focus
+cantrips 1:2,4:3,10:4
+prepared 1:2,2:3,3:4,4:5,5:6,6:7,7:8,8:9,9:10,11:11,13:12,15:13,17:14,19:15
+1 Eldritch Invocations ;; list?{1:1,2:3,5:5,7:6,9:7,12:8,15:9,18:10}:invocations24
+1 Pact Magic
+2 Magical Cunning<Magic Cunning> ;; act:S ; use:1/lr
+3 Warlock Subclass ;; subclass
+4 Ability Score Improvement ;; asi
+8 Ability Score Improvement ;; asi
+9 Contact Patron ;; spell:contact other plane@1/lr
+11 Mystic Arcanum (level 6)<Mystic Arcanum> ;; spell?1:cls=warlock,lv=6@1/lr
+12 Ability Score Improvement ;; asi
+13 Mystic Arcanum (level 7)<Mystic Arcanum> ;; spell?1:cls=warlock,lv=7@1/lr
+15 Mystic Arcanum (level 8)<Mystic Arcanum> ;; spell?1:cls=warlock,lv=8@1/lr
+16 Ability Score Improvement ;; asi
+17 Mystic Arcanum (level 9)<Mystic Arcanum> ;; spell?1:cls=warlock,lv=9@1/lr
+19 Epic Boon ;; feat?1:epic
+20 Eldritch Master
+
+@class wizard | Wizard | 24 | PHB24 | hd=6 | saves=int,wis | prim=int | mc=int13
+armor -
+weapons simple
+skills 2: arcana,history,insight,investigation,medicine,nature,religion
+mcprof -
+equip A: dagger*2, arcane focus (quarterstaff), robe, spellbook, scholar's pack, 5 gp | B: 55 gp
+cast full | int | prepared | swap=lr | focus=arcane focus or spellbook | book=6+2
+cantrips 1:3,4:4,10:5
+prepared 1:4,2:5,3:6,4:7,5:9,6:10,7:11,8:12,9:14,10:15,11:16,13:17,14:18,15:19,16:21,17:22,18:23,19:24,20:25
+1 Spellcasting
+1 Ritual Adept ;; flag:ritualbook
+1 Arcane Recovery ;; act:S ; use:1/lr
+2 Scholar ;; exp?1:arcana,history,investigation,medicine,nature,religion
+3 Wizard Subclass ;; subclass
+4 Ability Score Improvement ;; asi
+5 Memorize Spell ;; act:S
+8 Ability Score Improvement ;; asi
+12 Ability Score Improvement ;; asi
+16 Ability Score Improvement ;; asi
+18 Spell Mastery ;; spell?1:cls=wizard,lv=1,book@will ; spell?1:cls=wizard,lv=2,book@will
+19 Epic Boon ;; feat?1:epic
+20 Signature Spells ;; spell?2:cls=wizard,lv=3,book@1/sr+
+
+@class barbarian14 | Barbarian | 14 | PHB14 | hd=12 | saves=str,con | prim=str | mc=str13
+armor light,medium,shield
+weapons simple,martial
+skills 2: animal handling,athletics,intimidation,nature,perception,survival
+mcprof armor:shield ; weapon:simple,martial
+equip A: greataxe, handaxe*2, explorer's pack, javelin*4 | B: any martial melee weapon, any simple weapon, explorer's pack, javelin*4 | G: 2d4*10 gp
+1 Rage ;; act:B ; use:{1:2,3:3,6:4,12:5,17:6,20:99}/lr ; roll:Rage damage={1:2,9:3,16:4} ; adv:Strength checks and saves (while raging) ; flag:rage14
+1 Unarmored Defense ;; acf:10+dex+con/s
+2 Reckless Attack ;; act:S
+2 Danger Sense ;; adv:Dexterity saves against effects you can see
+3 Primal Path ;; subclass
+3 Primal Knowledge (optional) :: Proficiency in one more skill from the barbarian list at 3rd level, and another at 10th. ;; opt ; src:TCE ; skill?{3:1,10:2}:animal handling,athletics,intimidation,nature,perception,survival
+4 Ability Score Improvement ;; asi
+5 Extra Attack ;; extra:2
+5 Fast Movement ;; speed:+10!h
+7 Feral Instinct ;; initadv
+7 Instinctive Pounce (optional) :: The bonus action that starts your rage also lets you move up to half your speed. ;; opt ; src:TCE
+8 Ability Score Improvement ;; asi
+9 Brutal Critical ;; roll:Extra crit weapon dice={9:1,13:2,17:3}
+11 Relentless Rage ;; act:S
+12 Ability Score Improvement ;; asi
+15 Persistent Rage
+16 Ability Score Improvement ;; asi
+18 Indomitable Might
+19 Ability Score Improvement ;; asi
+20 Primal Champion ;; asi:str+4,con+4/24
+
+@class bard14 | Bard | 14 | PHB14 | hd=8 | saves=dex,cha | prim=cha | mc=cha13
+armor light
+weapons simple,hand crossbow,longsword,rapier,shortsword
+skills 3: any
+tools ?3 instrument
+mcprof armor:light ; skill?1:any ; tool?1:instrument
+equip A: rapier, diplomat's pack, lute, leather armor, dagger | B: longsword, entertainer's pack, musical instrument, leather armor, dagger | G: 5d4*10 gp
+cast full | cha | known | swap=level | focus=musical instrument
+cantrips 1:2,4:3,10:4
+known 1:4,2:5,3:6,4:7,5:8,6:9,7:10,8:11,9:12,10:14,11:15,13:16,14:18,15:19,17:20,18:22
+1 Spellcasting
+1 Bardic Inspiration ;; act:B ; use:max(1,cha)/{1:lr,5:sr} ; roll:Bardic Inspiration=1d{1:6,5:8,10:10,15:12}
+2 Jack of All Trades ;; flag:jack
+2 Song of Rest ;; act:S ; roll:Song of Rest=1d{2:6,9:8,13:10,17:12}
+2 Magical Inspiration (optional) :: A creature holding your Bardic Inspiration die that casts a spell to heal or deal damage can roll the die and add it to the healing or damage for one target of the spell. The die is then spent. ;; opt ; src:TCE
+3 Bard College ;; subclass
+3 Expertise ;; exp?2:prof
+4 Ability Score Improvement ;; asi
+5 Font of Inspiration
+6 Countercharm ;; act:A
+8 Ability Score Improvement ;; asi
+10 Expertise ;; exp?2:prof
+10 Magical Secrets ;; flag:anyclass2 ; spell?2:any,max@count
+12 Ability Score Improvement ;; asi
+14 Magical Secrets (level 14)<Magical Secrets> ;; spell?2:any,max@count
+16 Ability Score Improvement ;; asi
+18 Magical Secrets (level 18)<Magical Secrets> ;; spell?2:any,max@count
+19 Ability Score Improvement ;; asi
+20 Superior Inspiration
+
+@class cleric14 | Cleric | 14 | PHB14 | hd=8 | saves=wis,cha | prim=wis | mc=wis13
+armor light,medium,shield
+weapons simple
+skills 2: history,insight,medicine,persuasion,religion
+mcprof armor:light,medium,shield
+equip A: mace, scale mail, light crossbow, crossbow bolt*20, priest's pack, shield, holy symbol | B: warhammer, chain mail, any simple weapon, explorer's pack, shield, holy symbol | G: 5d4*10 gp
+cast full | wis | prepmod | swap=lr | focus=holy symbol
+cantrips 1:3,4:4,10:5
+1 Spellcasting
+1 Divine Domain ;; subclass
+2 Channel Divinity ;; act:A ; use:{2:1,6:2,18:3}/sr ; dc:spell
+2 Harness Divine Power (optional) :: Bonus action, holy symbol in hand: spend a use of Channel Divinity to regain one spell slot of a level up to half your PB (round up). Uses per long rest: 1 (2 at 6th level, 3 at 18th). ;; opt ; src:TCE ; act:B ; use:{2:1,6:2,18:3}/lr ; useof:Channel Divinity
+4 Ability Score Improvement ;; asi
+4 Cantrip Versatility (optional) :: At each cleric level that grants an Ability Score Improvement, you can swap one cleric cantrip for another. ;; opt ; src:TCE
+5 Destroy Undead
+8 Ability Score Improvement ;; asi
+8 Blessed Strikes (optional) :: Replaces your domain's Divine Strike or Potent Spellcasting. When your cantrip or weapon attack damages a creature, deal it an extra 1d8 radiant. Then not again until your next turn starts. ;; opt ; src:TCE ; roll:Blessed Strikes=1d8 radiant
+10 Divine Intervention ;; act:A ; use:1/lr
+12 Ability Score Improvement ;; asi
+16 Ability Score Improvement ;; asi
+19 Ability Score Improvement ;; asi
+
+@class druid14 | Druid | 14 | PHB14 | hd=8 | saves=int,wis | prim=wis | mc=wis13
+armor light,medium,shield
+weapons club,dagger,dart,javelin,mace,quarterstaff,scimitar,sickle,sling,spear
+skills 2: arcana,animal handling,insight,medicine,nature,perception,religion,survival
+tools herbalism kit
+mcprof armor:light,medium,shield
+equip A: wooden shield, scimitar, leather armor, explorer's pack, druidic focus (sprig of mistletoe) | B: any simple weapon, any simple melee weapon, leather armor, explorer's pack, druidic focus (sprig of mistletoe) | G: 2d4*10 gp
+cast full | wis | prepmod | swap=lr | focus=druidic focus
+cantrips 1:2,4:3,10:4
+1 Druidic ;; lang:druidic
+1 Spellcasting
+2 Wild Shape ;; act:A ; use:{2:2,20:99}/sr ; flag:wildshape14
+2 Wild Companion (optional) :: Action: spend a use of Wild Shape to cast *find familiar* without material components. The familiar is a fey and vanishes after half your druid level in hours. ;; opt ; src:TCE ; act:A ; useof:Wild Shape
+2 Druid Circle ;; subclass
+4 Ability Score Improvement ;; asi
+4 Cantrip Versatility (optional) :: At each druid level that grants an Ability Score Improvement, you can swap one druid cantrip for another. ;; opt ; src:TCE
+8 Ability Score Improvement ;; asi
+12 Ability Score Improvement ;; asi
+16 Ability Score Improvement ;; asi
+18 Timeless Body
+18 Beast Spells
+19 Ability Score Improvement ;; asi
+20 Archdruid
+
+@class fighter14 | Fighter | 14 | PHB14 | hd=10 | saves=str,con | prim=str/dex | mc=str13/dex13
+armor light,medium,heavy,shield
+weapons simple,martial
+skills 2: acrobatics,animal handling,athletics,history,insight,intimidation,perception,survival
+mcprof armor:light,medium,shield ; weapon:simple,martial
+equip A: chain mail, any martial weapon, shield, light crossbow, crossbow bolt*20, dungeoneer's pack | B: leather armor, longbow, arrow*20, any martial weapon, any martial weapon, handaxe*2, explorer's pack | G: 5d4*10 gp
+1 Fighting Style ;; list?1:style14 fighter
+1 Second Wind ;; act:B ; use:1/sr ; roll:Second Wind=1d10+cl
+2 Action Surge ;; act:F ; use:{2:1,17:2}/sr
+3 Martial Archetype ;; subclass
+4 Ability Score Improvement ;; asi
+4 Martial Versatility (optional) :: At each fighter level that grants an Ability Score Improvement, you can swap one fighting style for another fighter style and, if you know Battle Master maneuvers, one maneuver for another. ;; opt ; src:TCE
+5 Extra Attack ;; extra:{5:2,11:3,20:4}
+6 Ability Score Improvement ;; asi
+8 Ability Score Improvement ;; asi
+9 Indomitable ;; act:S ; use:{9:1,13:2,17:3}/lr
+12 Ability Score Improvement ;; asi
+14 Ability Score Improvement ;; asi
+16 Ability Score Improvement ;; asi
+19 Ability Score Improvement ;; asi
+
+@class monk14 | Monk | 14 | PHB14 | hd=8 | saves=str,dex | prim=dex,wis | mc=dex13,wis13
+armor -
+weapons simple,shortsword
+skills 2: acrobatics,athletics,history,insight,religion,stealth
+tools ?1 artisan/instrument
+mcprof weapon:simple,shortsword
+equip A: shortsword, dungeoneer's pack, dart*10 | B: any simple weapon, explorer's pack, dart*10 | G: 5d4 gp
+1 Unarmored Defense ;; acf:10+dex+wis/ns
+1 Martial Arts ;; act:B ; flag:martialarts ; roll:Martial Arts die=1d{1:4,5:6,11:8,17:10}
+2 Ki ;; act:B ; use:cl/sr:Ki Points ; dc:wis
+2 Unarmored Movement ;; speed:+{2:10,6:15,10:20,14:25,18:30}!a!s
+2 Dedicated Weapon (optional) :: After a short or long rest, touch a simple or martial weapon you are proficient with that lacks the heavy and special properties: it is a monk weapon for you until you do this again. ;; opt ; src:TCE
+3 Monastic Tradition ;; subclass
+3 Deflect Missiles ;; act:R ; roll:Damage reduction=1d10+dex+cl
+3 Ki-Fueled Attack (optional) :: If you spend 1 or more ki points as part of your action on your turn, you can make one unarmed strike or monk weapon attack as a bonus action before the turn ends. ;; opt ; src:TCE ; act:B
+4 Ability Score Improvement ;; asi
+4 Slow Fall ;; act:R
+4 Quickened Healing (optional) :: Action, 2 ki points: regain HP equal to a roll of your Martial Arts die + your PB. ;; opt ; src:TCE ; act:A ; useof:Ki Points*2 ; roll:Quickened Healing=1d{1:4,5:6,11:8,17:10}+pb
+5 Extra Attack ;; extra:2
+5 Stunning Strike ;; act:S ; useof:Ki Points ; dc:wis
+5 Focused Aim (optional) :: When you miss with an attack roll, spend 1–3 ki points to add 2 per point to it, which may turn it into a hit. ;; opt ; src:TCE ; act:S ; useof:Ki Points
+6 Ki-Empowered Strikes
+7 Evasion
+7 Stillness of Mind ;; act:A
+8 Ability Score Improvement ;; asi
+10 Purity of Body ;; imm:poison ; cimm:poisoned,diseased
+12 Ability Score Improvement ;; asi
+13 Tongue of the Sun and Moon
+14 Diamond Soul ;; save:str,dex,con,int,wis,cha
+15 Timeless Body
+16 Ability Score Improvement ;; asi
+18 Empty Body ;; act:A ; useof:Ki Points*4
+19 Ability Score Improvement ;; asi
+20 Perfect Self
+
+@class paladin14 | Paladin | 14 | PHB14 | hd=10 | saves=wis,cha | prim=str,cha | mc=str13,cha13
+armor light,medium,heavy,shield
+weapons simple,martial
+skills 2: athletics,insight,intimidation,medicine,persuasion,religion
+mcprof armor:light,medium,shield ; weapon:simple,martial
+equip A: any martial weapon, shield, javelin*5, priest's pack, chain mail, holy symbol | B: any martial weapon, any martial weapon, any simple melee weapon, explorer's pack, chain mail, holy symbol | G: 5d4*10 gp
+cast half2 | cha | prepmodhalf | swap=lr | focus=holy symbol
+1 Divine Sense ;; act:A ; use:max(0,1+cha)/lr
+1 Lay on Hands ;; act:A ; use:5*cl/lr
+2 Fighting Style ;; list?1:style14 paladin
+2 Spellcasting
+2 Divine Smite ;; act:S ; roll:Divine Smite (level 1 slot)=2d8 radiant
+3 Divine Health ;; cimm:diseased
+3 Sacred Oath ;; subclass
+3 Channel Divinity :: Your oath supplies the options; pick one each time. 1/short or long rest. Any save uses your paladin spell save DC. ;; act:A ; use:1/sr ; dc:spell
+3 Harness Divine Power (optional) :: Bonus action, holy symbol in hand: spend a use of Channel Divinity to regain one spell slot of a level up to half your PB (round up). Uses per long rest: 1 (2 at 7th level, 3 at 15th). ;; opt ; src:TCE ; act:B ; use:{3:1,7:2,15:3}/lr ; useof:Channel Divinity
+4 Ability Score Improvement ;; asi
+4 Martial Versatility (optional) :: At each paladin level that grants an Ability Score Improvement, you can swap your fighting style for another paladin style. ;; opt ; src:TCE
+5 Extra Attack ;; extra:2
+6 Aura of Protection ;; saves:max(1,cha)
+8 Ability Score Improvement ;; asi
+10 Aura of Courage ;; cimm:frightened
+11 Improved Divine Smite ;; dmgb:melee+1d8 radiant
+12 Ability Score Improvement ;; asi
+14 Cleansing Touch ;; act:A ; use:max(1,cha)/lr
+16 Ability Score Improvement ;; asi
+18 Aura Improvements :: Aura of Protection, Aura of Courage, and your oath's 7th-level aura now reach 30 ft.
+19 Ability Score Improvement ;; asi
+
+@class ranger14 | Ranger | 14 | PHB14 | hd=10 | saves=str,dex | prim=dex,wis | mc=dex13,wis13
+armor light,medium,shield
+weapons simple,martial
+skills 3: animal handling,athletics,insight,investigation,nature,perception,stealth,survival
+mcprof armor:light,medium,shield ; weapon:simple,martial ; skill?1:animal handling,athletics,insight,investigation,nature,perception,stealth,survival
+equip A: scale mail, shortsword*2, dungeoneer's pack, longbow, arrow*20, quiver | B: leather armor, any simple melee weapon, any simple melee weapon, explorer's pack, longbow, arrow*20, quiver | G: 5d4*10 gp
+cast half2 | wis | known | swap=level | focus=-
+known 2:2,3:3,5:4,7:5,9:6,11:7,13:8,15:9,17:10,19:11
+1 Favored Enemy ;; text?{1:1,6:2,14:3}:Favored enemy ; lang?{1:1,6:2,14:3} ; replacedby:favored foe
+1 Natural Explorer ;; text?{1:1,6:2,10:3}:Favored terrain ; replacedby:deft explorer
+1 Favored Foe (optional) :: Replaces Favored Enemy. When you hit a creature, you can mark it for 1 minute or until you lose concentration (tracked like a spell). The first time you hit and damage it on each of your turns, including the marking hit, add 1d4 (1d6 at 6th level, 1d8 at 14th). Uses: PB/long rest. ;; opt ; src:TCE ; act:S ; use:pb/lr ; roll:Favored Foe=1d{1:4,6:6,14:8}
+1 Deft Explorer (optional) :: Replaces Natural Explorer.\n- **Canny (1st level):** double your PB for checks with one skill you are proficient in, and learn two languages.\n- **Roving (6th level):** +5 ft walking speed, plus climbing and swimming speeds equal to it.\n- **Tireless (10th level):** action, gain 1d8 + Wis mod temporary HP (min 1); uses: PB/long rest. A short rest also removes 1 level of exhaustion. ;; opt ; src:TCE ; exp?1:prof ; lang?2 ; speed:+{1:0,6:5} ; climb:=#6 ; swim:=#6 ; use:{1:0,10:pb}/lr
+2 Fighting Style ;; list?1:style14 ranger
+2 Spellcasting
+2 Spellcasting Focus (optional) :: A druidic focus works for your ranger spells. ;; opt ; src:TCE
+3 Ranger Archetype ;; subclass
+3 Primeval Awareness ;; act:A ; replacedby:primal awareness
+3 Primal Awareness (optional) :: Replaces Primeval Awareness. You learn *speak with animals* (3rd level), *beast sense* (5th), *speak with plants* (9th), *locate creature* (13th), and *commune with nature* (17th). They don't count against spells known, and each can be cast once per long rest without a slot. ;; opt ; src:TCE ; spell:speak with animals@1/lr+ ; spell:beast sense@1/lr+#5 ; spell:speak with plants@1/lr+#9 ; spell:locate creature@1/lr+#13 ; spell:commune with nature@1/lr+#17
+4 Ability Score Improvement ;; asi
+4 Martial Versatility (optional) :: At each ranger level that grants an Ability Score Improvement, you can swap your fighting style for another ranger style. ;; opt ; src:TCE
+5 Extra Attack ;; extra:2
+8 Ability Score Improvement ;; asi
+8 Land's Stride
+10 Hide in Plain Sight ;; act:S ; replacedby:nature's veil
+10 Nature's Veil (optional) :: Replaces Hide in Plain Sight. Bonus action: you and what you wear or carry are invisible until your next turn starts. Uses: PB/long rest. ;; opt ; src:TCE ; act:B ; use:pb/lr
+12 Ability Score Improvement ;; asi
+14 Vanish ;; act:B
+16 Ability Score Improvement ;; asi
+18 Feral Senses
+19 Ability Score Improvement ;; asi
+20 Foe Slayer
+
+@class rogue14 | Rogue | 14 | PHB14 | hd=8 | saves=dex,int | prim=dex | mc=dex13
+armor light
+weapons simple,hand crossbow,longsword,rapier,shortsword
+skills 4: acrobatics,athletics,deception,insight,intimidation,investigation,perception,performance,persuasion,sleight of hand,stealth
+tools thieves' tools
+mcprof armor:light ; tool:thieves' tools ; skill?1:acrobatics,athletics,deception,insight,intimidation,investigation,perception,performance,persuasion,sleight of hand,stealth
+equip A: rapier, shortbow, arrow*20, quiver, burglar's pack, leather armor, dagger*2, thieves' tools | B: shortsword*2, dungeoneer's pack, leather armor, dagger*2, thieves' tools | G: 4d4*10 gp
+1 Expertise ;; exp?2:prof
+1 Sneak Attack ;; act:S ; use:1/turn ; roll:Sneak Attack=ceil(cl/2)d6
+1 Thieves' Cant ;; lang:thieves' cant
+2 Cunning Action ;; act:B
+3 Roguish Archetype ;; subclass
+3 Steady Aim (optional) :: Bonus action, only if you haven't moved this turn: advantage on your next attack roll this turn, and your speed is 0 until the turn ends. ;; opt ; src:TCE ; act:B
+4 Ability Score Improvement ;; asi
+5 Uncanny Dodge ;; act:R
+6 Expertise ;; exp?2:prof
+7 Evasion
+8 Ability Score Improvement ;; asi
+10 Ability Score Improvement ;; asi
+11 Reliable Talent ;; flag:reliable
+12 Ability Score Improvement ;; asi
+14 Blindsense
+15 Slippery Mind ;; save:wis
+16 Ability Score Improvement ;; asi
+18 Elusive
+19 Ability Score Improvement ;; asi
+20 Stroke of Luck ;; act:S ; use:1/sr
+
+@class sorcerer14 | Sorcerer | 14 | PHB14 | hd=6 | saves=con,cha | prim=cha | mc=cha13
+armor -
+weapons dagger,dart,sling,quarterstaff,light crossbow
+skills 2: arcana,deception,insight,intimidation,persuasion,religion
+mcprof -
+equip A: light crossbow, crossbow bolt*20, component pouch, dungeoneer's pack, dagger*2 | B: any simple weapon, arcane focus (crystal), explorer's pack, dagger*2 | G: 3d4*10 gp
+cast full | cha | known | swap=level | focus=arcane focus
+cantrips 1:4,4:5,10:6
+known 1:2,2:3,3:4,4:5,5:6,6:7,7:8,8:9,9:10,10:11,11:12,13:13,15:14,17:15
+1 Spellcasting
+1 Sorcerous Origin ;; subclass
+2 Font of Magic ;; act:B ; use:cl/lr:Sorcery Points
+3 Metamagic ;; list?{3:2,10:3,17:4}:metamagic14
+4 Ability Score Improvement ;; asi
+4 Sorcerous Versatility (optional) :: At each sorcerer level that grants an Ability Score Improvement, you can swap one Metamagic option or one sorcerer cantrip. ;; opt ; src:TCE
+5 Magical Guidance (optional) :: When you fail an ability check, spend 1 sorcery point to reroll the d20; the new roll stands. ;; opt ; src:TCE ; act:S ; useof:Sorcery Points
+8 Ability Score Improvement ;; asi
+12 Ability Score Improvement ;; asi
+16 Ability Score Improvement ;; asi
+19 Ability Score Improvement ;; asi
+20 Sorcerous Restoration
+
+@class warlock14 | Warlock | 14 | PHB14 | hd=8 | saves=wis,cha | prim=cha | mc=cha13
+armor light
+weapons simple
+skills 2: arcana,deception,history,intimidation,investigation,nature,religion
+mcprof armor:light ; weapon:simple
+equip A: light crossbow, crossbow bolt*20, component pouch, scholar's pack, leather armor, any simple weapon, dagger*2 | B: any simple weapon, arcane focus (orb), dungeoneer's pack, leather armor, any simple weapon, dagger*2 | G: 4d4*10 gp
+cast pact | cha | known | swap=level | focus=arcane focus
+cantrips 1:2,4:3,10:4
+known 1:2,2:3,3:4,4:5,5:6,6:7,7:8,8:9,9:10,11:11,13:12,15:13,17:14,19:15
+1 Otherworldly Patron ;; subclass
+1 Pact Magic
+2 Eldritch Invocations ;; list?{2:2,5:3,7:4,9:5,12:6,15:7,18:8}:invocations14
+3 Pact Boon ;; list?1:pactboon14
+4 Ability Score Improvement ;; asi
+4 Eldritch Versatility (optional) :: At each warlock level that grants an Ability Score Improvement, do one: swap a warlock cantrip, change your Pact Boon, or (12th level+) swap a Mystic Arcanum spell for another of its level. Replace any invocations you no longer qualify for. ;; opt ; src:TCE
+8 Ability Score Improvement ;; asi
+11 Mystic Arcanum (6th level)<Mystic Arcanum> ;; spell?1:cls=warlock,lv=6@1/lr
+12 Ability Score Improvement ;; asi
+13 Mystic Arcanum (7th level)<Mystic Arcanum> ;; spell?1:cls=warlock,lv=7@1/lr
+15 Mystic Arcanum (8th level)<Mystic Arcanum> ;; spell?1:cls=warlock,lv=8@1/lr
+16 Ability Score Improvement ;; asi
+17 Mystic Arcanum (9th level)<Mystic Arcanum> ;; spell?1:cls=warlock,lv=9@1/lr
+19 Ability Score Improvement ;; asi
+20 Eldritch Master ;; act:S ; use:1/lr
+
+@class wizard14 | Wizard | 14 | PHB14 | hd=6 | saves=int,wis | prim=int | mc=int13
+armor -
+weapons dagger,dart,sling,quarterstaff,light crossbow
+skills 2: arcana,history,insight,investigation,medicine,religion
+mcprof -
+equip A: quarterstaff, component pouch, scholar's pack, spellbook | B: dagger, arcane focus (crystal), explorer's pack, spellbook | G: 4d4*10 gp
+cast full | int | prepmod | swap=lr | focus=arcane focus | book=6+2
+cantrips 1:3,4:4,10:5
+1 Spellcasting ;; flag:ritualbook
+1 Arcane Recovery ;; act:S ; use:1/lr
+2 Arcane Tradition ;; subclass
+3 Cantrip Formulas (optional) :: After a long rest with your spellbook, you can swap one wizard cantrip for another. ;; opt ; src:TCE
+4 Ability Score Improvement ;; asi
+8 Ability Score Improvement ;; asi
+12 Ability Score Improvement ;; asi
+16 Ability Score Improvement ;; asi
+18 Spell Mastery ;; spell?1:cls=wizard,lv=1,book@will ; spell?1:cls=wizard,lv=2,book@will
+19 Ability Score Improvement ;; asi
+20 Signature Spells ;; spell?2:cls=wizard,lv=3,book@1/sr+
+
+@class artificer | Artificer | 24 | EFA | hd=8 | saves=con,int | prim=int | mc=int13
+armor light,medium,shield
+weapons simple
+skills 2: arcana,history,investigation,medicine,nature,perception,sleight of hand
+tools thieves' tools,tinker's tools,?1 artisan
+mcprof armor:light,medium,shield ; tool:tinker's tools
+equip A: studded leather armor, dagger, thieves' tools, tinker's tools, dungeoneer's pack, 16 gp | B: 150 gp
+cast half | int | prepared | swap=lr | focus=thieves' tools or artisan's tools
+cantrips 1:2,10:3,14:4
+prepared 1:2,2:3,3:4,4:5,5:6,7:7,9:9,11:10,13:11,15:12,17:14,19:15
+1 Spellcasting :: Ability: Intelligence. Focus: Thieves' Tools, Tinker's Tools, or other Artisan's Tools you are proficient with, which must be in hand for every Artificer spell.\n- **Cantrips:** 2 (3 at level 10, 4 at 14); swap one after any Long Rest.\n- **Slots:** all return on a Long Rest.\n- **Prepared spells:** the number for your level, of levels you have slots for; change any of them after a Long Rest.
+1 Tinker's Magic :: You know *Mending*. Magic action with Tinker's Tools in hand: make one item in a free space within 5 ft; it lasts until your next Long Rest. Uses: Int mod (min 1)/Long Rest.\n\n**Options:** Ball Bearings, Basket, Bedroll, Bell, Blanket, Block and Tackle, Bottle (Glass), Bucket, Caltrops, Candle, Crowbar, Flask, Grappling Hook, Hunting Trap, Jug, Lamp, Manacles, Net, Oil, Paper, Parchment, Pole, Pouch, Rope, Sack, Shovel, Spikes (Iron), String, Tinderbox, Torch, Vial. ;; act:A ; use:max(1,int)/lr ; spell:mending@at
+2 Replicate Magic Item :: - **Plans known:** 4 (5 at level 6, 6 at 10, 7 at 14, 8 at 18). Each Artificer level lets you swap one for another you qualify for.\n- **Making items:** after a Long Rest with Tinker's Tools in hand, make 1 or 2 different items from your plans; you can attune to one on the spot.\n- **Limit at once:** 2 (3 at level 6, 4 at 10, 5 at 14, 6 at 18); going over makes the oldest vanish.\n- **Duration:** until it vanishes. That happens 1d4 days after your death, or at once if you swap out its plan. Contents of a vanished container land safely in its space.\n- **Focus:** a Wand or Weapon you made this way works as a Spellcasting Focus. ;; list?{2:4,6:5,10:6,14:7,18:8}:plans24 ; roll:Items you can have at once={2:2,6:3,10:4,14:5,18:6}
+3 Artificer Subclass ;; subclass
+4 Ability Score Improvement ;; asi
+6 Magic Item Tinker :: Three options for items you made with Replicate Magic Item, within 5 ft of you:\n- **Charge:** Bonus Action, spend a spell slot: the touched item regains charges equal to the slot's level.\n- **Drain:** Bonus Action, the touched item vanishes and you gain a slot (level 1 from a Common item, level 2 from Uncommon or Rare) that lasts until your next Long Rest. 1/Long Rest.\n- **Transmute:** Magic action, the touched item becomes a different item from a plan you know. 1/Long Rest. ;; act:B ; act:A
+7 Flash of Genius :: Reaction when you or a creature you can see within 30 ft fails an ability check or save: add your Int mod (min +1) to the roll, which may turn it into a success. Uses: Int mod (min 1)/Long Rest. ;; act:R ; use:max(1,int)/lr
+8 Ability Score Improvement ;; asi
+10 Magic Item Adept :: Attunement limit: 4 items. ;; attune:{10:4,14:5,18:6}
+11 Spell-Storing Item :: After a Long Rest, touch a Simple or Martial weapon or something you can use as a Spellcasting Focus and put a level 1–3 Artificer spell in it (casting time: action; no consumed Material component; needn't be prepared). A creature holding it can take a Magic action to produce the spell with your spellcasting modifier, and keeps Concentration itself if needed. Uses: 2 × Int mod (min 2), or until you store another spell. ;; act:A ; use:max(2,2*int)/lr
+12 Ability Score Improvement ;; asi
+14 Advanced Artifice :: - **Magic Item Savant:** attunement limit 5 items.\n- **Refreshed Genius:** a Short Rest restores one use of Flash of Genius.
+16 Ability Score Improvement ;; asi
+18 Magic Item Master :: Attunement limit: 6 items.
+19 Epic Boon ;; feat?1:epic
+20 Soul of Artifice :: - **Cheat Death:** when you drop to 0 HP without dying outright, destroy any number of Uncommon or Rare items made with Replicate Magic Item; your HP become 20 × that number.\n- **Magical Guidance:** a Short Rest restores all uses of Flash of Genius while you are attuned to at least one magic item.
+
+@class artificer14 | Artificer | 14 | TCE | hd=8 | saves=con,int | prim=int | mc=int13
+armor light,medium,shield
+weapons simple
+skills 2: arcana,history,investigation,medicine,nature,perception,sleight of hand
+tools thieves' tools,tinker's tools,?1 artisan
+mcprof armor:light,medium,shield ; tool:thieves' tools,tinker's tools
+equip A: any simple weapon, any simple weapon, light crossbow, crossbow bolt*20, studded leather armor, thieves' tools, dungeoneer's pack | B: any simple weapon, any simple weapon, light crossbow, crossbow bolt*20, scale mail, thieves' tools, dungeoneer's pack | G: 5d4*10 gp
+cast half | int | prepmodhalf | swap=lr | focus=thieves' tools or artisan's tools
+cantrips 1:2,10:3,14:4
+1 Magical Tinkering :: Action, with thieves' tools or artisan's tools in hand: touch a Tiny nonmagical object and give it one property, which lasts until you end it (action, touch):\n- Bright light 5 ft and dim light 5 ft more.\n- A recorded message of up to 6 seconds, played when tapped, audible 10 ft.\n- A constant odor or nonverbal sound, noticeable 10 ft away.\n- A static image on one surface: picture, lines, or up to 25 words.\n\nObjects at once: Int mod (min 1); one more ends the oldest. ;; act:A ; roll:Objects at once=max(1,int)
+1 Spellcasting :: Ability: Intelligence. Focus: thieves' tools or artisan's tools you are proficient with, in hand for every artificer spell (so each has an M component). From 2nd level an item bearing your infusion also works.\n- **Cantrips:** 2 (3 at 10th level, 4 at 14th); swap one at each artificer level.\n- **Prepared spells:** Int mod + half your artificer level, rounded down (min 1), of levels you have slots for; change them after a long rest.\n- **Rituals:** you can cast prepared ritual spells as rituals.
+2 Infuse Item :: - **Infusions known:** 4 (6 at 6th level, 8 at 10th, 10 at 14th, 12 at 18th). Each artificer level lets you swap one.\n- **Infusing:** after a long rest, touch nonmagical objects of the kinds the infusions allow and turn each into a magic item; you can attune to one on the spot.\n- **Limit at once:** 2 items (3 at 6th, 4 at 10th, 5 at 14th, 6 at 18th). One infusion per object, one object per infusion; going over ends the oldest.\n- **Duration:** indefinite. It ends Int mod days (min 1) after your death, or when you swap the infusion out. Contents of an ended container land safely in its space. ;; list?{2:4,6:6,10:8,14:10,18:12}:infusions ; roll:Infused items at once={2:2,6:3,10:4,14:5,18:6}
+3 Artificer Specialist ;; subclass
+3 The Right Tool for the Job :: With thieves' tools or artisan's tools in hand, spend 1 uninterrupted hour (can overlap a short or long rest) to create one set of artisan's tools within 5 ft. They are nonmagical and vanish when you do this again.
+4 Ability Score Improvement :: +2 to one ability score or +1 to two (max 20 each), or a feat if your table uses them. ;; asi
+6 Tool Expertise :: Double your proficiency bonus on ability checks that use your tool proficiencies. ;; flag:toolexpertise
+7 Flash of Genius :: Reaction when you or a creature you can see within 30 ft makes an ability check or save: add your Int mod to the roll. Uses: Int mod (min 1)/long rest. ;; act:R ; use:max(1,int)/lr
+8 Ability Score Improvement :: +2 to one ability score or +1 to two (max 20 each), or a feat if your table uses them. ;; asi
+10 Magic Item Adept :: Attunement limit: 4 items. Crafting a common or uncommon magic item takes a quarter of the time and half the gold. ;; attune:{10:4,14:5,18:6}
+11 Spell-Storing Item :: After a long rest, touch a simple or martial weapon or something you can use as a spellcasting focus and put a 1st- or 2nd-level artificer spell in it (casting time: 1 action; needn't be prepared). A creature holding it can use an action to produce the spell with your spellcasting modifier, and concentrates on it itself if needed. Uses: 2 × Int mod (min 2), or until you store another spell. ;; act:A ; use:max(2,2*int)/lr
+12 Ability Score Improvement :: +2 to one ability score or +1 to two (max 20 each), or a feat if your table uses them. ;; asi
+14 Magic Item Savant :: Attunement limit: 5 items. You ignore class, race, spell, and level requirements for attuning to or using magic items.
+16 Ability Score Improvement :: +2 to one ability score or +1 to two (max 20 each), or a feat if your table uses them. ;; asi
+18 Magic Item Master :: Attunement limit: 6 items.
+19 Ability Score Improvement :: +2 to one ability score or +1 to two (max 20 each), or a feat if your table uses them. ;; asi
+20 Soul of Artifice :: +1 to all saves per magic item you are attuned to. Reaction when you drop to 0 HP without dying outright: end one of your infusions and drop to 1 HP instead. ;; act:R ; saves:attuned

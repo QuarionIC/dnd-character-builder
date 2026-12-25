@@ -1,0 +1,34 @@
+2 | Battle Familiar | conj | Drd/Wlk/Wiz
+2 | Disruptive Tune | abj | Brd/Sor/Wiz
+2 | Dueling Ground | abj | all
+2 | Uncertain Footing | illus | Art/Brd/Wlk/Wiz
+2 | Wither and Bloom | necro | Drd/Sor/Wiz
+3 | Catnap | ench | Art/Brd/Sor/Wiz
+3 | Inflict Doubt | ench | Brd/Sor/Wlk/Wiz
+4 | Distorted Distance | illus | Art/Brd/Wlk/Wiz
+4 | Festering Blast | necro | Drd/Sor/Wlk/Wiz
+4 | Zone of Amicability | ench | Brd/Wlk
+5 | Enervation | necro | Sor/Wlk/Wiz
+5 | Grave Ground | necro | Clr/Wlk/Wiz
+5 | Mordenkainen's Lucubration | div | Wiz
+5 | Negative Energy Flood | necro | Wlk/Wiz
+5 | Spirit Lantern | necro | Art/Clr/Wlk/Wiz
+5 | Summon Plant | conj | Drd/Rgr
+5 | Waves of Exhaustion | necro | Sor/Wlk/Wiz
+6 | Summon Dinosaur | conj | Drd
+7 | Aura of Evasion | abj | Sor/Wlk/Wiz | AU | Known so far: allies within 30 ft have Advantage on Dex saves.
+7 | Fractured Awareness | div | Brd/Sor/Wlk/Wiz
+7 | Power Word Pain | ench | Brd/Sor/Wlk/Wiz
+7 | Reweave Fate | div | Brd/Clr/Wlk/Wiz
+7 | Transfix | ench | Brd/Wlk/Wiz
+8 | Entrancing Mirrors | illus | Brd/Sor/Wlk/Wiz
+8 | Illusory Dragon | illus | Wiz
+8 | Iron Body | trans | Sor/Wlk/Wiz
+8 | Lightning Ring | evoc | Drd/Sor/Wlk/Wiz
+8 | Moment of Prescience | div | Wiz
+9 | Detonate | evoc | Sor/Wlk/Wiz
+9 | Hindsight | div | Wiz
+9 | Invulnerability | abj | Wiz
+9 | Vision of Elapsing Eons | illus | Brd/Sor/Wlk/Wiz
+9 | Wail of the Banshee | necro | Sor/Wlk/Wiz
+1 | Death Grip | abj | Pal/Wlk | WOW

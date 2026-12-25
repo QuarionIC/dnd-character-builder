@@ -15,6 +15,8 @@ Entries marked "Official SRD text" come from the System Reference Documents 5.1 
 
 No build step is needed to host it. GitHub Pages serves the files as they are.
 
+The live site is the `gh-pages` branch, a copy of `main`. To publish a change: `git push origin main main:gh-pages`.
+
 | Folder | What it holds |
 |---|---|
 | `src-data/` | Rules data, in short text files. Edit here. |

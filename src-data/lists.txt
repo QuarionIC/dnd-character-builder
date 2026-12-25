@@ -424,7 +424,7 @@ Neutrality (protection from evil and good) :: You learn *protection from evil an
 @list lunar phase
 Full Moon :: Current phase: Full Moon.
 New Moon :: Current phase: New Moon.
-Crescent Moon :: Current phase: Crescent Moon. ;; res:necrotic#14,radiant#14
+Crescent Moon :: Current phase: Crescent Moon. ;; res:necrotic,radiant#14
 @list genie kind
 Dao (earth) :: Bludgeoning. ;; res:bludgeoning#6 ; expand:1=sanctuary|3=spike growth|5=meld into stone|7=stone shape|9=wall of stone
 Djinni (air) :: Thunder. ;; res:thunder#6 ; expand:1=thunderwave|3=gust of wind|5=wind wall|7=greater invisibility|9=seeming

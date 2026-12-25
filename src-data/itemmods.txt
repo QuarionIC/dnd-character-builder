@@ -98,6 +98,7 @@ manual of quickness of action :: asi:dex+2/30
 tome of clear thought :: asi:int+2/30
 tome of leadership and influence :: asi:cha+2/30
 tome of understanding :: asi:wis+2/30
+ioun stone (fortitude) :: asi:con+2/20
 ioun stone (strength) :: asi:str+2/20
 ioun stone (agility) :: asi:dex+2/20
 ioun stone (intellect) :: asi:int+2/20
@@ -119,7 +120,7 @@ animated shield :: act:B
 arrow-catching shield :: act:R
 shield of missile attraction :: res:nonmagical ranged weapons
 holy avenger :: mg:3 ; xd:2d10 radiant (Fiends, Undead)
-sun blade :: mg:2 ; xd:1d8 radiant (Undead)
+sun blade :: mg:2 ; dmg:1d8 radiant|+finesse ; xd:1d8 radiant (Undead)
 defender :: mg:3
 vorpal sword :: mg:3
 luck blade :: mg:1 ; saves:1
@@ -128,7 +129,7 @@ dagger of venom :: mg:1 ; act:A ; use:1/dawn
 mace of smiting :: mg:1
 mace of disruption :: xd:2d6 radiant (Fiends, Undead)
 mace of terror :: use:3/dawn ; act:A
-dwarven thrower :: mg:3
+dwarven thrower :: mg:3 ; dmg:= =|+thrown|20/60 ; xd:1d8 (thrown; 2d8 for giants)
 dragon slayer :: mg:1 ; xd:3d6 (Dragons)
 giant slayer :: mg:1 ; xd:2d6 (Giants)
 flame tongue :: xd:2d6 fire ; act:B
@@ -157,8 +158,8 @@ ioun stone of awareness :: initadv ; sadv:perception
 ioun stone of protection :: ac:+1
 ioun stone of mastery :: flag:pbplus=1
 rod of the pact keeper +1 :: spellatk:1 ; spelldc:1 ; use:1/lr ; act:A
-rod of the pact keeper +2 :: spellatk:2 ; spelldc:2 ; use:1/lr ; act:A
-rod of the pact keeper +3 :: spellatk:3 ; spelldc:3 ; use:1/lr ; act:A
+rod of the pact keeper +2 :: spellatk:2 ; spelldc:2 ; use:1/dawn ; act:A
+rod of the pact keeper +3 :: spellatk:3 ; spelldc:3 ; use:1/dawn ; act:A
 all-purpose tool +1 :: spellatk:1 ; spelldc:1
 all-purpose tool +2 :: spellatk:2 ; spelldc:2
 all-purpose tool +3 :: spellatk:3 ; spelldc:3
@@ -174,9 +175,9 @@ bloodwell vial +3 :: spellatk:3 ; spelldc:3 ; use:1/dawn
 moon sickle +1 :: spellatk:1 ; spelldc:1
 moon sickle +2 :: spellatk:2 ; spelldc:2
 moon sickle +3 :: spellatk:3 ; spelldc:3
-rhythm maker's drum +1 :: spellatk:1 ; spelldc:1 ; use:1/lr ; act:A
-rhythm maker's drum +2 :: spellatk:2 ; spelldc:2 ; use:1/lr ; act:A
-rhythm maker's drum +3 :: spellatk:3 ; spelldc:3 ; use:1/lr ; act:A
+rhythm maker's drum +1 :: spellatk:1 ; spelldc:1 ; use:1/dawn ; act:A
+rhythm maker's drum +2 :: spellatk:2 ; spelldc:2 ; use:1/dawn ; act:A
+rhythm maker's drum +3 :: spellatk:3 ; spelldc:3 ; use:1/dawn ; act:A
 enhanced arcane focus +1 :: spellatk:1
 enhanced arcane focus +2 :: spellatk:2
 barrier tattoo (uncommon) :: acf:12+dex/s
@@ -190,3 +191,201 @@ wraps of unarmed power +2 :: flag:unarmedplus=2
 wraps of unarmed power +3 :: flag:unarmedplus=3
 shadowfell brand tattoo :: dv+:60/60 ; sadv:stealth ; act:R ; use:1/dawn
 nature's mantle :: act:B
+berserker battleaxe :: mg:1 ; hp:lvl
+berserker greataxe :: mg:1 ; hp:lvl
+berserker halberd :: mg:1 ; hp:lvl
+berserker handaxe :: mg:1 ; hp:lvl
+berserker battleaxe (tamoachan) :: hp:lvl
+armor of safeguarding :: hp:10+lvl ; act:A ; use:1/dawn
+# ---- own-text items: "+" keeps the mods from itemfacts.json
+Black Dragon Wing Bow :: + ; xd:1d6 acid
+Stirring Black Dragon's Wrath Weapon :: + ; xd:1d6 acid
+Wakened Black Dragon's Wrath Weapon :: + ; xd:2d6 acid ; use:1/dawn ; act:A
+Ascendant Black Dragon's Wrath Weapon :: + ; xd:3d6 acid ; use:1/dawn ; act:A
+Blue Dragon Wing Bow :: + ; xd:1d6 lightning
+Stirring Blue Dragon's Wrath Weapon :: + ; xd:1d6 lightning
+Wakened Blue Dragon's Wrath Weapon :: + ; xd:2d6 lightning ; use:1/dawn ; act:A
+Ascendant Blue Dragon's Wrath Weapon :: + ; xd:3d6 lightning ; use:1/dawn ; act:A
+Green Dragon Wing Bow :: + ; xd:1d6 poison
+Stirring Green Dragon's Wrath Weapon :: + ; xd:1d6 poison
+Wakened Green Dragon's Wrath Weapon :: + ; xd:2d6 poison ; use:1/dawn ; act:A
+Ascendant Green Dragon's Wrath Weapon :: + ; xd:3d6 poison ; use:1/dawn ; act:A
+Red Dragon Wing Bow :: + ; xd:1d6 fire
+Stirring Red Dragon's Wrath Weapon :: + ; xd:1d6 fire
+Wakened Red Dragon's Wrath Weapon :: + ; xd:2d6 fire ; use:1/dawn ; act:A
+Ascendant Red Dragon's Wrath Weapon :: + ; xd:3d6 fire ; use:1/dawn ; act:A
+White Dragon Wing Bow :: + ; xd:1d6 cold
+Stirring White Dragon's Wrath Weapon :: + ; xd:1d6 cold
+Wakened White Dragon's Wrath Weapon :: + ; xd:2d6 cold ; use:1/dawn ; act:A
+Ascendant White Dragon's Wrath Weapon :: + ; xd:3d6 cold ; use:1/dawn ; act:A
+Amethyst Dragon Wing Bow :: + ; xd:1d6 force
+Stirring Amethyst Dragon's Wrath Weapon :: + ; xd:1d6 force
+Wakened Amethyst Dragon's Wrath Weapon :: + ; xd:2d6 force ; use:1/dawn ; act:A
+Ascendant Amethyst Dragon's Wrath Weapon :: + ; xd:3d6 force ; use:1/dawn ; act:A
+Crystal Dragon Wing Bow :: + ; xd:1d6 radiant
+Stirring Crystal Dragon's Wrath Weapon :: + ; xd:1d6 radiant
+Wakened Crystal Dragon's Wrath Weapon :: + ; xd:2d6 radiant ; use:1/dawn ; act:A
+Ascendant Crystal Dragon's Wrath Weapon :: + ; xd:3d6 radiant ; use:1/dawn ; act:A
+Emerald Dragon Wing Bow :: + ; xd:1d6 psychic
+Stirring Emerald Dragon's Wrath Weapon :: + ; xd:1d6 psychic
+Wakened Emerald Dragon's Wrath Weapon :: + ; xd:2d6 psychic ; use:1/dawn ; act:A
+Ascendant Emerald Dragon's Wrath Weapon :: + ; xd:3d6 psychic ; use:1/dawn ; act:A
+Sapphire Dragon Wing Bow :: + ; xd:1d6 thunder
+Stirring Sapphire Dragon's Wrath Weapon :: + ; xd:1d6 thunder
+Wakened Sapphire Dragon's Wrath Weapon :: + ; xd:2d6 thunder ; use:1/dawn ; act:A
+Ascendant Sapphire Dragon's Wrath Weapon :: + ; xd:3d6 thunder ; use:1/dawn ; act:A
+Topaz Dragon Wing Bow :: + ; xd:1d6 necrotic
+Stirring Topaz Dragon's Wrath Weapon :: + ; xd:1d6 necrotic
+Wakened Topaz Dragon's Wrath Weapon :: + ; xd:2d6 necrotic ; use:1/dawn ; act:A
+Ascendant Topaz Dragon's Wrath Weapon :: + ; xd:3d6 necrotic ; use:1/dawn ; act:A
+Brass Dragon Wing Bow :: + ; xd:1d6 fire
+Stirring Brass Dragon's Wrath Weapon :: + ; xd:1d6 fire
+Wakened Brass Dragon's Wrath Weapon :: + ; xd:2d6 fire ; use:1/dawn ; act:A
+Ascendant Brass Dragon's Wrath Weapon :: + ; xd:3d6 fire ; use:1/dawn ; act:A
+Bronze Dragon Wing Bow :: + ; xd:1d6 lightning
+Stirring Bronze Dragon's Wrath Weapon :: + ; xd:1d6 lightning
+Wakened Bronze Dragon's Wrath Weapon :: + ; xd:2d6 lightning ; use:1/dawn ; act:A
+Ascendant Bronze Dragon's Wrath Weapon :: + ; xd:3d6 lightning ; use:1/dawn ; act:A
+Copper Dragon Wing Bow :: + ; xd:1d6 acid
+Stirring Copper Dragon's Wrath Weapon :: + ; xd:1d6 acid
+Wakened Copper Dragon's Wrath Weapon :: + ; xd:2d6 acid ; use:1/dawn ; act:A
+Ascendant Copper Dragon's Wrath Weapon :: + ; xd:3d6 acid ; use:1/dawn ; act:A
+Gold Dragon Wing Bow :: + ; xd:1d6 fire
+Stirring Gold Dragon's Wrath Weapon :: + ; xd:1d6 fire
+Wakened Gold Dragon's Wrath Weapon :: + ; xd:2d6 fire ; use:1/dawn ; act:A
+Ascendant Gold Dragon's Wrath Weapon :: + ; xd:3d6 fire ; use:1/dawn ; act:A
+Silver Dragon Wing Bow :: + ; xd:1d6 cold
+Stirring Silver Dragon's Wrath Weapon :: + ; xd:1d6 cold
+Wakened Silver Dragon's Wrath Weapon :: + ; xd:2d6 cold ; use:1/dawn ; act:A
+Ascendant Silver Dragon's Wrath Weapon :: + ; xd:3d6 cold ; use:1/dawn ; act:A
+Hazirawn :: + ; mg:2 ; xd:2d6 necrotic ; use:4/special
+Lightbringer :: + ; xd:1d6 radiant (Undead, while it glows)
+Spider Staff :: + ; xd:1d6 poison
+Dragontooth Dagger :: + ; xd:1d6 acid
+Drown :: + ; xd:1d8 cold
+Ironfang :: + ; xd:1d8 thunder
+Tinderstrike :: + ; xd:2d6 fire
+Windvane :: + ; dmg:= =|+finesse ; xd:1d6 lightning
+Ild Rune Weapon :: + ; xd:1d6 fire
+Mind Blade :: + ; xd:2d6 psychic
+Mind Lash :: + ; xd:2d4 psychic
+Dyrrn's Tentacle Whip :: + ; xd:1d6 psychic
+Devotee's Censer :: + ; xd:1d8 radiant
+Serpent's Fang :: + ; xd:1d10 poison
+Witchlight Vane :: + ; mg:3 ; xd:1d8 radiant
+Crystal Blade :: + ; xd:1d8 radiant
+Ruidium Weapon :: + ; xd:2d6 psychic
+Lash of Immolation :: + ; xd:1d6 fire
+Fate Cutter Shears :: + ; xd:1d6 force
+Bow of Conflagration :: + ; xd:1d6 fire
+Glimmering Moonbow :: + ; xd:1d6 radiant
+Sun Staff :: + ; xd:1d8 fire
+Lute of Thunderous Thumping :: + ; xd:2d8 Thunder
+Thunderous Greatclub :: + ; xd:1d8 Thunder ; setab:str=20
+Flail of Tiamat :: + ; xd:5d4 (acid, cold, fire, lightning, or poison)
+Whelm@14 :: + ; dmg:= =|+thrown|20/60 ; xd:1d8 bludgeoning (thrown; 2d8 for giants)
+Whelm@24 :: + ; dmg:= =|+thrown|60/180 ; xd:1d8 Force (thrown; 4d8 for Constructs, Elementals, Giants)
+Dawnbringer :: + ; dmg:1d8 radiant|+finesse ; xd:1d8 radiant (Undead)
+Sunsword :: + ; dmg:1d8 radiant|+finesse ; xd:1d8 radiant (Undead)
+Duskcrusher :: + ; dmg:1d8 radiant ; xd:1d8 radiant (Undead)
+Plantslayer Battleaxe :: + ; xd:1d8 slashing (Plants)
+Saint Markovia's Thighbone :: + ; xd:2d6 radiant (Fiends, Undead)
+Gurt's Greataxe :: + ; dmg:3d12 slashing ; xd:2d12 slashing (Humans)
+Red Dragon's Thighbone :: + ; xd:2d8 bludgeoning (Dragons)
+Waythe :: + ; xd:2d6 slashing (Giants)
+Plantslayer Longsword :: + ; xd:2d6 slashing (Plants)
+Azuredge :: + ; xd:2d6 radiant (Fiends, Undead)
+Blackstaff :: + ; xd:1d6 force (1 charge)
+Rakdos Riteknife :: + ; xd:1d4 necrotic (per soul held)
+Fane-Eater :: + ; xd:2d8 necrotic (on a natural 20)
+Bloodaxe :: + ; xd:1d6 necrotic (not Constructs or Undead)
+Corpse Slayer :: + ; xd:1d8 (Undead)
+Nepenthe :: + ; xd:2d10 radiant (Fiends, Undead)
+Eldritch Staff :: + ; xd:1d8 lightning (per charge, up to 3)
+Woodcutter's Axe :: + ; xd:2d6 slashing (Plants, wooden objects)
+Dragonlance (for riders) :: + ; xd:3d6 force (Dragons)
+Dragonlance (for foot soldiers) :: + ; xd:3d6 force (Dragons)
+Elven Thrower :: + ; xd:1d8 (thrown; 2d8 for giants)
+Flayer Slayer :: + ; xd:1d12 slashing (Aberrations)
+Executioner's Axe :: + ; xd:2d6 Slashing (Humanoids)
+Energy Bow :: + ; dmg:= Force
+Quarterstaff of the Acrobat :: + ; dmg:= =|+thrown|30/120 ; sadv:acrobatics
+Reaper's Scream :: + ; dmg:= necrotic
+Lucent Destroyer :: + ; dmg:= radiant|-loading,-ammunition
+Thunderbuss :: + ; dmg:= thunder|-loading,-ammunition
+Warrior's Passkey :: + ; mg:1 ; dmg:1d10 force
+Javelin of Backbiting :: + ; dmg:= =||60/150 ; xd:1d6 piercing (thrown)
+Spear of Backbiting :: + ; dmg:= =||50/90 ; xd:1d6 piercing (thrown)
+Stygian Javelin :: + ; xd:1d6 piercing (thrown)
+Stygian Spear :: + ; xd:1d6 piercing (thrown)
+Claws of the Umber Hulk :: + ; wpn:1d8 slashing ; burrow:20
+Storm Boomerang :: + ; wpn:1d4 bludgeoning|ranged,simple|60/120 ; xd:3d4 thunder (until used)
+Arcane Propulsion Arm :: + ; wpn:1d8 force|thrown|20/60
+Arcane Propulsion Armor :: + ; wpn:1d8 force|thrown|20/60 ; speed:+5
+Verminshroud [dormant] :: + ; dv+:60/60
+Verminshroud [awakened] :: + ; dv+:60/60
+Verminshroud [exalted] :: + ; wpn:1d6 piercing ; dv+:60/60
+Topaz Annihilator :: + ; wpn:2d6 necrotic|ranged,two-handed|100/300
+Delver's Claws :: + ; wpn:1d4 slashing|finesse,light,simple ; burrow:=
+Boomerang Shield :: + ; wpn:1d6 slashing|ranged,finesse|20/60
+Platinum Scarf :: + ; dmg:2d4 radiant ; xd:2d4 radiant (Chromatic dragons)
+Card Sharp's Deck :: + ; wpn:1d8 force|ranged|120
+Deck of Wild Cards :: + ; wpn:1d4 slashing|ranged|30
+Shield of the Cavalier :: + ; wpn:2d6 Force|nohit
+Staff of the Adder@14 :: + ; wpn:1d6 piercing ; xd:3d6 poison (DC 15 Con save)
+Staff of the Adder@24 :: + ; wpn:1d6 Piercing|wis ; xd:3d6 Poison
+Tentacle Rod@14 :: + ; wpn:1d6 bludgeoning|fix9
+Tentacle Rod@24 :: + ; wpn:1d6 Psychic|fix9
+Black Dragon Mask :: + ; dv+:60/60 ; ac:max(0,cha)!a
+Blue Dragon Mask :: + ; dv+:60/60 ; ac:max(0,cha)!a
+Green Dragon Mask :: + ; dv+:60/60 ; ac:max(0,cha)!a
+Red Dragon Mask :: + ; dv+:60/60 ; ac:max(0,cha)!a
+White Dragon Mask :: + ; dv+:60/60 ; ac:max(0,cha)!a
+Mask of the Dragon Queen :: + ; dv+:60/60 ; ac:max(0,cha)!a
+Orb of the Veil :: + ; dv+:60/60
+Rogue's Mantle :: + ; dv+:60/60
+Wreath of the Prism [dormant] :: + ; dv+:60/60
+Wreath of the Prism [awakened] :: + ; dv+:60/60
+Wreath of the Prism [exalted] :: + ; dv+:60/60
+Helm of Underwater Action :: + ; dv:60
+Danoth's Visor [dormant] :: + ; dv:60
+Danoth's Visor [awakened] :: + ; dv:60
+Danoth's Visor [exalted] :: + ; dv:60
+Orb of Skoraeus :: + ; dv:120
+Belashyrra's Beholder Crown :: + ; dv:120
+Insignia of Claws :: + ; flag:unarmedplus=1
+Wraps of Unarmed Prowess +1 :: flag:unarmedplus=1
+Wraps of Unarmed Prowess +2 :: flag:unarmedplus=2
+Wraps of Unarmed Prowess +3 :: flag:unarmedplus=3
+Peregrine Mask :: + ; initadv
+Wave@24 :: + ; initadv
+Dragon-Touched Focus (slumbering) :: + ; initadv
+Chromatic Dragon-Touched Focus (stirring) :: + ; initadv
+Gem Dragon-Touched Focus (stirring) :: + ; initadv
+Metallic Dragon-Touched Focus (stirring) :: + ; initadv
+Chromatic Dragon-Touched Focus (wakened) :: + ; initadv
+Gem Dragon-Touched Focus (wakened) :: + ; initadv
+Metallic Dragon-Touched Focus (wakened) :: + ; initadv
+Chromatic Dragon-Touched Focus (ascendant) :: + ; initadv ; use:1/dawn
+Gem Dragon-Touched Focus (ascendant) :: + ; initadv ; use:1/dawn
+Metallic Dragon-Touched Focus (ascendant) :: + ; initadv ; use:1/dawn
+Ise Rune Cloak :: + ; adv:Dexterity (Stealth) in snow
+Infiltrator's Key [dormant] :: + ; sadv:stealth
+Infiltrator's Key [awakened] :: + ; sadv:stealth
+Infiltrator's Key [exalted] :: + ; sadv:stealth
+Kagonesti Forest Shroud :: + ; sadv:stealth
+Skyblinder Staff :: + ; spellatk:1
+Voyager Staff :: + ; spellatk:1
+Staff of the Ivory Claw :: + ; spellatk:1
+Radiance (wand) :: + ; spellatk:1
+Shard of Xeluan :: + ; spellatk:1
+Fate Dealer's Deck +1 :: + ; spellatk:1 ; spelldc:1
+Fate Dealer's Deck +2 :: + ; spellatk:2 ; spelldc:2
+Fate Dealer's Deck +3 :: + ; spellatk:3 ; spelldc:3
+Badge of the Watch :: ac:+2!s
+Bracers of Asmodeus :: ac:+2!unarmored
+Last Stand Armor :: + ; mg:1
+Living Armor :: + ; mg:1
+Shield of the Tortoise :: flag:halfspeed
+talisman of pure good :: spellatk:2
+talisman of ultimate evil :: spellatk:2

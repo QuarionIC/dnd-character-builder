@@ -28,7 +28,10 @@ No build step is needed to host it. GitHub Pages serves the files as they are.
 node build/build.mjs && node build/release.mjs   # after changing rules or code
 node tests/unit.mjs                              # hand-worked characters
 node tests/sweep.mjs                             # every class, subclass, species, background, and feat
+node tests/items.mjs                             # every magic item: text, bonuses, armor, attacks
 node tests/pdf.mjs                               # a PDF for every subclass (needs qpdf and poppler)
 node tests/e2e.mjs                               # the real site in Chrome (needs Playwright)
 node tests/serve.mjs 8080                        # run it locally
 ```
+
+`tests/srd/check.py` compares every entry marked "Official SRD text" with two independent copies of the SRD, word by word (setup is in the file).

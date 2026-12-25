@@ -1,0 +1,10 @@
+import fs from "node:fs"; const {db}=await import("../load.mjs"); const O=[]; const txt=JSON.parse(fs.readFileSync(new URL("../../data/items.json", import.meta.url))).texts;
+for(const k of Object.values(db.classes)) for(const f of k.f) if(f.srd||(k.srd&&f.srd!==0)) O.push([k.ed,"class "+k.id,f.n,f.x,[]]);
+for(const s of db.subs) for(const f of s.f) if(f.srd||(s.srd&&f.srd!==0)) O.push([db.classes[s.c].ed,"sub "+s.n,f.n,f.x,[]]);
+for(const s of db.species) for(const o of [s,...(s.subs||[])]) for(const f of o.f||[]) if(f.srd||(s.srd&&f.srd!==0)) O.push([s.ed,"species "+o.n,f.n,f.x,[]]);
+for(const f of db.feats) if(f.srd) O.push([f.ed||"24","feat",f.n,f.x,[]]);
+for(const s of db.spells) if(s.srd) O.push([s.ed,"spell",s.n,s.x,[s.n.replace(/^[A-Z][a-z]+'s? /,''),s.n.replace(/^[A-Z][a-z]+'s? /,'Arcane ')]]);
+for(const m of db.magic) if(m.srd) O.push([m.ed,"item",m.n,typeof m.x==="string"?m.x:txt[m.t],[m.n.replace(/ \(.*\)$/,''),m.n.replace(/,? ?\+\d$/,''),m.n.replace(/^[A-Z][a-z]+'s? /,'')]]);
+for(const e of ["14","24"]) for(const [k,v] of Object.entries(db.cond[e])) O.push([e,"condition",k,v,[k+" [Condition]"]]);
+for(const [k,l] of Object.entries(db.lists)) for(const o of l.o||[]) if(o.srd) O.push([o.ed||l.ed||(/24/.test(k)?"24":"14"),"list "+k,o.n,o.x,[]]);
+process.stdout.write(JSON.stringify(O));
